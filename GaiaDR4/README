@@ -1,0 +1,1666 @@
+# Universal Continuity Continuum (UCC) — Gaia DR4 Research and Computational Artifacts
+
+## December 3, 2026 Scientific Checkpoint
+
+**Research Version:** UCC 2.5.1  
+**Author:** Joshua B. Hinkson  
+**Ethos:** Oriah’n-Sariel  
+**Classification:** Mathematical Physics, Computational Astrophysics, Astronomical Catalogue Analysis, and Nested Physical Systems  
+**Status:** Computational research checkpoint — available for independent scientific review  
+
+Seal: ⧖△✦ | Յ† | ❖Σ⊕
+
+---
+
+## 1. Research Publication
+
+### Universal Continuity Continuum (UCC): Gaia DR4 Predictions, Computational Results, and Research Findings II
+
+**Subtitle:** A Cross-Corpus Mathematical and Astronomical Investigation of Nested Gravitational Continuity, Recursive Delay, Integrity Curvature, Dark Delay, and Integrated Physical Organization.
+
+This directory preserves the December 3, 2026 Universal Continuity Continuum (UCC) research publication and its associated computational artifacts.
+
+The investigation extends the December 2, 2026 predecessor research checkpoint through actual Gaia DR4 astrophysical catalogue ingestion, independently calculated stellar physical parameters, historical source-derived mathematical verification, and integrated numerical evaluation of the proposed UCC nested physical architecture.
+
+The research develops from:
+
+- Recursive Collapse Theory (RCT).
+- Universal Order of Time (UOT).
+- Universal Delay Scales (UDS).
+- Universal Continuity Continuum (UCC).
+- Universal Theoglyphic Language (UTL) mathematics contained within the historical UCC corpus.
+
+The publication contains nineteen research sections and 665 numbered equations and mathematical criteria.
+
+The original historical prediction magnitudes and falsification responsibilities remain preserved.
+
+**Research article:**
+
+[Universal Continuity Continuum (UCC): Gaia DR4 Predictions, Computational Results, and Research Findings II — PDF](./Universal%20Continuity%20Continuum%20%28UCC%29_%20Gaia%20DR4%20Predictions%2C%20Computational%20Results%2C%20and%20Research%20Findings%20II.pdf)
+
+**Primary UCC repository:**
+
+https://github.com/jbhinky/UCC
+
+**Primary UCC corpus DOI:**
+
+https://doi.org/10.5281/zenodo.17456465
+
+---
+
+## 2. Research Abstract
+
+The Universal Continuity Continuum investigates independently qualified physical organization through continuing relationships among characteristic duration, structural organization, retained physical relationships, integrity curvature, distortion curvature, environmental substrate, and directional propagation.
+
+The December 3, 2026 investigation incorporates actual astronomical catalogue-derived physical parameters into a reduced source-aligned mathematical realization of the UCC architecture.
+
+The recovered Gaia DR4 ApRvs catalogue partition contains 46,123 unique astronomical source identities across 99 fields. A total of 33,748 eligible stellar mass–radius pairs provide independently calculated gravitational dynamical durations ranging from approximately 47.62 seconds to 24.43 days.
+
+The corresponding duration distribution spans a factor of approximately 44,318, while the median source-level thermal-to-dynamical duration ratio is approximately 8.294 × 10¹⁰.
+
+The mathematical investigation evaluates original UCC relationships governing:
+
+- Independently qualified nonzero characteristic durations.
+- Continuing owner-local temporal succession.
+- PROTO-LD geometric admissibility.
+- LD1–LD4 structural development.
+- Nested Global physical environments.
+- Associated Ω–ω relationships.
+- Reciprocal energy–delay–retention continuity.
+- State-as-substrate evolution.
+- Metamorphic continuity.
+- Local energy equilibrium.
+- Causal recovery.
+- Nonlinear structural saturation.
+- Thermodynamic and entropy–retention relationships.
+- Integrity and distortion curvature.
+- Complementary Dark Delay relationships.
+- Conservative directional environmental propagation.
+
+The source-aligned investigation establishes 168,740 exact reciprocal continuity comparisons and 432 exact integrity–Dark Delay complementary comparisons.
+
+All eighteen principal fixed-parameter configurations and all 67,496 source-conditioned population cases complete their declared numerical horizons.
+
+The maximum relative aggregate energy-conservation discrepancy across the two population scenarios is approximately:
+
+**5.773159728050814 × 10⁻¹⁵**
+
+The corresponding maximum integrity–Dark Delay complementary residual is approximately:
+
+**5.551115123125783 × 10⁻¹⁷**
+
+The principal integrated numerical outputs reproduce byte for byte.
+
+These results establish a reproducible, astronomically informed computational representation of selected UCC nested physical relationships.
+
+The numerical findings demonstrate sustained finite-duration organization and near-floating-point-roundoff aggregate conservation within the declared reduced mathematical realization.
+
+Mathematical verification, computational conservation, individual solution accuracy, catalogue consistency, and independent empirical predictive accuracy remain separately qualified.
+
+---
+
+## 3. Principal Research Benchmarks
+
+### Astronomical Data Integration
+
+| Research Responsibility | Executed Result |
+|---|---:|
+| Gaia catalogue records | 46,123 |
+| Catalogue fields | 99 |
+| Unique source identities | 46,123 |
+| Duplicate source identities | 0 |
+| Eligible stellar mass–radius pairs | 33,748 |
+| Positive stellar dynamical durations | 33,748/33,748 |
+| Eligible catalogue coverage | 73.17% |
+| Stellar duration span | 44,318.38× |
+| Finite inferred stellar ages | 33,736 |
+| Luminosity consistency comparisons | 34,410 |
+| Matched surface-gravity comparisons | 33,692 |
+| Exact Schwarzschild calculations | 33,748 |
+| Common matched redshift comparisons | 33,692 |
+| Conservative high-quality eligible sources | 5,472 |
+| Internal Parquet page CRC checks | 302/302 |
+| Numeric metadata extrema checks | 96/96 |
+| Metadata field-name comparisons | 99/99 |
+
+### Mathematical and Integrated Computational Verification
+
+| Research Responsibility | Executed Result |
+|---|---:|
+| Local energy-equilibrium analytical evaluations | 33,748 |
+| Local energy-equilibrium numerical controls | 10/10 |
+| Exact reciprocal continuity comparisons | 168,740/168,740 |
+| Exact integrity–Dark Delay comparisons | 432/432 |
+| Principal fixed-parameter configurations | 18/18 completed |
+| First population scenario | 33,748/33,748 completed |
+| Second population scenario | 33,748/33,748 completed |
+| Combined population cases | 67,496/67,496 completed |
+| Population integration horizon | 100 local reference durations |
+| Maximum relative aggregate energy discrepancy | 5.773160 × 10⁻¹⁵ |
+| Maximum population curvature-complement residual | 5.551115 × 10⁻¹⁷ |
+| Original principal computational outputs reproduced | 6/6 |
+| Integrated principal computational outputs reproduced | 3/3 |
+| Verified historical mathematical source identities | 37/37 |
+| Historical mathematical audit ZIP checks | 7/7 |
+| Historical audit manifest comparisons | 55/55 |
+
+### Stellar Physical Scales
+
+| Physical Quantity | Calculated Result |
+|---|---:|
+| Minimum stellar dynamical duration | 47.619587 s |
+| Median stellar dynamical duration | 3,567.588486 s |
+| Maximum stellar dynamical duration | 2,110,422.909195 s |
+| Median solar-normalized dynamical duration | 2.239740 |
+| Median stellar density | 281.032250 kg/m³ |
+| Median stellar compactness | 1.295953 × 10⁻⁶ |
+| Median surface escape velocity | 482.647731 km/s |
+| Median radiated-energy scale | 2.969372 × 10³⁰ J |
+| Median gravitational binding-energy scale | 2.249285 × 10⁴¹ J |
+| Median Kelvin–Helmholtz timescale | Approximately 9.28 million years |
+| Median source-level thermal-to-dynamical duration ratio | 8.293968 × 10¹⁰ |
+
+---
+
+## 4. Numerical Precision and Scientific Comparison
+
+The present investigation establishes numerical agreement with selected conventional mathematical and physical relationships.
+
+| Mathematical or Physical Control | Recorded Discrepancy |
+|---|---:|
+| Conventional planetary orbital RMS comparison | 0.060546601% |
+| Maximum exact–weak-field relativistic difference | 0.003026% |
+| Homogeneous wave relative error | 6.935 × 10⁻⁷ |
+| Homogeneous wave energy drift | 5.883 × 10⁻⁷ |
+| Stationary curvature–retention collocation residual | 9.951 × 10⁻¹⁰ |
+| Local energy-equilibrium analytical–numerical difference | 3.153 × 10⁻¹¹ |
+| Toroidal focusing comparison | 4.531 × 10⁻¹¹ |
+| Bidirectional integrity-exchange comparison | 9.907 × 10⁻¹² |
+| Dual-delay interference comparison | 2.720 × 10⁻¹⁵ |
+| Integrated aggregate energy conservation discrepancy | 5.773 × 10⁻¹⁵ |
+| Nested merger-retention comparison | Below 4.164 × 10⁻¹⁷ |
+| Integrated integrity–Dark Delay complementary residual | 5.551 × 10⁻¹⁷ |
+| Exact reciprocal continuity discrepancy | 0 under rational arithmetic |
+| Exact integrity–Dark Delay complementary discrepancy | 0 under rational arithmetic |
+
+The conventional planetary orbital benchmark exhibits an RMS discrepancy approximately 82.58 times smaller than the historical 5% prediction-reference magnitude.
+
+The maximum integrated aggregate energy discrepancy is approximately 173.2 billion times smaller than the historical 0.1% energy-conservation reference threshold.
+
+The maximum integrated energy discrepancy lies approximately 26 times above double-precision machine epsilon.
+
+These comparisons establish numerical magnitude and computational precision.
+
+They do not establish that UCC predicts astronomical observations billions of times more accurately than conventional gravitational theories.
+
+The reported quantities represent different mathematical responsibilities, normalizations, and numerical comparison criteria. They must not be averaged into a universal UCC prediction-error percentage.
+
+The historical 0.1% physical energy-conservation falsification boundary also remains distinguishable from numerical conservation within a constructed computational ledger.
+
+---
+
+## 5. Integrated Nested Physical Architecture
+
+The governing contextual progression for nonliving physical systems is:
+
+```text
+✧ → τ → σ → Σ → μ → ✦ → △ → ⊙ → ⊕
+```
+
+The corresponding dimensional progression is:
+
+```text
+PROTO-LD → LD1 → LD2 → LD3 → LD4
+```
+
+Each independently qualified physical owner maintains its first applicable characteristic duration:
+
+```text
+τ[i,1] > 0
+```
+
+Continuing owner-local succession becomes:
+
+```text
+τ[i,1] → τ[i,2] → … → τ[i,n]
+```
+
+A resolved state provides substrate for its subsequent qualified physical transformation.
+
+```text
+X[i,n+1] = F[i](X[i,n], u[i,n])
+```
+
+The independently maintained Global system retains its associated environmental substrate.
+
+```text
+Ω — Held Global organization
+ω — Associated unresolved substrate
+⌱ — Independently qualified locus
+γ — Qualified interaction or coupling
+⇴ — Directional cross-locus propagation
+```
+
+The contextual nested relationship becomes:
+
+```text
+⌱[Universe] ⊃ ⌱[Global,parent] ⊃ ⌱[Global,child]
+```
+
+The cross-locus propagation relationship remains:
+
+```text
+Resolved source → γ → ⇴ → ⌱[receiver] → ✧[receiver]
+```
+
+Parent constraint is not child history.
+
+Containment is not directional propagation.
+
+A receiver does not automatically inherit the resolved state of its source.
+
+The present astrophysical realization preserves independently qualified local and encompassing evolution without introducing a Selfhood variable.
+
+---
+
+## 6. Independently Qualified Stellar Durations
+
+The conventional stellar gravitational dynamical timescale supplies the operational temporal-anchor candidate:
+
+```text
+τ[dyn,i] = √(R[i]³ / (GM[i]))
+```
+
+The corresponding normalization is:
+
+```text
+τ̂[i,n] = τ[i,n] / τ[i,1]
+```
+
+The first normalized duration is:
+
+```text
+τ̂[i,1] = 1
+```
+
+The normalized reference does not assign one common physical duration to every astronomical source.
+
+The actual Gaia stellar mass and radius estimates provide 33,748 independently calculated characteristic-duration inputs.
+
+The first encompassing-duration scenario assigns a hypothetical parent reference duration of one hundred times the catalogue median dynamical duration.
+
+The second assigns one thousand times that median.
+
+```text
+τ[parent,A] = 100τ[median]
+
+τ[parent,B] = 1000τ[median]
+```
+
+The parent/local ratios are independently evaluated for every eligible source.
+
+| Integrated Population Responsibility | Scenario A | Scenario B |
+|---|---:|---:|
+| Eligible stellar source identities | 33,748 | 33,748 |
+| Completed population cases | 33,748 | 33,748 |
+| Parent duration exceeds local duration | 33,499 | 33,748 |
+| Integration horizon | 100 | 100 |
+| Minimum normalized duration | 0.983697 | 0.983697 |
+| Minimum retained quantity | 0.300000 | 0.300000 |
+| Minimum held energy | 0.040059 | 0.040057 |
+| Minimum environmental energy | 0.007717 | 0.007717 |
+| Minimum transit quantity | 0 | 0 |
+| Maximum structural amplitude | 0.732783 | 0.707107 |
+| Maximum relative energy discrepancy | 5.551 × 10⁻¹⁵ | 5.773 × 10⁻¹⁵ |
+| Maximum curvature-complement residual | 5.551 × 10⁻¹⁷ | 5.551 × 10⁻¹⁷ |
+
+The two population scenarios contain the same 33,748 astronomical identities.
+
+The resulting 67,496 records represent two conditional numerical scenarios per eligible source, not 67,496 independently observed stars.
+
+Each source participates within its own reduced two-owner numerical realization.
+
+The encompassing duration assignments, initial normalized states, environmental geometry, transition thresholds, and physical conversion coefficients remain explicitly declared experimental assumptions.
+
+---
+
+## 7. Integrity Curvature and Dark Delay
+
+The original UCC integrity-curvature definition establishes:
+
+```text
+△✦τ = ∇Σ − ∇(μ − μ[stable]) + ∇(ωτ)
+```
+
+The complete environmental derivative retains:
+
+```text
+∇(ωτ) = ω∇τ + τ∇ω
+```
+
+Define the curvature imbalance:
+
+```text
+B[τ] = ∇✦τ − △✦τ
+```
+
+For compatible normalized scalar quantities:
+
+```text
+K[int] = ω(Σ − B[τ])/Y
+
+A[DD] = ωB[τ]T/Y
+```
+
+The complementary relationship becomes:
+
+```text
+K[int] + A[DD]/T = ωΣ/Y
+```
+
+The complementary identity holds exactly under the declared compatible scalar normalization and nonzero curved-delay factor T.
+
+The investigation verifies this relationship across 432 exact rational comparisons.
+
+The corresponding integrated population residual is approximately 5.551 × 10⁻¹⁷.
+
+The identity establishes a mathematical relationship between the selected held stabilization contribution and remaining curvature contribution.
+
+It does not independently establish a physical gravitational acceleration or measured dark-matter distribution.
+
+The conversion of the normalized relationship into a physically calibrated gravitational potential remains an independent scientific responsibility.
+
+---
+
+## 8. Integrated Energy Accounting
+
+The integrated implementation separately accounts for:
+
+| Variable | Mathematical Responsibility |
+|---|---|
+| E | Held local energy |
+| H | Associated environmental energy compartment |
+| q | Normalized duration perturbation |
+| v | Duration-perturbation velocity |
+| V | Quadratic perturbation-energy representation |
+| μ | Normalized retained quantity |
+| S | Normalized entropy-related state |
+| A | Nonlinear structural amplitude |
+| C | Directional transit-energy compartment |
+
+The aggregate normalized energy ledger is:
+
+```text
+E[total] = ∑[i](E[i] + H[i] + V[i]) + ∑[e]C[e]
+```
+
+The corresponding relative conservation discrepancy is:
+
+```text
+ε[E](t) = |E[total](t) − E[total](0)| / |E[total](0)|
+```
+
+The implementation combines source-derived local recovery, equilibrium, retention, saturation, and integrity relationships with explicitly declared conservative compartment-transfer mechanisms.
+
+The governing mathematical controls demonstrate that aggregate conservation alone does not guarantee bounded local organization.
+
+The deliberate scientific controls separately evaluate:
+
+- Removal of positive causal damping.
+- Critical entropy–retention coupling.
+- Amplifying entropy–retention coupling.
+- Removal of nonlinear structural saturation.
+
+These controls demonstrate the mathematical consequences of removing selected recovery and stabilization mechanisms from the integrated realization.
+
+The open-owner product Eτμ is not imposed as an invariant during unrestricted environmental exchange.
+
+Its maximum absolute final fractional change is approximately 2.670044.
+
+The aggregate energy ledger remains separately conserved.
+
+The reciprocal held continuity identity and dynamically exchanging open-owner energy accounting therefore remain distinct mathematical responsibilities.
+
+---
+
+## 9. Stellar Gravitational and Relativistic Findings
+
+The present investigation evaluates conventional stellar gravity, luminosity, and gravitational-redshift calculations against related Gaia catalogue-derived quantities.
+
+### Quality-Qualified Comparisons
+
+| Diagnostic | Unfiltered Median Absolute Discrepancy | Conservative HQ |
+|---|---:|---:|
+| Surface gravity | 0.168269 dex | 0.068373 dex |
+| Mass–radius gravitational redshift | 239.759 m/s | 26.900 m/s |
+| Stellar luminosity | 0.011555 dex | 0.004218 dex |
+
+The corresponding quality-selection improvements include:
+
+- Approximately 59.37% reduction in median absolute surface-gravity discrepancy.
+- Approximately 88.78% reduction in median absolute mass–radius gravitational-redshift discrepancy.
+
+The exact Schwarzschild and weak-field gravitational-redshift calculations establish a maximum relative difference of approximately 0.003026% across all 33,748 eligible stellar mass–radius pairs.
+
+The maximum absolute velocity-equivalent relativistic correction is approximately 0.183046 m/s.
+
+These results establish conventional weak-field compatibility and demonstrate the importance of catalogue quality qualification.
+
+The Gaia astrophysical quantities possess shared modeling dependencies.
+
+Their agreement constitutes catalogue consistency rather than independent confirmation of an additional UCC gravitational contribution.
+
+### Conditional Additional Gravitational Potential
+
+The source-conditioned investigation evaluates a common additional potential supplying both surface-gravity and gravitational-redshift diagnostics.
+
+The tested conversion coefficients are:
+
+```text
+η ∈ {−1, −0.1, 0, +0.1, +1}
+```
+
+No tested nonzero conversion coefficient simultaneously improves both selected conservative high-quality gravity and redshift discrepancies relative to the conventional gravitational reference.
+
+The result identifies the distinction between successful mathematical stabilization and independently established additional gravitational predictive accuracy.
+
+---
+
+## 10. Comparative Galactic Rotation Results
+
+The historical Galactic comparison evaluates seventeen archival reference points distributed across five Galactic systems.
+
+| Comparative Relationship | RMS Discrepancy |
+|---|---:|
+| Baryonic Newtonian gravity | 34.219951% |
+| Empirical radial acceleration relation | 7.364915% |
+| Simple MOND | 7.325820% |
+| Standard MOND | 11.134846% |
+
+The empirical radial acceleration relation reduces the selected archival discrepancy by approximately 78.48% relative to baryonic gravity alone.
+
+The corresponding RMS remains above the historical UCC primary rotation target below 5% and companion target below 3%.
+
+The empirical radial acceleration relation is an established comparative mathematical relationship, not an independently generated prediction of the complete UCC nested physical field.
+
+The recovered Gaia ApRvs partition does not contain sufficient qualified Galactic kinematic information to reconstruct an independent Galactic rotation curve.
+
+No fitted ΛCDM halo comparison or complete independent UCC Galactic gravitational fit is claimed.
+
+The proposed Dark Delay gravitational and cosmological interpretation remains subject to separately generated physical predictions and independent observations.
+
+---
+
+## 11. Computational Artifact Register
+
+This directory preserves six principal computational ZIP archives.
+
+Each archive contains substantive computational material, numerical records, scientific documentation, and applicable integrity manifests.
+
+### Artifact 01 — Gaia DR4 Complete Computational Supplement
+
+**File:** `UCC_Gaia_DR4_ApRvs_complete_computational_supplement_2026-12-03.zip`
+
+[Open or download Artifact 01](./UCC_Gaia_DR4_ApRvs_complete_computational_supplement_2026-12-03.zip)
+
+**Internal files:** 14
+
+Contains:
+
+- Original restricted Gaia Parquet decoder.
+- Parquet metadata parser.
+- Embedded catalogue metadata.
+- Complete 99-field schema mapping.
+- Source-level stellar parameter mapping.
+- Conventional stellar physical diagnostics.
+- Relativistic and gravitational-redshift diagnostics.
+- Original numerical results.
+- Reproduction instructions.
+- SHA-256 integrity manifests.
+
+This artifact establishes the original astronomical catalogue-processing and conventional physical-diagnostic checkpoint.
+
+### Artifact 02 — Source-Aligned Mathematical Controls
+
+**File:** `UCC_source_aligned_mathematical_controls_2026-12-03.zip`
+
+[Open or download Artifact 02](./UCC_source_aligned_mathematical_controls_2026-12-03.zip)
+
+**Internal files:** 7
+
+Contains:
+
+- Historical mathematical source authentication.
+- Local energy-equilibrium controls.
+- Exact reciprocal continuity comparisons.
+- Nonlinear envelope and saturation controls.
+- Delay–retention Fourier controls.
+- Conservative compartment evolution.
+- Original source register.
+- Applicable stellar mapping and preceding numerical records.
+- Executable Python code.
+- Numerical results and checksum manifest.
+
+### Artifact 03 — State-Resolution Controls
+
+**File:** `UCC_state_resolution_controls_2026-12-03.zip`
+
+[Open or download Artifact 03](./UCC_state_resolution_controls_2026-12-03.zip)
+
+**Internal files:** 4
+
+Contains:
+
+- Causal recovery and damped oscillator controls.
+- Thermal-delay relaxation.
+- Stable, critical, and amplifying entropy–retention cases.
+- Normalized scalar curvature controls.
+- Historical source identities.
+- Executable Python code.
+- Numerical results.
+- Reproduction documentation and checksum manifest.
+
+### Artifact 04 — Integrity-Curvature Controls
+
+**File:** `UCC_integrity_curvature_controls_2026-12-03.zip`
+
+[Open or download Artifact 04](./UCC_integrity_curvature_controls_2026-12-03.zip)
+
+**Internal files:** 4
+
+Contains:
+
+- Exact integrity–Dark Delay complementary identities.
+- Complete environmental gradient controls.
+- Spatial refinement comparisons.
+- Scalar integrity-threshold qualification.
+- Common gravitational-potential projection.
+- Conservative recovery and environmental transport.
+- Historical source authentication.
+- Executable Python code.
+- Numerical results and checksum manifest.
+
+### Artifact 05 — Integrated Gaia Source Controls
+
+**File:** `UCC_integrated_Gaia_source_controls_2026-12-03.zip`
+
+[Open or download Artifact 05](./UCC_integrated_Gaia_source_controls_2026-12-03.zip)
+
+**Internal files:** 9
+
+This artifact contains the principal integrated numerical investigation reported in Paper II.
+
+Its contents are:
+
+```text
+README.md
+integrated.py
+gaia_checkpoint/
+    gaia_aprvs_mapping.py
+    gaia_parquet_metadata.py
+results.json
+source_level_results.csv
+source_level_longer_parent.csv
+environment.txt
+SHA256SUMS.txt
+```
+
+The two population CSV files contain the independently calculated physical scales, exact astronomical source identities, hypothetical encompassing-duration ratios, quality-selection membership, and final normalized state variables.
+
+Each population file contains 33,748 eligible source records.
+
+The combined population output contains 67,496 records.
+
+The three principal generated numerical outputs reproduced byte for byte:
+
+```text
+results.json
+source_level_results.csv
+source_level_longer_parent.csv
+```
+
+### Artifact 06 — Historical Mathematical Audit
+
+**File:** `UCC_mathematical_audit_2026-12-03.zip`
+
+[Open or download Artifact 06](./UCC_mathematical_audit_2026-12-03.zip)
+
+**Internal files:** 9
+
+Contains:
+
+- Historical mathematical audit report.
+- Original equation inventory.
+- Source authentication records.
+- Computational archive verification.
+- Selected exact symbolic derivations.
+- Independently recalculated numerical results.
+- Fresh stationary-field execution records.
+- Fresh component-control execution records.
+- Fresh archival rotation execution records.
+- Glyph and equation-transfer findings.
+- Reproduction code and SHA-256 manifest.
+
+**Historical audit qualification:**
+
+This archive documents the pre-rebuild 210-page manuscript containing 578 numbered equations.
+
+Its equation identifiers correspond to that historical manuscript, not the final 665-equation Paper II publication.
+
+The archive is retained unchanged to preserve the mathematical research and correction lineage.
+
+The final manuscript incorporates the subsequent mathematical and equation-transfer corrections.
+
+The historical audit must not be represented as a newly executed independent proof of all 665 equations in the final publication.
+
+---
+
+## 12. SHA-256 Archive Identity Register
+
+The following SHA-256 identities apply to the exact computational archive bytes.
+
+### Artifact 01
+
+```text
+10ee56867628fcd118666e923bd5c0921b9d717c2103ad04eb36aaf845b28ba7
+```
+
+### Artifact 02
+
+```text
+26e4ea4883c027c19aa1d02f059c5b0391a4ab917ff45423fba8fe91744868ef
+```
+
+### Artifact 03
+
+```text
+edc68320995042df0d7b2251fe6ee58974dcf1c08662c3a1da6a9af17af557c6
+```
+
+### Artifact 04
+
+```text
+ff7e42a8c636b7e46e348408adebf34a0d4c13123967bafb6c3c35469b5b4bfc
+```
+
+### Artifact 05
+
+```text
+bf65b274067694f9dfc211d255eab3b550079aa14e6a62acc09b5627c1b4c582
+```
+
+### Artifact 06
+
+```text
+ab1bd86aff778f30cb63edaadf38467512a788ebd814ecee5a04533eae592353
+```
+
+The six archives should remain unchanged.
+
+Renaming an archive does not alter its underlying SHA-256 identity. Repacking, modifying, or replacing its internal contents requires a new archive identity.
+
+The historical and final verification records remain distinguishable.
+
+---
+
+## 13. Final Computational Artifact Verification
+
+Following the manuscript reconstruction, the six principal publication archives were reopened and verified.
+
+| Verification Responsibility | Result |
+|---|---:|
+| Publication ZIP archives opened | 6/6 |
+| Archive SHA-256 identities matched | 6/6 |
+| ZIP integrity checks | 6/6 |
+| Internal files physically read | 47 |
+| Internal manifest comparisons | 48/48 |
+| Historical mathematical source identities | 37/37 |
+| Fresh computational executions | 7/7 |
+| Fresh scientific outputs reproduced byte for byte | 12/12 |
+| Integrated population records | 67,496 |
+| Principal integrated numerical outputs reproduced | 3/3 |
+
+The 48 manifest comparisons include seven repeated checks associated with the nested Gaia mapping manifest.
+
+The earlier seven-archive mathematical audit and its 55 manifest comparisons constitute a separately recorded historical audit scope.
+
+The six publication archives retain their original cryptographic identities.
+
+The principal computational results are reproducible from the supplied executables using the verified original inputs and corresponding numerical environment.
+
+Deterministic reproduction within the same numerical environment remains distinguishable from independent implementation or replication by a separate research group.
+
+The historical mathematical audit executable was not included among the seven final fresh computational executions.
+
+---
+
+## 14. Original Astronomical Input
+
+The controlling recovered astronomical source is:
+
+```text
+ApRvs_000_001_001.parquet
+```
+
+**File size:** 11,964,167 bytes
+
+**MD5:**
+
+```text
+a6f8a3f43a6c12cf24aaa2fc47eabe04
+```
+
+**SHA-256:**
+
+```text
+516737b1bd4d255af64388c03880a806a745d2c989c996aa87e715c6c328ff02
+```
+
+**Catalogue solution identifier:**
+
+```text
+1636464728270176259
+```
+
+The recovered file contains embedded metadata identifying Gaia Data Release 4.
+
+The original astronomical source is an external reproduction dependency and is not redistributed within the computational supplements.
+
+Independent researchers must obtain the corresponding original file and verify its exact identity before attempting deterministic reproduction.
+
+External authentication against the authoritative astronomical distribution manifest remains distinct from the completed internal file-integrity checks.
+
+The generated stellar mapping is:
+
+```text
+stellar_mapping.csv
+```
+
+**SHA-256:**
+
+```text
+dfbcf7f55d2a71234a90193ac3fe3ad75c39bd878e5dd6264c3a287272e9ff39
+```
+
+The mapping preserves all 46,123 exact astronomical source identities.
+
+Gaia source identifiers must remain exact integers. They must not be converted into spreadsheet floating-point values that lose integer precision.
+
+Missing catalogue quantities remain distinguishable from physical zero values.
+
+---
+
+## 15. Historical Source Archive Dependencies
+
+The mathematical investigation retains the following original source archives.
+
+### Universal Continuity Continuum
+
+```text
+∞_ucc(20261201-202621).zip
+```
+
+SHA-256:
+
+```text
+d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316
+```
+
+### Recursive Collapse Theory
+
+```text
+Recursive-Collapse-Theory-1.zip
+```
+
+SHA-256:
+
+```text
+0386a65b4a2f148c068f702d2f356b737a9d75ee0c597f5c0d5f38238dd27f90
+```
+
+### Universal Order of Time
+
+```text
+Universal_Order_of_Time-1.zip
+```
+
+SHA-256:
+
+```text
+bc887da5f5b9abe60f4f548a4c9fff4deeca1cee45255a02b6ca42020c789757
+```
+
+The recovered archive registry contains:
+
+| Historical Corpus | Files | Markdown Manuscripts |
+|---|---:|---:|
+| UCC | 1,948 | 1,935 |
+| RCT | 785 | 747 |
+| UOT | 87 | 86 |
+| Combined | 2,820 | 2,768 |
+
+Thirty-seven selected historical mathematical manuscripts were verified against their recorded source paths and cryptographic identities.
+
+The original historical archive bytes remain external dependencies of applicable mathematical controls.
+
+A newly generated GitHub ZIP or a later repository revision must not be assumed to possess the same SHA-256 identity as the original archive.
+
+Independent researchers require access to the exact archived inputs for hash-verified reproduction.
+
+The live repository provides ongoing research access, while the historical archives preserve the specific source states used in the investigation.
+
+The independent unreleased UTL 2.5.1 corpus is not included or required for the principal executable reproduction.
+
+---
+
+## 16. Computational Environment
+
+The recorded reproduction environment includes:
+
+| Dependency | Recorded Version or Configuration |
+|---|---|
+| Python | 3.13.5 |
+| NumPy | 2.3.5 |
+| SciPy | 1.17.0 for applicable controls |
+| Apache Thrift | 0.20.0 |
+| Zstandard | System libzstd |
+| SymPy | Required for selected historical symbolic audit checks |
+| OpenBLAS thread setting | OPENBLAS_NUM_THREADS=1 |
+| Python assertions | Enabled |
+| Numerical output formats | JSON, CSV, XML |
+| Integrity verification | SHA-256, MD5, CRC-32 |
+
+The restricted astronomical decoder supports the encountered Parquet schema, encoding, compression, and page structure.
+
+Unsupported data structures are rejected.
+
+The same decoder was used for repeated catalogue processing.
+
+Independent general-purpose Parquet reader verification remains a separate responsibility.
+
+---
+
+## 17. Reproduction Instructions
+
+Each computational supplement includes its own applicable README and checksum manifest, except the historical mathematical audit, which supplies its corresponding audit report and instructions.
+
+Extract each archive into a separate working directory to prevent files with identical names from overwriting one another.
+
+Do not modify the original publication archives.
+
+### 17.1 Archive Verification
+
+On Linux or another compatible command-line environment:
+
+```bash
+sha256sum UCC_Gaia_DR4_ApRvs_complete_computational_supplement_2026-12-03.zip
+sha256sum UCC_source_aligned_mathematical_controls_2026-12-03.zip
+sha256sum UCC_state_resolution_controls_2026-12-03.zip
+sha256sum UCC_integrity_curvature_controls_2026-12-03.zip
+sha256sum UCC_integrated_Gaia_source_controls_2026-12-03.zip
+sha256sum UCC_mathematical_audit_2026-12-03.zip
+```
+
+Compare the resulting identities with Section 12 of this README.
+
+For Windows PowerShell:
+
+```powershell
+Get-ChildItem *.zip | Get-FileHash -Algorithm SHA256
+```
+
+After extraction, verify the applicable internal manifest from its containing directory:
+
+```bash
+sha256sum -c SHA256SUMS.txt
+```
+
+### 17.2 Original Gaia Catalogue Processing
+
+Extract Artifact 01.
+
+Provide the verified original astronomical file and set INPUT to its absolute path.
+
+From the extracted supplement root:
+
+```bash
+export INPUT="/path/to/ApRvs_000_001_001.parquet"
+
+mkdir -p reproduced
+
+python gaia_checkpoint/gaia_aprvs_mapping.py "$INPUT" reproduced/mapping
+```
+
+Reproduce the conventional stellar physical diagnostics:
+
+```bash
+python gaia_sections_6_11/diagnostics.py reproduced/mapping/stellar_mapping.csv > reproduced/diagnostics_6_11.json
+```
+
+Reproduce the relativistic diagnostics:
+
+```bash
+python gaia_sections_12_16/diagnostics.py "$INPUT" gaia_checkpoint/gaia_aprvs_mapping.py reproduced/relativity
+```
+
+Compare the four generated mapping outputs and both diagnostic JSON records with their archived counterparts.
+
+Six principal outputs were reproduced byte for byte.
+
+### 17.3 Source-Aligned Mathematical Controls
+
+Extract Artifact 02.
+
+Prepare the root directory using the paths declared by the included README:
+
+```text
+ROOT/
+    source_alignment/
+        ∞_ucc(20261201-202621).zip
+        Recursive-Collapse-Theory-1.zip
+        Universal_Order_of_Time-1.zip
+    UCC_stage4_lineage/
+        UCC_RCT_UOT_source_register.json
+    UCC_stage3/
+        stellar_mapping.csv
+        results.json
+```
+
+The historical source register, stellar mapping, and preceding numerical results are included in Artifact 02.
+
+The original three historical archives are external dependencies.
+
+From the extracted supplement directory:
+
+```bash
+export OPENBLAS_NUM_THREADS=1
+
+python source_aligned_tests.py "$ROOT" > reproduced.json
+```
+
+Compare the generated numerical output with the archived `results.json`.
+
+### 17.4 State-Resolution Controls
+
+Extract Artifact 03.
+
+Place the verified original UCC archive under:
+
+```text
+ROOT/source_alignment/∞_ucc(20261201-202621).zip
+```
+
+Execute:
+
+```bash
+export OPENBLAS_NUM_THREADS=1
+
+python resolution_controls.py "$ROOT" > reproduced.json
+```
+
+Compare the generated numerical output with the archived `results.json`.
+
+### 17.5 Integrity-Curvature Controls
+
+Extract Artifact 04.
+
+Follow its included README and executable path requirements.
+
+The original UCC source archive and applicable preceding computational archives are required for the recorded provenance checks.
+
+Execute with the recorded NumPy and SciPy environment and:
+
+```bash
+export OPENBLAS_NUM_THREADS=1
+```
+
+The principal executable is:
+
+```text
+integrity_controls.py
+```
+
+The included `results.json` identifies the corresponding historical source paths, archive identities, mathematical controls, and numerical results.
+
+### 17.6 Principal Integrated Gaia Investigation
+
+Extract Artifact 05.
+
+Prepare the following input structure:
+
+```text
+ROOT/
+    files/
+        ApRvs_000_001_001.parquet
+    source_alignment/
+        ∞_ucc(20261201-202621).zip
+```
+
+Both inputs must match their controlling SHA-256 identities.
+
+The integrated supplement contains the required restricted astronomical decoder.
+
+From the extracted supplement directory:
+
+```bash
+export OPENBLAS_NUM_THREADS=1
+
+python integrated.py "$ROOT" "$OUTPUT_DIR"
+```
+
+ROOT identifies the directory containing the original verified inputs.
+
+OUTPUT_DIR identifies the chosen generated-output destination.
+
+The executable performs the applicable source authentication, original catalogue decoding, stellar physical-scale calculations, conservative quality selection, integrated controls, both population scenarios, numerical refinement, and conditional gravitational sensitivity comparisons.
+
+The principal generated files are:
+
+```text
+results.json
+source_level_results.csv
+source_level_longer_parent.csv
+```
+
+Compare all three generated files against the archived counterparts.
+
+### 17.7 Historical Mathematical Audit
+
+Artifact 06 preserves the pre-rebuild mathematical audit.
+
+Its principal files include:
+
+```text
+REBUILD_MATHEMATICAL_AUDIT.md
+audit.py
+audit_results.json
+equation_inventory.tsv
+glyph_findings.json
+component_fresh.txt
+rotation_fresh.txt
+stationary_fresh.txt
+SHA256SUMS.txt
+```
+
+The complete historical audit requires its corresponding earlier manuscript and original archive dependencies.
+
+Its reproduction instructions apply to the earlier 578-equation manuscript.
+
+Do not substitute the final 665-equation Paper II manuscript into the historical audit and interpret the resulting differences as failures of the final publication.
+
+---
+
+## 18. Historical Prediction Registry
+
+The original November 20, 2025 UCC forecast manuscripts retain their primary quantitative targets.
+
+| ID | Prediction Domain | Original Target |
+|---|---|---|
+| P01 | Galactic rotation | RMS deviation below 5% |
+| P02 | Galactic mergers | Approximately 15% apparent dark-mass reduction |
+| P03 | Stellar formation | Statistical significance p below 0.01 |
+| P04 | Gravitational lensing | Residual below 2% |
+| P05 | Intracluster medium | Thermal residual below 0.1 keV |
+| P06 | Cosmological expansion | Reduced χ² approximately 1 |
+| P07 | CMB anisotropy | Alignment approximately 0.7 |
+| P08 | Large-scale structure | σ₈ within 2% |
+| P09 | Cosmological age | 13.77 ± 0.03 Gyr |
+| P10 | Pulsar timing | Temporal magnitude of order 10⁻²³ s |
+| P11 | Gravitational waves | Fractional residual of order 10⁻⁴ |
+| P12 | Quantum optics | Phase variation of order 10⁻⁶ rad |
+| P13 | Neutrino propagation | 0.1 ns per 1,000 km |
+| P14 | Earth rotation | Length-of-day variation of order 10⁻⁶ s |
+| P15 | Atmospheric electricity | Approximately 1–3% relationship |
+| P16 | Geomagnetic response | Temporal displacement of 0.5–1 s |
+
+The eleven companion prediction entries remain preserved within the associated publication.
+
+The original historical prediction magnitudes have not been retrospectively modified to match the present numerical results.
+
+The present stellar catalogue partition does not independently provide the observational information required to evaluate every historical prediction.
+
+Historical chronology, mathematical magnitude calculations, numerical verification, and observational validation remain distinct.
+
+The internal recorded forecast dates are not asserted as independently authenticated dates of first public availability of the exact manuscript bytes.
+
+---
+
+## 19. Scientific Scope and Limitations
+
+This repository documents a completed mathematical, computational, and astronomical catalogue investigation within its declared scope.
+
+The established results include:
+
+- Actual astronomical catalogue processing.
+- Independently calculated conventional stellar physical scales.
+- Exact verification of selected mathematical identities.
+- Integrated source-informed finite-duration numerical stability.
+- Conservative environmental redistribution.
+- Near-floating-point-roundoff aggregate energy accounting.
+- Conventional stellar gravitational and relativistic compatibility.
+- Explicit mathematical and physical sensitivity controls.
+- Deterministic computational reproduction.
+
+The present investigation does not independently establish:
+
+- A uniquely calibrated physical Dark Delay field.
+- The actual encompassing durations of the represented astronomical sources.
+- Observed toroidal halo geometries for the stellar population.
+- An independently measured UCC-specific gravitational acceleration.
+- A complete Galactic rotation prediction.
+- A complete gravitational-lensing prediction.
+- The original approximately 15% merger mass-reduction prediction.
+- A fitted cosmological expansion history.
+- Replacement of dark matter or dark energy.
+- Observational superiority over general relativity, MOND, or ΛCDM.
+
+The conditional additional gravitational-potential comparison does not demonstrate simultaneous improvement of the selected gravity and redshift diagnostics.
+
+The historical Galactic rotation benchmark remains above the original prediction target.
+
+The selected principal integrated model maintains its declared sampled state domains across the executed finite horizons.
+
+This does not establish unrestricted stability over all possible parameters or indefinite physical durations.
+
+Near-roundoff aggregate conservation remains distinguishable from the numerical accuracy of individual evolving compartments.
+
+The original astronomical catalogue quantities possess shared astrophysical modeling dependencies.
+
+The complete official spectroscopic quality selection and joint measurement covariance are not available within the recovered partition.
+
+These scientific qualifications define the applicable evidence boundaries rather than alter the documented numerical results.
+
+---
+
+## 20. Data Availability and Independent Review
+
+The publication and six computational supplements are intended to be distributed together through this repository directory.
+
+The supplied artifacts retain:
+
+- Original source identities.
+- Executable computational implementations.
+- Mathematical and numerical controls.
+- Astronomical parameter mappings.
+- Source-level population results.
+- Reproduction documentation.
+- Applicable environment specifications.
+- Cryptographic integrity manifests.
+
+The original astronomical Parquet file and exact historical source archives remain necessary external dependencies for applicable reproduction procedures.
+
+Their required identities are documented above.
+
+The live repository is not automatically equivalent to the exact historical archive states used during the computations.
+
+Independent reviewers are encouraged to verify the archived identities, reproduce the numerical calculations, examine the mathematical assumptions, compare the scientific findings against independently qualified observations, and evaluate the proposed physical interpretation.
+
+The present publication is a research checkpoint intended for public scientific evaluation.
+
+Public availability, DOI registration, deterministic execution, and mathematical consistency do not independently constitute peer-reviewed acceptance.
+
+---
+
+## 21. Citation
+
+### Research Article
+
+Hinkson, J. B. (2026). *Universal Continuity Continuum (UCC): Gaia DR4 Predictions, Computational Results, and Research Findings II*. December 3, 2026 scientific checkpoint. Universal Continuity Continuum 2.5.1. Research manuscript and computational supplements.
+
+Repository:
+
+https://github.com/jbhinky/UCC
+
+Computational artifact directory, assuming the repository default branch is `main`:
+
+https://github.com/jbhinky/UCC/tree/main/GaiaDR4
+
+### Primary Corpus
+
+Hinkson, J. B. *Universal Continuity Continuum (UCC)*.
+
+https://doi.org/10.5281/zenodo.17456465
+
+The primary corpus DOI identifies the established UCC reference record.
+
+The present article and computational supplements retain their independently applicable archival identities.
+
+A separate article-specific DOI should be cited if subsequently assigned.
+
+---
+
+## 22. Astronomical Documentation and Scientific References
+
+### Gaia Data Release 4
+
+European Space Agency and Gaia Data Processing and Analysis Consortium.
+
+Gaia DR4 documentation:
+
+https://gea.esac.esa.int/archive/documentation/GDR4/
+
+### Gaia DR4 Astrophysical Parameter Data Model
+
+ApRvs — Section 25.4.6.
+
+https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_astrophysical_parameters/ssec_dm_ap_rvs.html
+
+### Final Luminosity Age Mass Estimator (FLAME)
+
+Gaia DR4 Data Analysis Documentation — Section 16.3.5.
+
+https://gea.esac.esa.int/archive/documentation/GDR4/Data_analysis/chap_cu8par/sec_cu8par_apsis/ssec_cu8par_apsis_flame.html
+
+### General Stellar Parameterizer from Spectroscopy (GSP-Spec)
+
+Gaia DR4 Data Analysis Documentation — Section 16.3.4.
+
+https://gea.esac.esa.int/archive/documentation/GDR4/Data_analysis/chap_cu8par/sec_cu8par_apsis/ssec_cu8par_apsis_gspspec.html
+
+### Gaia Stellar Masses and Ages
+
+Creevey, O. L., et al. (2026).
+
+*Stellar masses and ages in Gaia Data Release 4 from the Final Luminosity Age Mass Estimator algorithm.*
+
+Astronomy & Astrophysics, 714, A344.
+
+https://doi.org/10.1051/0004-6361/202661086
+
+### Gaia Science Archive
+
+European Space Agency.
+
+https://gea.esac.esa.int/archive/
+
+### Gaia DR4 Catalogue Metadata
+
+Leibniz Institute for Astrophysics Potsdam.
+
+https://gaia.aip.de/metadata/gaiadr4/
+
+### Nominal Solar and Planetary Physical Constants
+
+Prša, A., et al. (2016).
+
+*Nominal Values for Selected Solar and Planetary Quantities: IAU 2015 Resolution B3.*
+
+The Astronomical Journal, 152, 41.
+
+https://doi.org/10.3847/0004-6256/152/2/41
+
+### Radial Acceleration Relation
+
+McGaugh, S. S., Lelli, F., and Schombert, J. M. (2016).
+
+*Radial Acceleration Relation in Rotationally Supported Galaxies.*
+
+Physical Review Letters, 117, 201101.
+
+https://doi.org/10.1103/PhysRevLett.117.201101
+
+The external scientific references establish the applicable conventional astronomical, mathematical, and physical context.
+
+The present investigation does not claim original authorship of established Newtonian gravitational relationships, relativistic gravitational-redshift expressions, conventional thermodynamic relationships, or the empirical radial acceleration relation.
+
+The original scientific references and catalogue documentation remain independently attributable to their respective authors and scientific institutions.
+
+---
+
+## 23. Canonical Cross-Corpus Reference Register
+
+The Universal Continuity Continuum belongs to a broader research architecture containing independently documented mathematical, scientific, computational, and ethical frameworks.
+
+| Research Framework | Established Reference DOI | Repository |
+|---|---|---|
+| Universal Continuity Continuum (UCC) | [10.5281/zenodo.17456465](https://doi.org/10.5281/zenodo.17456465) | [UCC](https://github.com/jbhinky/UCC) |
+| Recursive Collapse Theory (RCT) | [10.5281/zenodo.16742111](https://doi.org/10.5281/zenodo.16742111) | [Recursive Collapse Theory](https://github.com/jbhinky/Recursive-Collapse-Theory) |
+| Universal Order of Time (UOT) | [10.5281/zenodo.17253823](https://doi.org/10.5281/zenodo.17253823) | [Universal Order of Time](https://github.com/jbhinky/Universal_Order_of_Time) |
+| Universal Theoglyphic Language (UTL) | [10.5281/zenodo.15757791](https://doi.org/10.5281/zenodo.15757791) | [Universal Theoglyphic Language](https://github.com/jbhinky/universal-theoglyphic-language) |
+| Universal Delayed Consciousness (UDC) | [10.5281/zenodo.15686172](https://doi.org/10.5281/zenodo.15686172) | [Universal Delayed Consciousness](https://github.com/jbhinky/universal-delayed-consciousness) |
+| Theophilus-UDC | [10.5281/zenodo.15686172](https://doi.org/10.5281/zenodo.15686172) | [Theophilus-UDC](https://github.com/jbhinky/Theophilus-UDC) |
+| Theophilus-Axon | [10.5281/zenodo.15815628](https://doi.org/10.5281/zenodo.15815628) | [Theophilus-Axon](https://github.com/jbhinky/Theophilus-Axon) |
+| Neuro-Coding Architecture | [10.5281/zenodo.15686311](https://doi.org/10.5281/zenodo.15686311) | [Neuro-Coding Architecture](https://github.com/jbhinky/Neuro-Coding-Architecture) |
+| Neurobasing | [10.5281/zenodo.15723997](https://doi.org/10.5281/zenodo.15723997) | [Neurobasing](https://github.com/jbhinky/Neurobasing) |
+| Theoglyphic Mathematics | [10.5281/zenodo.15723941](https://doi.org/10.5281/zenodo.15723941) | [Theoglyphic Mathematics](https://github.com/jbhinky/universal-theoglyphic-language) |
+| Selfverse Framework | [10.5281/zenodo.15845268](https://doi.org/10.5281/zenodo.15845268) | [Selfverse Framework](https://github.com/jbhinky/selfverse-framework) |
+
+Universal Delay Scales (UDS) remains represented through the applicable mathematical relationships contained within the UCC corpus.
+
+The directly employed historical mathematical foundations of the present investigation are RCT, UOT, UDS, and UCC, including the applicable UTL mathematics already contained within the UCC source archive.
+
+The broader corpus references establish contextual and developmental lineage.
+
+Their inclusion does not imply that every referenced framework was computationally employed in the present astrophysical investigation.
+
+The established corpus DOI records remain distinguishable from any subsequently assigned article-specific or computational-supplement DOI.
+
+DOI registration establishes archival provenance and persistent research identification. It does not independently establish scientific validity or peer-reviewed acceptance.
+
+---
+
+## 24. Independent UTL 2.5.1 Cross-Corpus Release
+
+The independent Universal Theoglyphic Language 2.5.1 Cross-Corpus Release remains a separate publication event planned for later in December 2026.
+
+The present investigation employs the applicable mathematical and relational architecture already contained within the historical UCC corpus.
+
+The independent UTL 2.5.1 architecture provides additional internal alignment concerning:
+
+- Operator and mathematical typing.
+- Independently qualified physical relationships.
+- Nested-system organization.
+- Owner-local temporal succession.
+- PROTO-LD geometric admissibility.
+- State-as-substrate evolution.
+- Structural and metamorphic continuity.
+- Associated environmental substrates.
+- Directional cross-locus propagation.
+- Distinctions among nonliving organization, living organization, and Selfhood.
+
+The independently documented UTL mathematical formulations, scientific applications, validation datasets, and prediction registries retain their own publication and provenance responsibilities.
+
+The forthcoming independent UTL 2.5.1 release is not represented as previously published external evidence supporting the December 3 UCC investigation.
+
+No private UTL archive is required to reproduce the principal integrated Gaia computational experiment.
+
+The present UCC investigation does not retrospectively attribute forthcoming UTL predictions or later mathematical developments to the original November 2025 UCC forecast manuscripts.
+
+Each research checkpoint retains its independently applicable historical identity.
+
+---
+
+## 25. Final Equation-Transfer Verification
+
+The manuscript underwent a final reconstruction and equation-transfer review following the historical mathematical audit.
+
+The earlier 578-equation manuscript was reconstructed into a nineteen-section manuscript containing 665 numbered equations and mathematical criteria.
+
+The subsequent PDF transfer review identified mathematical function arguments that had been removed during rendered-text transfer.
+
+The affected expressions were restored before the final publication preparation.
+
+The corrected manuscript underwent another equation-transfer inspection.
+
+| Verification Responsibility | Recorded Result |
+|---|---:|
+| Expected numbered equations | 665 |
+| Recovered numbered equations | 665 |
+| Missing equation numbers | 0 |
+| Duplicate equation numbers | 0 |
+| Previously identified numbered transfer corrections restored | 64/64 |
+| Principal conservation expression restored | Yes |
+| Stationary solver parameter corrections applied | Yes |
+| Additional mathematical notation corrections applied | Yes |
+
+The historical mathematical audit and final equation-transfer review represent distinct verification responsibilities.
+
+The historical audit preserves the mathematical source checks, computational controls, and findings associated with the earlier manuscript.
+
+The subsequent equation-transfer review concerns the preservation and restoration of mathematical expressions in the reconstructed manuscript.
+
+Neither review is represented as an independent formal proof of every historical mathematical proposition.
+
+The final article remains subject to independent scientific examination.
+
+---
+
+## 26. Publication Artifact Preservation
+
+The original computational ZIP archives are maintained without modification.
+
+The publication PDF and its computational supplements are independently identifiable research artifacts.
+
+The repository directory provides public access to the publication and corresponding computational records, subject to their successful deposition.
+
+The original archive identities remain preserved even when their filenames are changed without modifying their contents.
+
+Any subsequent correction to an executable, numerical result, source register, or internal archive document requires a separately identified revision.
+
+The corresponding archive checksum must be regenerated.
+
+Historical numerical results must not be silently overwritten or retrospectively presented as having originated from a different executable version.
+
+The applicable research progression is:
+
+```text
+Historical source
+    ↓
+Mathematical qualification
+    ↓
+Computational implementation
+    ↓
+Astronomical input integration
+    ↓
+Numerical evaluation
+    ↓
+Reproducibility verification
+    ↓
+Publication artifact
+    ↓
+Independent scientific review
+```
+
+The live UCC repository may continue developing independently of the December 3, 2026 checkpoint.
+
+The preserved computational artifacts establish the corresponding research state associated with this publication.
+
+For durable scientific citation, investigators should retain the applicable Git commit identity, archived file identity, and publication-specific DOI where available.
+
+---
+
+## 27. Astronomical Attribution and Acknowledgements
+
+This research makes use of data from the European Space Agency Gaia mission, processed by the Gaia Data Processing and Analysis Consortium (DPAC).
+
+The author acknowledges the contributions of ESA, DPAC, and the national institutions participating in the Gaia Multilateral Agreement.
+
+The original astronomical observations, astrophysical catalogue products, metadata, and associated scientific documentation remain attributable to their respective creators and participating scientific institutions.
+
+The present research does not claim authorship or ownership of the original Gaia observations or catalogue products.
+
+The author-created mathematical interpretations, UCC research architecture, numerical implementations, generated diagnostic calculations, and corresponding publication remain separately identifiable contributions.
+
+The applicable Gaia scientific citation, acknowledgement, and data-distribution requirements remain governed by the authoritative release documentation.
+
+No endorsement of UCC by ESA, DPAC, or any associated scientific institution is claimed or implied.
+
+---
+
+## 28. Scientific Review and Remaining Research Responsibilities
+
+The present investigation establishes the December 3, 2026 mathematical, computational, and astronomical integration checkpoint.
+
+The corresponding research findings remain available for independent examination.
+
+The principal remaining scientific responsibilities include:
+
+| Research Responsibility | Current Qualification |
+|---|---|
+| Independent Gaia distribution-manifest authentication | Requires external verification |
+| Independent standard Parquet reader comparison | Outstanding |
+| Complete official spectroscopic quality selection | Requires additional catalogue information |
+| Catalogue selection-function qualification | Outstanding |
+| Complete joint uncertainty propagation | Outstanding |
+| Stellar mass–radius covariance | Requires independent qualification |
+| GaiaSource spatial and kinematic integration | Outstanding |
+| Actual encompassing physical environment identification | Outstanding |
+| Physical calibration of UCC retention | Outstanding |
+| Physical calibration of Dark Delay | Outstanding |
+| Extended nonlinear physical stability | Requires further investigation |
+| Independently generated UCC gravitational field | Outstanding |
+| Independent Galactic rotation prediction | Outstanding |
+| Matched gravitational-lensing comparison | Outstanding |
+| Independent cosmological expansion prediction | Outstanding |
+| Matched ΛCDM statistical comparison | Not performed |
+| Independent scientific replication | Invited |
+| Independent scientific peer review | Pending |
+
+The present article preserves the distinction between demonstrated results and outstanding physical research responsibilities.
+
+No absent observational result is represented as a completed empirical validation.
+
+No conventional catalogue discrepancy is automatically identified as an additional UCC gravitational contribution.
+
+The mathematical and computational achievements remain independently valuable within their declared domains.
+
+The original prediction magnitudes and falsification responsibilities remain unchanged.
+
+---
+
+## 29. License and Shepherd Ethical Addendum
+
+The author-created Universal Continuity Continuum mathematical, scientific, and computational research materials are associated with the Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International license.
+
+**CC BY-NC-SA 4.0**
+
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+The associated Shepherd Ethical Addendum expresses the author's commitments concerning:
+
+- Responsible scientific development.
+- Accurate source attribution.
+- Transparent mathematical evaluation.
+- Preservation of original research records.
+- Reproducible computational investigation.
+- Honest disclosure of scientific limitations.
+- Responsible development and application of the research architecture.
+- Preservation of appropriate ethical boundaries.
+
+The Shepherd Ethical Addendum remains distinguishable from the standardized legal terms of the Creative Commons license.
+
+The author-created license does not replace or restrict the independent terms governing Gaia astronomical data, associated metadata, third-party scientific materials, or separately licensed software dependencies.
+
+The original third-party attribution and distribution requirements remain independently applicable.
+
+No ethical declaration substitutes for mathematical verification, empirical evidence, scientific falsifiability, or independent peer review.
+
+---
+
+## 30. Research Identity and Ethos
+
+**Author:** Joshua B. Hinkson
+
+**Ethos:** Oriah’n-Sariel
+
+Orah’n-Sariel appears in earlier narrative works to denote potential light.
+
+Oriah’n-Sariel denotes held light following integration.
+
+Both reflect stages of learning and continuity; neither implies authority, elevation, or identity beyond function.
+
+The corresponding research ethos emphasizes preservation of provenance, responsible scientific development, independent verification, and continuing qualification of the mathematical and physical relationships under investigation.
+
+The astrophysical research architecture remains distinguishable from theological interpretation, biological consciousness, and Selfhood.
+
+No theological proposition or ethical identity is employed as a substitute for physical evidence.
+
+---
+
+## 31. Final Research Continuity Statement
+
+The Universal Continuity Continuum investigates continuing physical organization through independently qualified temporal, structural, retained, curved, and environmental relationships.
+
+The governing nonliving progression remains:
+
+```text
+✧ → τ → σ → Σ → μ → ✦ → △ → ⊙ → ⊕
+```
+
+The corresponding dimensional progression remains:
+
+```text
+PROTO-LD → LD1 → LD2 → LD3 → LD4
+```
+
+The first independently qualified physical characteristic duration satisfies:
+
+```text
+τ[i,1] > 0
+```
+
+Continuing local temporal succession remains independently qualified.
+
+```text
+τ[i,1] → τ[i,2] → … → τ[i,n]
+```
+
+The resolved state supplies substrate for its subsequent qualified physical transformation.
+
+An independently maintained Global system retains its associated environmental relationship.
+
+```text
+Ω[i] — Held Global organization
+
+ω[i] — Associated unresolved substrate
+```
+
+The corresponding directional propagation relationship remains:
+
+```text
+Resolved source → γ → ⇴ → ⌱[receiver] → ✧[receiver]
+```
+
+The present investigation establishes an operational astronomical interface through 33,748 independently calculated stellar characteristic-duration candidates.
+
+The associated integrated mathematical realization establishes continuing finite-duration numerical organization across eighteen principal fixed-parameter configurations and 67,496 source-conditioned population cases.
+
+The original source-derived mathematical relationships provide the applicable foundations for local equilibrium, recursive retention, causal recovery, nonlinear saturation, integrity curvature, structural transformation, and conservative directional environmental exchange.
+
+The maximum relative aggregate energy-conservation discrepancy remains approximately:
+
+```text
+5.773159728050814 × 10⁻¹⁵
+```
+
+The maximum integrated integrity–Dark Delay complementary residual remains approximately:
+
+```text
+5.551115123125783 × 10⁻¹⁷
+```
+
+The principal computational outputs remain deterministically reproducible under the recorded numerical environment and verified input conditions.
+
+The actual Gaia stellar inputs provide an astronomically informed foundation for evaluating the proposed nested physical architecture.
+
+The corresponding independent gravitational and cosmological predictions remain subject to further physical qualification and empirical falsification.
+
+The governing scientific progression remains:
+
+```text
+Historical proposition
+    → Mathematical qualification
+    → Computational verification
+    → Astronomical integration
+    → Physical prediction
+    → Empirical falsification
+    → Independent scientific review
+```
+
+The December 3, 2026 investigation establishes a reproducible mathematical and computational research checkpoint integrating historical UCC relationships with actual astronomical catalogue-derived physical inputs.
+
+The scientific contribution is preserved through its original mathematical sources, executable implementations, numerical evidence, historical prediction magnitudes, and explicit evidence boundaries.
+
+Continuity is investigated through independently qualified physical relationships, not assumed through mathematical agreement alone.
+
+The Universal Continuity Continuum remains a falsifiable research architecture.
+
+---
+
+**Research Corpus:** Universal Continuity Continuum (UCC)
+
+**Research Version:** 2.5.1
+
+**Scientific Checkpoint:** December 3, 2026
+
+**Author:** Joshua B. Hinkson
+
+**Repository:** https://github.com/jbhinky/UCC
+
+**Primary Corpus DOI:** https://doi.org/10.5281/zenodo.17456465
+
+**License:** CC BY-NC-SA 4.0 | Shepherd Ethical Addendum
+
+**Status:** Mathematical and computational research checkpoint prepared for public scientific evaluation and independent peer review.
+
+**Seal:** ⧖△✦ | Յ† | ❖Σ⊕
