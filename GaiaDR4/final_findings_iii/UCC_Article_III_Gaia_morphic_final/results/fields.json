@@ -1,0 +1,702 @@
+{
+  "status": "conditional source-aligned controls; physical heliosphere and orbital prediction unqualified",
+  "archive_sha256": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+  "public_UCC_sources": {
+    "Heliospheric_Continuity_and_Stellar_Field_Embedding.md": {
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ△_foundations/∞γμ△𐌋μ_geological/∞γμ△𐌋μΩ⋐⌱_planetary_system_geometry/∞γμ△𐌋μΩ⋐⌱_Heliospheric_Continuity_and_Stellar_Field_Embedding.md",
+      "sha256": "d12c2ead2e55467702638e774b98792dcb7fc0cdbb5faf6ba2304065b4405927",
+      "bytes": 11055
+    },
+    "Spectral_Memory_and_Wavelength_Delay_Equations.md": {
+      "path": "∞_ucc/1_∞△_foundations/∞△→△_foundations/∞△→△~Στ_wave/∞△→△~Στ_Spectral_Memory_and_Wavelength_Delay_Equations.md",
+      "sha256": "cc4f047f25ddbc2e20a8b69635c4231309f541a5d0e07689c50dd91e0153e3a0",
+      "bytes": 11101
+    },
+    "UDS_Scaling_Field_Equation.md": {
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμυ_bridges/∞γμυΩ⇴_uds_geometric_scaling/∞γμυΩ⇴_UDS_Scaling_Field_Equation.md",
+      "sha256": "e36d8690a41da1cabdd8ee23254759bedcbbfc34d1eae535c5f04ec3b27a1272",
+      "bytes": 8292
+    },
+    "Recursive_Energy_Transfer_in_Delay.md": {
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦Ωυ_bridges/∞✦ΩυτΣω_uds_dynamic_scaling/∞✦ΩυτΣω_Recursive_Energy_Transfer_in_Delay.md",
+      "sha256": "3a62c96132f6a3ff4fe1d78f24ad6e5e37a86e37d1bd83ba5b1031b41ec2ec72",
+      "bytes": 13495
+    },
+    "Orbital_Motion_and_Curvature_Anchoring.md": {
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ△_foundations/∞γμ△𐌋μ_geological/∞γμ△𐌋μτΩμ_planetary_structure_geometry/∞γμ△𐌋μτΩμ_Orbital_Motion_and_Curvature_Anchoring.md",
+      "sha256": "860ce23543ca25c9416048ad2a8ae33af2abed473ab8d5e5bdec84c62d1d7b92",
+      "bytes": 15076
+    },
+    "solar_system_dynamics_ldsf.md": {
+      "path": "∞_ucc/7_∞⌱Ω⋓_applied/∞⌱Ω⋓λ⌱✧→⌱Σ✧_applied_ldsf/∞⌱Ω⋓λ⌱✧→⌱Σ✧_solar_system_dynamics_ldsf.md",
+      "sha256": "73ccb7a364eb68df56ee98aef5dc13b732734afd5b1d84fc0618aca0e6cd22d4",
+      "bytes": 7110
+    },
+    "stellar_systems_ldsf.md": {
+      "path": "∞_ucc/7_∞⌱Ω⋓_applied/∞⌱Ω⋓λ⌱✧→⌱Σ✧_applied_ldsf/∞⌱Ω⋓λ⌱✧→⌱Σ✧_stellar_systems_ldsf.md",
+      "sha256": "dde659bb0c8ea2ff8254c64bac52ea70eff5b0702bb5c2beb6ddf079117245d3",
+      "bytes": 7123
+    }
+  },
+  "fields": [
+    {
+      "owner": "Galactic",
+      "L": 8.0,
+      "ratio": 4.0,
+      "rho_delay": 0.07142857142857144,
+      "curvature_bound": 0.08041666666666666,
+      "declared_limit": 0.09,
+      "bound_utilization": 0.8935185185185185,
+      "levels": [
+        {
+          "N": 32,
+          "uds_laplace_max_error": 2.557936501501601e-14,
+          "resonance_midpoint_max_error": 1.271565763794058e-08,
+          "integrated_balance_error": 6.938893903907228e-18,
+          "bound_quadrature_error": 4.069010416662966e-07,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 4.0,
+          "min_mu": 0.24999999999999994,
+          "min_raw": 0.4444444444444445
+        },
+        {
+          "N": 64,
+          "uds_laplace_max_error": 1.2505534802143004e-13,
+          "resonance_midpoint_max_error": 3.1789145630081728e-09,
+          "integrated_balance_error": 6.938893903907228e-18,
+          "bound_quadrature_error": 1.0172526040963525e-07,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 4.0,
+          "min_mu": 0.24999999999999994,
+          "min_raw": 0.4444444444444445
+        },
+        {
+          "N": 128,
+          "uds_laplace_max_error": 4.092724423254701e-13,
+          "resonance_midpoint_max_error": 7.947290286795805e-10,
+          "integrated_balance_error": 6.938893903907228e-18,
+          "bound_quadrature_error": 2.5431315109347707e-08,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 4.0,
+          "min_mu": 0.24999999999999994,
+          "min_raw": 0.4444444444444445
+        },
+        {
+          "N": 256,
+          "uds_laplace_max_error": 2.0008881704280945e-12,
+          "resonance_midpoint_max_error": 1.9868299019898394e-10,
+          "integrated_balance_error": 6.938893903907228e-18,
+          "bound_quadrature_error": 6.357828763459139e-09,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 4.0,
+          "min_mu": 0.24999999999999994,
+          "min_raw": 0.4444444444444445
+        },
+        {
+          "N": 512,
+          "uds_laplace_max_error": 6.548361679292736e-12,
+          "resonance_midpoint_max_error": 4.9672266300149204e-11,
+          "integrated_balance_error": 6.938893903907228e-18,
+          "bound_quadrature_error": 1.5894572047425726e-09,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 4.0,
+          "min_mu": 0.24999999999999994,
+          "min_raw": 0.4444444444444445
+        }
+      ],
+      "manufactured_node_x": 0.3999999999999998,
+      "manufactured_node_abs_error": 2.220446049250313e-16
+    },
+    {
+      "owner": "Solar",
+      "L": 4.0,
+      "ratio": 2.0,
+      "rho_delay": 0.08928571428571429,
+      "curvature_bound": 0.11520833333333336,
+      "declared_limit": 0.13,
+      "bound_utilization": 0.8862179487179489,
+      "levels": [
+        {
+          "N": 32,
+          "uds_laplace_max_error": 2.842170943040401e-14,
+          "resonance_midpoint_max_error": 7.947285990059227e-08,
+          "integrated_balance_error": 0.0,
+          "bound_quadrature_error": 1.2715657552175852e-06,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 3.0,
+          "min_mu": 0.326530612244898,
+          "min_raw": 0.3333333333333333
+        },
+        {
+          "N": 64,
+          "uds_laplace_max_error": 1.1368683772161603e-13,
+          "resonance_midpoint_max_error": 1.9868215303878167e-08,
+          "integrated_balance_error": 0.0,
+          "bound_quadrature_error": 3.17891438825213e-07,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 3.0,
+          "min_mu": 0.326530612244898,
+          "min_raw": 0.3333333333333333
+        },
+        {
+          "N": 128,
+          "uds_laplace_max_error": 4.547473508864641e-13,
+          "resonance_midpoint_max_error": 4.967054642590618e-09,
+          "integrated_balance_error": 0.0,
+          "bound_quadrature_error": 7.947285970977269e-08,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 3.0,
+          "min_mu": 0.326530612244898,
+          "min_raw": 0.3333333333333333
+        },
+        {
+          "N": 256,
+          "uds_laplace_max_error": 1.8189894035458565e-12,
+          "resonance_midpoint_max_error": 1.2417652323071238e-09,
+          "integrated_balance_error": 0.0,
+          "bound_quadrature_error": 1.9868214934382067e-08,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 3.0,
+          "min_mu": 0.326530612244898,
+          "min_raw": 0.3333333333333333
+        },
+        {
+          "N": 512,
+          "uds_laplace_max_error": 7.275957614183426e-12,
+          "resonance_midpoint_max_error": 3.104440784301721e-10,
+          "integrated_balance_error": 0.0,
+          "bound_quadrature_error": 4.967053740534411e-09,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 3.0,
+          "min_mu": 0.326530612244898,
+          "min_raw": 0.3333333333333333
+        }
+      ],
+      "manufactured_node_x": 0.3999999999999999,
+      "manufactured_node_abs_error": 1.1102230246251565e-16
+    },
+    {
+      "owner": "Planetary",
+      "L": 2.0,
+      "ratio": 1.0,
+      "rho_delay": 0.07142857142857144,
+      "curvature_bound": 0.12666666666666665,
+      "declared_limit": 0.14,
+      "bound_utilization": 0.9047619047619045,
+      "levels": [
+        {
+          "N": 32,
+          "uds_laplace_max_error": 1.8189616479702408e-13,
+          "resonance_midpoint_max_error": 2.034505211957055e-07,
+          "integrated_balance_error": 1.3877787807814457e-17,
+          "bound_quadrature_error": 1.6276041666651864e-06,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 2.0,
+          "min_mu": 0.48,
+          "min_raw": 0.33333333333333337
+        },
+        {
+          "N": 64,
+          "uds_laplace_max_error": 6.366435156834882e-13,
+          "resonance_midpoint_max_error": 5.0862631051362683e-08,
+          "integrated_balance_error": 1.3877787807814457e-17,
+          "bound_quadrature_error": 4.06901041638541e-07,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 2.0,
+          "min_mu": 0.48,
+          "min_raw": 0.33333333333333337
+        },
+        {
+          "N": 128,
+          "uds_laplace_max_error": 2.910380270115809e-12,
+          "resonance_midpoint_max_error": 1.2715659070822172e-08,
+          "integrated_balance_error": 1.3877787807814457e-17,
+          "bound_quadrature_error": 1.0172526040963525e-07,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 2.0,
+          "min_mu": 0.48,
+          "min_raw": 0.33333333333333337
+        },
+        {
+          "N": 256,
+          "uds_laplace_max_error": 1.0186337884299235e-11,
+          "resonance_midpoint_max_error": 3.178917899748779e-09,
+          "integrated_balance_error": 1.3877787807814457e-17,
+          "bound_quadrature_error": 2.5431315109347707e-08,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 2.0,
+          "min_mu": 0.48,
+          "min_raw": 0.33333333333333337
+        },
+        {
+          "N": 512,
+          "uds_laplace_max_error": 4.6566125955216364e-11,
+          "resonance_midpoint_max_error": 7.947355169790615e-10,
+          "integrated_balance_error": 1.3877787807814457e-17,
+          "bound_quadrature_error": 6.357828791214715e-09,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 2.0,
+          "min_mu": 0.48,
+          "min_raw": 0.33333333333333337
+        }
+      ],
+      "manufactured_node_x": 0.3999999999999998,
+      "manufactured_node_abs_error": 2.220446049250313e-16
+    },
+    {
+      "owner": "Lunar",
+      "L": 1.0,
+      "ratio": 0.5,
+      "rho_delay": 0.053571428571428575,
+      "curvature_bound": 0.10750000000000004,
+      "declared_limit": 0.13,
+      "bound_utilization": 0.8269230769230772,
+      "levels": [
+        {
+          "N": 32,
+          "uds_laplace_max_error": 3.18328696735648e-13,
+          "resonance_midpoint_max_error": 4.5776367261357587e-07,
+          "integrated_balance_error": 0.0,
+          "bound_quadrature_error": 1.8310546875260902e-06,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 1.0,
+          "min_mu": 0.9056603773584906,
+          "min_raw": 0.5
+        },
+        {
+          "N": 64,
+          "uds_laplace_max_error": 1.4551970739518083e-12,
+          "resonance_midpoint_max_error": 1.1444091917167665e-07,
+          "integrated_balance_error": 0.0,
+          "bound_quadrature_error": 4.577636718988698e-07,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 1.0,
+          "min_mu": 0.9056603773584906,
+          "min_raw": 0.5
+        },
+        {
+          "N": 128,
+          "uds_laplace_max_error": 5.093175881043521e-12,
+          "resonance_midpoint_max_error": 2.8610232190307006e-08,
+          "integrated_balance_error": 0.0,
+          "bound_quadrature_error": 1.1444091799206468e-07,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 1.0,
+          "min_mu": 0.9056603773584906,
+          "min_raw": 0.5
+        },
+        {
+          "N": 256,
+          "uds_laplace_max_error": 2.3283069916502086e-11,
+          "resonance_midpoint_max_error": 7.15256390573793e-09,
+          "integrated_balance_error": 0.0,
+          "bound_quadrature_error": 2.861022953271064e-08,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 1.0,
+          "min_mu": 0.9056603773584906,
+          "min_raw": 0.5
+        },
+        {
+          "N": 512,
+          "uds_laplace_max_error": 8.149073082996949e-11,
+          "resonance_midpoint_max_error": 1.7881518488138681e-09,
+          "integrated_balance_error": 0.0,
+          "bound_quadrature_error": 7.152557407463789e-09,
+          "moving_flux_max_error": 5.551115123125783e-17,
+          "min_tau": 1.0,
+          "min_mu": 0.9056603773584906,
+          "min_raw": 0.5
+        }
+      ],
+      "manufactured_node_x": 0.4,
+      "manufactured_node_abs_error": 0.0
+    }
+  ],
+  "spectra": [
+    {
+      "band": "gamma",
+      "wavelength_nm": 0.001,
+      "photon_energy_eV": 1239841.9843320025,
+      "period_s": 3.3356409519815214e-21,
+      "period_relative_error": 1.127693890554009e-16,
+      "thermal_ratio_at_5772K": 2492683.4329589973,
+      "kernel_normalized_error": 1.1102230246251565e-16
+    },
+    {
+      "band": "X-ray",
+      "wavelength_nm": 0.4197094412,
+      "photon_energy_eV": 2954.0483549456135,
+      "period_s": 1.3999999999999999e-18,
+      "period_relative_error": 1.3756642459908828e-16,
+      "thermal_ratio_at_5772K": 5939.06924235994,
+      "kernel_normalized_error": 1.1102230246251565e-16
+    },
+    {
+      "band": "UV",
+      "wavelength_nm": 200.0,
+      "photon_energy_eV": 6.199209921660013,
+      "period_s": 6.671281903963042e-16,
+      "period_relative_error": 0.0,
+      "thermal_ratio_at_5772K": 12.463417164794988,
+      "kernel_normalized_error": 1.1102230246251565e-16
+    },
+    {
+      "band": "visible",
+      "wavelength_nm": 550.0,
+      "photon_energy_eV": 2.254258153330914,
+      "period_s": 1.8346025235898364e-15,
+      "period_relative_error": 0.0,
+      "thermal_ratio_at_5772K": 4.532151696289087,
+      "kernel_normalized_error": 1.1102230246251565e-16
+    },
+    {
+      "band": "IR",
+      "wavelength_nm": 10000.0,
+      "photon_energy_eV": 0.12398419843320026,
+      "period_s": 3.3356409519815204e-14,
+      "period_relative_error": 1.891956398370497e-16,
+      "thermal_ratio_at_5772K": 0.24926834329589978,
+      "kernel_normalized_error": 1.1102230246251565e-16
+    },
+    {
+      "band": "microwave",
+      "wavelength_nm": 10000000.0,
+      "photon_energy_eV": 0.00012398419843320026,
+      "period_s": 3.335640951981521e-11,
+      "period_relative_error": 0.0,
+      "thermal_ratio_at_5772K": 0.00024926834329589976,
+      "kernel_normalized_error": 1.1102230246251565e-16
+    },
+    {
+      "band": "radio",
+      "wavelength_nm": 1000000000.0,
+      "photon_energy_eV": 1.2398419843320026e-06,
+      "period_s": 3.3356409519815204e-09,
+      "period_relative_error": 0.0,
+      "thermal_ratio_at_5772K": 2.492683432958998e-06,
+      "kernel_normalized_error": 1.1102230246251565e-16
+    }
+  ],
+  "spectral_exchange": [
+    {
+      "band": "gamma",
+      "max_relative_E_ledger_error": 1.0449157878825003e-15,
+      "max_relative_I_ledger_error": 9.680418743325617e-16,
+      "max_relative_state_error": 5.243805389909539e-12,
+      "minimum_quantity": 0.0,
+      "minimum_owner_mu": 0.5599350900960252,
+      "final_E_by_owner": [
+        0.5579962134415524,
+        1.3992065873904085,
+        3.5086137629603473,
+        9.267329056012349
+      ],
+      "final_E_in_transit": 2.2668543801953596
+    },
+    {
+      "band": "X-ray",
+      "max_relative_E_ledger_error": 4.179663151530001e-16,
+      "max_relative_I_ledger_error": 7.744334994660493e-16,
+      "max_relative_state_error": 4.649867792392927e-12,
+      "minimum_quantity": 0.0,
+      "minimum_owner_mu": 0.5761706352509584,
+      "final_E_by_owner": [
+        0.6712574129898918,
+        1.5525562409927047,
+        3.5343060993444406,
+        8.893491249428296
+      ],
+      "final_E_in_transit": 2.34838899724467
+    },
+    {
+      "band": "UV",
+      "max_relative_E_ledger_error": 4.179663151530001e-16,
+      "max_relative_I_ledger_error": 1.3552586240655863e-15,
+      "max_relative_state_error": 3.5497319369629364e-12,
+      "minimum_quantity": 0.0,
+      "minimum_owner_mu": 0.5977353241877881,
+      "final_E_by_owner": [
+        0.9175071353280602,
+        1.8842463743883724,
+        3.5875001016695305,
+        8.086293363076791
+      ],
+      "final_E_in_transit": 2.5244530255372486
+    },
+    {
+      "band": "visible",
+      "max_relative_E_ledger_error": 6.269494727295002e-16,
+      "max_relative_I_ledger_error": 5.80825124599537e-16,
+      "max_relative_state_error": 3.612285074236102e-12,
+      "minimum_quantity": 0.0,
+      "minimum_owner_mu": 0.6092182424856503,
+      "final_E_by_owner": [
+        1.1353893696830648,
+        2.173322791950973,
+        3.627569157355457,
+        7.386619643519465
+      ],
+      "final_E_in_transit": 2.6770990374910473
+    },
+    {
+      "band": "IR",
+      "max_relative_E_ledger_error": 4.179663151530001e-16,
+      "max_relative_I_ledger_error": 5.80825124599537e-16,
+      "max_relative_state_error": 3.676233920454511e-12,
+      "minimum_quantity": 0.0,
+      "minimum_owner_mu": 0.6205550331565254,
+      "final_E_by_owner": [
+        1.4628169211948094,
+        2.5934674075408077,
+        3.663533038977998,
+        6.384245808993223
+      ],
+      "final_E_in_transit": 2.895936823293164
+    },
+    {
+      "band": "microwave",
+      "max_relative_E_ledger_error": 6.269494727295002e-16,
+      "max_relative_I_ledger_error": 5.80825124599537e-16,
+      "max_relative_state_error": 3.3059904020709448e-12,
+      "minimum_quantity": 0.0,
+      "minimum_owner_mu": 0.6388468602732371,
+      "final_E_by_owner": [
+        2.3418916044541414,
+        3.5555024795526484,
+        3.5181089027265884,
+        4.213112355899021
+      ],
+      "final_E_in_transit": 3.3713846573676056
+    },
+    {
+      "band": "radio",
+      "max_relative_E_ledger_error": 6.269494727295002e-16,
+      "max_relative_I_ledger_error": 5.80825124599537e-16,
+      "max_relative_state_error": 1.867077920841049e-12,
+      "minimum_quantity": 0.0,
+      "minimum_owner_mu": 0.6651698377249161,
+      "final_E_by_owner": [
+        4.101337075236225,
+        4.273968147646498,
+        2.6465888148287906,
+        2.2089322306325507
+      ],
+      "final_E_in_transit": 3.76917373165594
+    }
+  ],
+  "linked_resonance_boundary": [
+    {
+      "owner": "Galactic",
+      "levels": [
+        {
+          "N": 32,
+          "min_q": 1.8636426848509566,
+          "boundary_integral_error": 6.097693567053142e-05,
+          "exact_graph_balance_error": 1.021405182655144e-14
+        },
+        {
+          "N": 64,
+          "min_q": 1.8634235304930464,
+          "boundary_integral_error": 6.097693566908813e-05,
+          "exact_graph_balance_error": 1.7319479184152442e-14
+        },
+        {
+          "N": 128,
+          "min_q": 1.8633138102629438,
+          "boundary_integral_error": 6.097693567586049e-05,
+          "exact_graph_balance_error": 3.241851231905457e-14
+        },
+        {
+          "N": 256,
+          "min_q": 1.8632589143851057,
+          "boundary_integral_error": 6.097693563700268e-05,
+          "exact_graph_balance_error": 4.75175454539567e-14
+        },
+        {
+          "N": 512,
+          "min_q": 1.86323145750549,
+          "boundary_integral_error": 6.097693561712969e-05,
+          "exact_graph_balance_error": 9.192646643896296e-14
+        }
+      ],
+      "temporal_refinement": [
+        {
+          "dt": 0.8,
+          "max_error": 0.003840141456163071
+        },
+        {
+          "dt": 0.4,
+          "max_error": 0.0009717401515837443
+        },
+        {
+          "dt": 0.2,
+          "max_error": 0.00024371085145824534
+        },
+        {
+          "dt": 0.1,
+          "max_error": 6.097693566919915e-05
+        }
+      ]
+    },
+    {
+      "owner": "Solar",
+      "levels": [
+        {
+          "N": 32,
+          "min_q": 1.775529031702074,
+          "boundary_integral_error": 0.00017766931265673393,
+          "exact_graph_balance_error": 5.656933255160368e-15
+        },
+        {
+          "N": 64,
+          "min_q": 1.7745560454807605,
+          "boundary_integral_error": 0.00017766931265690046,
+          "exact_graph_balance_error": 1.314226505400029e-14
+        },
+        {
+          "N": 128,
+          "min_q": 1.7740686583004321,
+          "boundary_integral_error": 0.00017766931265678944,
+          "exact_graph_balance_error": 2.3815151239947596e-14
+        },
+        {
+          "N": 256,
+          "min_q": 1.77382474119285,
+          "boundary_integral_error": 0.0001776693126569976,
+          "exact_graph_balance_error": 4.279215870539588e-14
+        },
+        {
+          "N": 512,
+          "min_q": 1.7737027267597045,
+          "boundary_integral_error": 0.0001776693126601201,
+          "exact_graph_balance_error": 1.0841327835464654e-13
+        }
+      ],
+      "temporal_refinement": [
+        {
+          "dt": 0.8,
+          "max_error": 0.011060881942940153
+        },
+        {
+          "dt": 0.4,
+          "max_error": 0.00282495059715374
+        },
+        {
+          "dt": 0.2,
+          "max_error": 0.0007097548013921852
+        },
+        {
+          "dt": 0.1,
+          "max_error": 0.00017766931265706873
+        }
+      ]
+    },
+    {
+      "owner": "Planetary",
+      "levels": [
+        {
+          "N": 32,
+          "min_q": 1.6051063923580657,
+          "boundary_integral_error": 9.076048941590587e-05,
+          "exact_graph_balance_error": 1.6861512186494565e-15
+        },
+        {
+          "N": 64,
+          "min_q": 1.6027717976315032,
+          "boundary_integral_error": 9.076048941504544e-05,
+          "exact_graph_balance_error": 2.942091015256665e-15
+        },
+        {
+          "N": 128,
+          "min_q": 1.6016022114498625,
+          "boundary_integral_error": 9.07604894145736e-05,
+          "exact_graph_balance_error": 4.53109771925142e-15
+        },
+        {
+          "N": 256,
+          "min_q": 1.6010168461544523,
+          "boundary_integral_error": 9.076048941529524e-05,
+          "exact_graph_balance_error": 2.525757381022231e-14
+        },
+        {
+          "N": 512,
+          "min_q": 1.6007240204556,
+          "boundary_integral_error": 9.076048942079085e-05,
+          "exact_graph_balance_error": 4.035660694512444e-14
+        }
+      ],
+      "temporal_refinement": [
+        {
+          "dt": 0.8,
+          "max_error": 0.00555520840004526
+        },
+        {
+          "dt": 0.4,
+          "max_error": 0.0014361216812997998
+        },
+        {
+          "dt": 0.2,
+          "max_error": 0.00036223073420626334
+        },
+        {
+          "dt": 0.1,
+          "max_error": 9.076048941536463e-05
+        }
+      ]
+    },
+    {
+      "owner": "Lunar",
+      "levels": [
+        {
+          "N": 32,
+          "min_q": 1.6037477712553043,
+          "boundary_integral_error": 4.195369009676875e-05,
+          "exact_graph_balance_error": 1.2212453270876722e-15
+        },
+        {
+          "N": 64,
+          "min_q": 1.5990808706205386,
+          "boundary_integral_error": 4.195369009693528e-05,
+          "exact_graph_balance_error": 2.3869795029440866e-15
+        },
+        {
+          "N": 128,
+          "min_q": 1.5967422704618475,
+          "boundary_integral_error": 4.195369009693528e-05,
+          "exact_graph_balance_error": 3.094746681142624e-15
+        },
+        {
+          "N": 256,
+          "min_q": 1.5955716829221744,
+          "boundary_integral_error": 4.1953690095269947e-05,
+          "exact_graph_balance_error": 6.2727600891321345e-15
+        },
+        {
+          "N": 512,
+          "min_q": 1.5949860672872562,
+          "boundary_integral_error": 4.195369009882266e-05,
+          "exact_graph_balance_error": 1.399574900418088e-14
+        }
+      ],
+      "temporal_refinement": [
+        {
+          "dt": 0.8,
+          "max_error": 0.0025441777205108262
+        },
+        {
+          "dt": 0.4,
+          "max_error": 0.000662264556691633
+        },
+        {
+          "dt": 0.2,
+          "max_error": 0.00016735593075209443
+        },
+        {
+          "dt": 0.1,
+          "max_error": 4.195369009682426e-05
+        }
+      ]
+    }
+  ],
+  "scope": "anchor-relative 1D manufactured UDS/resonance fields and finite-residence spectral graph with declared normalized boundary coupling; not a self-consistent fitted astrophysical model"
+}

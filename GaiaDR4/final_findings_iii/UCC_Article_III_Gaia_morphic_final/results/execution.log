@@ -1,0 +1,17 @@
+catalogue PASS decoder
+fields PASS executable
+environment PASS executable
+qualification PASS executable
+chemistry PASS executable
+integrity PASS executable
+resolution PASS executable
+continuity PASS executable
+geometry PASS executable
+orbits PASS executable
+population PASS executable
+temporal PASS executable
+catalogue_exchange PASS executable
+rotation_closure PASS executable
+spatial_continuation PASS executable
+audit PASS executable
+All numerical modules executed; inspect scientific disposition in results/summary.json.

@@ -1,0 +1,71 @@
+{
+  "raw_sha256": "516737b1bd4d255af64388c03880a806a745d2c989c996aa87e715c6c328ff02",
+  "source_sha256": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+  "rows": 46123,
+  "eligible": 33748,
+  "spectral_eligible": 33698,
+  "spectral_fraction_closure": 5.10702591327572e-14,
+  "spectral_quadrature_refinement": 6.106226635438361e-14,
+  "spectral_median_fractions": {
+    "radio": 1.1839707438021399e-18,
+    "microwave": 1.1827086337991984e-09,
+    "infrared": 0.6091522900851759,
+    "visible": 0.32052851638462776,
+    "UV": 0.07014329883482899,
+    "X-ray": 0.0,
+    "gamma": 0.0
+  },
+  "spectral_transfer_max_relative_drift": 8.907943212011307e-16,
+  "spectral_transfer_steps": 32,
+  "spectral_transfer_channels_per_band": 4,
+  "spectral_transfer_topology": "prescribed four-owner ring; fresh population state weights; energy only",
+  "luminosity_catalogue_closure": {
+    "min": -0.9575172316984983,
+    "median": 0.014542385691582504,
+    "max": 23.840824468139044,
+    "rms": 0.2709887298058202
+  },
+  "tau": {
+    "min": 47.619587482997765,
+    "median": 3571.3062068325753,
+    "max": 2110422.909194687,
+    "rms": 72737.76698375537
+  },
+  "rotation": {
+    "n": 17,
+    "conventional_comparator_a0_m_s2": 1.2e-10,
+    "stats": {
+      "Newtonian": {
+        "min": -51.72413793103448,
+        "median": -31.818181818181824,
+        "max": -5.555555555555558,
+        "rms": 34.219951497207234
+      },
+      "empirical_RAR": {
+        "min": -13.110786119792339,
+        "median": 1.2959567207950107,
+        "max": 10.917104556504276,
+        "rms": 7.364914658561108
+      },
+      "MOND_simple": {
+        "min": -11.890447781904257,
+        "median": 1.4904807999416958,
+        "max": 11.008383129091758,
+        "rms": 7.325819919777885
+      },
+      "MOND_standard": {
+        "min": -21.65147102320184,
+        "median": -6.329981926635508,
+        "max": 5.922618733161689,
+        "rms": 11.13484554305906
+      }
+    },
+    "source_path": "\u221e_ucc/\ud835\udd07_\u221e_proof_datasets/\u221e\ud835\udd07\u2192\ud835\udd07\u2922\u2727\ud835\udd07_GALACTIC_GEOMETRY_AND_ROTATION_CURVATURE.md",
+    "scope": "archival values from UCC source, not independent SPARC; conventional comparison only; no UCC prediction assigned"
+  },
+  "limitations": [
+    "Blackbody proxy, not actual measured spectra",
+    "Prescribed transfer coefficients, no independently inferred spectral feedback or UDS-to-gravity mapping",
+    "No independent galaxy, lensing, merger or expansion dataset in input"
+  ]
+}

@@ -1,0 +1,1032 @@
+{
+  "advection": [
+    {
+      "N": 32,
+      "max_error": 0.0005866340715454665,
+      "maximum": 0.85,
+      "minimum": 0.5499999999999999
+    },
+    {
+      "N": 64,
+      "max_error": 0.00014652262089731583,
+      "maximum": 0.85,
+      "minimum": 0.5499999999999999
+    },
+    {
+      "N": 128,
+      "max_error": 3.66219140042201e-05,
+      "maximum": 0.85,
+      "minimum": 0.5499999999999999
+    },
+    {
+      "N": 256,
+      "max_error": 9.154919450971022e-06,
+      "maximum": 0.85,
+      "minimum": 0.5499999999999999
+    }
+  ],
+  "circulation": [
+    {
+      "N": 32,
+      "R": 2.0,
+      "a": 0.5,
+      "analytic_div_error": 0.0011571747483613282,
+      "constant_density_div_max": 0.1792806685609832,
+      "density_balanced_div_max": 3.745556350803748e-16,
+      "density_max": 1.3333333333333333,
+      "density_min": 0.8,
+      "flux_balanced_div_max": 2.5803001841096235e-16
+    },
+    {
+      "N": 64,
+      "R": 2.0,
+      "a": 0.5,
+      "analytic_div_error": 0.00028992225918009207,
+      "constant_density_div_max": 0.18027871353489763,
+      "density_balanced_div_max": 7.432413501591254e-16,
+      "density_max": 1.3333333333333333,
+      "density_min": 0.8,
+      "flux_balanced_div_max": 5.160600368219247e-16
+    },
+    {
+      "N": 128,
+      "R": 2.0,
+      "a": 0.5,
+      "analytic_div_error": 7.257323867376764e-05,
+      "constant_density_div_max": 0.18066160165282355,
+      "density_balanced_div_max": 1.4789997447653346e-15,
+      "density_max": 1.3333333333333333,
+      "density_min": 0.8,
+      "flux_balanced_div_max": 1.021659911964134e-15
+    },
+    {
+      "N": 256,
+      "R": 2.0,
+      "a": 0.5,
+      "analytic_div_error": 1.8144949160886492e-05,
+      "constant_density_div_max": 0.18071602994233765,
+      "density_balanced_div_max": 2.9497521526859928e-15,
+      "density_max": 1.3333333333333333,
+      "density_min": 0.8,
+      "flux_balanced_div_max": 2.2076313456349097e-15
+    },
+    {
+      "N": 32,
+      "R": 3.0,
+      "a": 1.0,
+      "analytic_div_error": 0.001584632110635531,
+      "constant_density_div_max": 0.2455064843232832,
+      "density_balanced_div_max": 4.3206996842742195e-16,
+      "density_max": 1.5,
+      "density_min": 0.75,
+      "flux_balanced_div_max": 0.0
+    },
+    {
+      "N": 64,
+      "R": 3.0,
+      "a": 1.0,
+      "analytic_div_error": 0.0003969158819955021,
+      "constant_density_div_max": 0.24680921289090918,
+      "density_balanced_div_max": 8.346735741943327e-16,
+      "density_max": 1.5,
+      "density_min": 0.75,
+      "flux_balanced_div_max": 0.0
+    },
+    {
+      "N": 128,
+      "R": 3.0,
+      "a": 1.0,
+      "analytic_div_error": 9.937697770587284e-05,
+      "constant_density_div_max": 0.24738601016170478,
+      "density_balanced_div_max": 1.640704761713182e-15,
+      "density_max": 1.5,
+      "density_min": 0.75,
+      "flux_balanced_div_max": 0.0
+    },
+    {
+      "N": 256,
+      "R": 3.0,
+      "a": 1.0,
+      "analytic_div_error": 2.484648943726353e-05,
+      "constant_density_div_max": 0.24746054064997508,
+      "density_balanced_div_max": 4.0047434101496326e-15,
+      "density_max": 1.5,
+      "density_min": 0.75,
+      "flux_balanced_div_max": 0.0
+    },
+    {
+      "N": 32,
+      "R": 1.1,
+      "a": 1.0,
+      "analytic_div_error": 0.009754369244976857,
+      "constant_density_div_max": 1.5112409271860294,
+      "density_balanced_div_max": 0.0,
+      "density_max": 10.999999999999991,
+      "density_min": 0.5238095238095238,
+      "flux_balanced_div_max": 2.5701451971422363e-16
+    },
+    {
+      "N": 64,
+      "R": 1.1,
+      "a": 1.0,
+      "analytic_div_error": 0.002442120640741008,
+      "constant_density_div_max": 1.5185531757902662,
+      "density_balanced_div_max": 0.0,
+      "density_max": 10.999999999999991,
+      "density_min": 0.5238095238095238,
+      "flux_balanced_div_max": 2.1056534726652513e-15
+    },
+    {
+      "N": 128,
+      "R": 1.1,
+      "a": 1.0,
+      "analytic_div_error": 0.0006131215110058985,
+      "constant_density_div_max": 1.5262859452307065,
+      "density_balanced_div_max": 0.0,
+      "density_max": 10.999999999999991,
+      "density_min": 0.5238095238095238,
+      "flux_balanced_div_max": 7.90484091047311e-15
+    },
+    {
+      "N": 256,
+      "R": 1.1,
+      "a": 1.0,
+      "analytic_div_error": 0.0001532942286761596,
+      "constant_density_div_max": 1.526745772513042,
+      "density_balanced_div_max": 0.0,
+      "density_max": 10.999999999999991,
+      "density_min": 0.5238095238095238,
+      "flux_balanced_div_max": 1.580968182094622e-14
+    }
+  ],
+  "geometry": [
+    {
+      "N": 32,
+      "R": 2.0,
+      "a": 0.5,
+      "area_rel": 0.0,
+      "volume_rel": 2.220446049250313e-16
+    },
+    {
+      "N": 64,
+      "R": 2.0,
+      "a": 0.5,
+      "area_rel": 0.0,
+      "volume_rel": 2.220446049250313e-16
+    },
+    {
+      "N": 128,
+      "R": 2.0,
+      "a": 0.5,
+      "area_rel": 0.0,
+      "volume_rel": 2.220446049250313e-16
+    },
+    {
+      "N": 256,
+      "R": 2.0,
+      "a": 0.5,
+      "area_rel": 0.0,
+      "volume_rel": 2.220446049250313e-16
+    },
+    {
+      "N": 32,
+      "R": 3.0,
+      "a": 1.0,
+      "area_rel": 0.0,
+      "volume_rel": 1.1102230246251565e-16
+    },
+    {
+      "N": 64,
+      "R": 3.0,
+      "a": 1.0,
+      "area_rel": 0.0,
+      "volume_rel": 0.0
+    },
+    {
+      "N": 128,
+      "R": 3.0,
+      "a": 1.0,
+      "area_rel": 0.0,
+      "volume_rel": 0.0
+    },
+    {
+      "N": 256,
+      "R": 3.0,
+      "a": 1.0,
+      "area_rel": 0.0,
+      "volume_rel": 1.1102230246251565e-16
+    },
+    {
+      "N": 32,
+      "R": 1.1,
+      "a": 1.0,
+      "area_rel": 0.0,
+      "volume_rel": 1.1102230246251565e-16
+    },
+    {
+      "N": 64,
+      "R": 1.1,
+      "a": 1.0,
+      "area_rel": 0.0,
+      "volume_rel": 0.0
+    },
+    {
+      "N": 128,
+      "R": 1.1,
+      "a": 1.0,
+      "area_rel": 0.0,
+      "volume_rel": 0.0
+    },
+    {
+      "N": 256,
+      "R": 1.1,
+      "a": 1.0,
+      "area_rel": 0.0,
+      "volume_rel": 0.0
+    }
+  ],
+  "gravity_geometry": [
+    {
+      "N": 16,
+      "axis": "equatorial",
+      "geometry": "disk",
+      "inward": 0.16773865301787258,
+      "r": 3.0,
+      "ratio_to_sphere": 1.509647877160853,
+      "transverse": 1.734723475976807e-17
+    },
+    {
+      "N": 16,
+      "axis": "polar",
+      "geometry": "disk",
+      "inward": 0.07416919052883926,
+      "r": 3.0,
+      "ratio_to_sphere": 0.6675227147595534,
+      "transverse": 1.890857584875754e-18
+    },
+    {
+      "N": 16,
+      "axis": "equatorial",
+      "geometry": "disk",
+      "inward": 0.044469295838273026,
+      "r": 5.0,
+      "ratio_to_sphere": 1.1117323959568257,
+      "transverse": 3.4897757426877174e-19
+    },
+    {
+      "N": 16,
+      "axis": "polar",
+      "geometry": "disk",
+      "inward": 0.03378329888002702,
+      "r": 5.0,
+      "ratio_to_sphere": 0.8445824720006755,
+      "transverse": 3.495240172340418e-19
+    },
+    {
+      "N": 16,
+      "axis": "equatorial",
+      "geometry": "disk",
+      "inward": 0.010243969160059664,
+      "r": 10.0,
+      "ratio_to_sphere": 1.0243969160059665,
+      "transverse": 6.680972371468294e-20
+    },
+    {
+      "N": 16,
+      "axis": "polar",
+      "geometry": "disk",
+      "inward": 0.00955439995349378,
+      "r": 10.0,
+      "ratio_to_sphere": 0.9554399953493781,
+      "transverse": 7.197539503306312e-20
+    },
+    {
+      "N": 16,
+      "axis": "equatorial",
+      "geometry": "disk",
+      "inward": 0.0025147931387783256,
+      "r": 20.0,
+      "ratio_to_sphere": 1.0059172555113303,
+      "transverse": 2.2499312661442353e-21
+    },
+    {
+      "N": 16,
+      "axis": "polar",
+      "geometry": "disk",
+      "inward": 0.002471079451626366,
+      "r": 20.0,
+      "ratio_to_sphere": 0.9884317806505463,
+      "transverse": 1.1268169942473874e-20
+    },
+    {
+      "N": 16,
+      "axis": "equatorial",
+      "geometry": "torus",
+      "inward": 0.1773672505899859,
+      "r": 3.0,
+      "ratio_to_sphere": 1.5963052553098729,
+      "transverse": 1.6838263403330876e-17
+    },
+    {
+      "N": 16,
+      "axis": "polar",
+      "geometry": "torus",
+      "inward": 0.06354043748072961,
+      "r": 3.0,
+      "ratio_to_sphere": 0.5718639373265665,
+      "transverse": 1.6149895797487465e-18
+    },
+    {
+      "N": 16,
+      "axis": "equatorial",
+      "geometry": "torus",
+      "inward": 0.04575688988226757,
+      "r": 5.0,
+      "ratio_to_sphere": 1.1439222470566892,
+      "transverse": 6.092154491965427e-19
+    },
+    {
+      "N": 16,
+      "axis": "polar",
+      "geometry": "torus",
+      "inward": 0.03191274961136442,
+      "r": 5.0,
+      "ratio_to_sphere": 0.7978187402841106,
+      "transverse": 5.232788390639686e-19
+    },
+    {
+      "N": 16,
+      "axis": "equatorial",
+      "geometry": "torus",
+      "inward": 0.010316764079162839,
+      "r": 10.0,
+      "ratio_to_sphere": 1.031676407916284,
+      "transverse": 2.6496272725796094e-20
+    },
+    {
+      "N": 16,
+      "axis": "polar",
+      "geometry": "torus",
+      "inward": 0.009420156688854223,
+      "r": 10.0,
+      "ratio_to_sphere": 0.9420156688854222,
+      "transverse": 8.673674030261884e-20
+    },
+    {
+      "N": 16,
+      "axis": "equatorial",
+      "geometry": "torus",
+      "inward": 0.0025192260208581024,
+      "r": 20.0,
+      "ratio_to_sphere": 1.007690408343241,
+      "transverse": 4.046139625320273e-21
+    },
+    {
+      "N": 16,
+      "axis": "polar",
+      "geometry": "torus",
+      "inward": 0.0024623917267841693,
+      "r": 20.0,
+      "ratio_to_sphere": 0.9849566907136676,
+      "transverse": 1.1499903574440508e-20
+    },
+    {
+      "N": 32,
+      "axis": "equatorial",
+      "geometry": "disk",
+      "inward": 0.167515135213773,
+      "r": 3.0,
+      "ratio_to_sphere": 1.507636216923957,
+      "transverse": 1.7997756063259374e-17
+    },
+    {
+      "N": 32,
+      "axis": "polar",
+      "geometry": "disk",
+      "inward": 0.07416919052884037,
+      "r": 3.0,
+      "ratio_to_sphere": 0.6675227147595634,
+      "transverse": 1.5041127525812572e-18
+    },
+    {
+      "N": 32,
+      "axis": "equatorial",
+      "geometry": "disk",
+      "inward": 0.04446929583413457,
+      "r": 5.0,
+      "ratio_to_sphere": 1.1117323958533643,
+      "transverse": 3.040848280642938e-19
+    },
+    {
+      "N": 32,
+      "axis": "polar",
+      "geometry": "disk",
+      "inward": 0.033783298880026395,
+      "r": 5.0,
+      "ratio_to_sphere": 0.84458247200066,
+      "transverse": 4.858287345918523e-19
+    },
+    {
+      "N": 32,
+      "axis": "equatorial",
+      "geometry": "disk",
+      "inward": 0.010243969160059664,
+      "r": 10.0,
+      "ratio_to_sphere": 1.0243969160059665,
+      "transverse": 1.3393708478458624e-20
+    },
+    {
+      "N": 32,
+      "axis": "polar",
+      "geometry": "disk",
+      "inward": 0.009554399953493825,
+      "r": 10.0,
+      "ratio_to_sphere": 0.9554399953493825,
+      "transverse": 8.30088197236856e-20
+    },
+    {
+      "N": 32,
+      "axis": "equatorial",
+      "geometry": "disk",
+      "inward": 0.002514793138778324,
+      "r": 20.0,
+      "ratio_to_sphere": 1.0059172555113296,
+      "transverse": 5.4246504571227555e-21
+    },
+    {
+      "N": 32,
+      "axis": "polar",
+      "geometry": "disk",
+      "inward": 0.0024710794516263567,
+      "r": 20.0,
+      "ratio_to_sphere": 0.9884317806505427,
+      "transverse": 8.993278815598169e-21
+    },
+    {
+      "N": 32,
+      "axis": "equatorial",
+      "geometry": "torus",
+      "inward": 0.1772160848651962,
+      "r": 3.0,
+      "ratio_to_sphere": 1.5949447637867655,
+      "transverse": 1.8941567031307988e-17
+    },
+    {
+      "N": 32,
+      "axis": "polar",
+      "geometry": "torus",
+      "inward": 0.06354043748073324,
+      "r": 3.0,
+      "ratio_to_sphere": 0.5718639373265991,
+      "transverse": 1.6915168364172423e-18
+    },
+    {
+      "N": 32,
+      "axis": "equatorial",
+      "geometry": "torus",
+      "inward": 0.045756889878760976,
+      "r": 5.0,
+      "ratio_to_sphere": 1.1439222469690244,
+      "transverse": 2.850817642121894e-19
+    },
+    {
+      "N": 32,
+      "axis": "polar",
+      "geometry": "torus",
+      "inward": 0.031912749611366566,
+      "r": 5.0,
+      "ratio_to_sphere": 0.7978187402841641,
+      "transverse": 5.623386839263694e-19
+    },
+    {
+      "N": 32,
+      "axis": "equatorial",
+      "geometry": "torus",
+      "inward": 0.010316764079162582,
+      "r": 10.0,
+      "ratio_to_sphere": 1.0316764079162581,
+      "transverse": 2.0736930091339097e-20
+    },
+    {
+      "N": 32,
+      "axis": "polar",
+      "geometry": "torus",
+      "inward": 0.009420156688853315,
+      "r": 10.0,
+      "ratio_to_sphere": 0.9420156688853315,
+      "transverse": 8.598924229723097e-20
+    },
+    {
+      "N": 32,
+      "axis": "equatorial",
+      "geometry": "torus",
+      "inward": 0.002519226020858155,
+      "r": 20.0,
+      "ratio_to_sphere": 1.007690408343262,
+      "transverse": 3.1033210148446487e-21
+    },
+    {
+      "N": 32,
+      "axis": "polar",
+      "geometry": "torus",
+      "inward": 0.002462391726784145,
+      "r": 20.0,
+      "ratio_to_sphere": 0.984956690713658,
+      "transverse": 1.1250951097148952e-20
+    },
+    {
+      "N": 64,
+      "axis": "equatorial",
+      "geometry": "disk",
+      "inward": 0.16751466200296342,
+      "r": 3.0,
+      "ratio_to_sphere": 1.5076319580266708,
+      "transverse": 7.043925989366762e-18
+    },
+    {
+      "N": 64,
+      "axis": "polar",
+      "geometry": "disk",
+      "inward": 0.07416919052884023,
+      "r": 3.0,
+      "ratio_to_sphere": 0.667522714759562,
+      "transverse": 1.335422340710214e-18
+    },
+    {
+      "N": 64,
+      "axis": "equatorial",
+      "geometry": "disk",
+      "inward": 0.0444692958341343,
+      "r": 5.0,
+      "ratio_to_sphere": 1.1117323958533576,
+      "transverse": 9.255158437733316e-20
+    },
+    {
+      "N": 64,
+      "axis": "polar",
+      "geometry": "disk",
+      "inward": 0.03378329888002609,
+      "r": 5.0,
+      "ratio_to_sphere": 0.8445824720006523,
+      "transverse": 3.716772377106706e-19
+    },
+    {
+      "N": 64,
+      "axis": "equatorial",
+      "geometry": "disk",
+      "inward": 0.01024396916005966,
+      "r": 10.0,
+      "ratio_to_sphere": 1.024396916005966,
+      "transverse": 1.9098773163236856e-20
+    },
+    {
+      "N": 64,
+      "axis": "polar",
+      "geometry": "disk",
+      "inward": 0.009554399953493529,
+      "r": 10.0,
+      "ratio_to_sphere": 0.9554399953493529,
+      "transverse": 5.1562257861894284e-20
+    },
+    {
+      "N": 64,
+      "axis": "equatorial",
+      "geometry": "disk",
+      "inward": 0.002514793138778327,
+      "r": 20.0,
+      "ratio_to_sphere": 1.0059172555113307,
+      "transverse": 7.5624987502660555e-22
+    },
+    {
+      "N": 64,
+      "axis": "polar",
+      "geometry": "disk",
+      "inward": 0.002471079451626399,
+      "r": 20.0,
+      "ratio_to_sphere": 0.9884317806505596,
+      "transverse": 7.47766477623564e-21
+    },
+    {
+      "N": 64,
+      "axis": "equatorial",
+      "geometry": "torus",
+      "inward": 0.1772158522038727,
+      "r": 3.0,
+      "ratio_to_sphere": 1.5949426698348543,
+      "transverse": 8.576179108966845e-18
+    },
+    {
+      "N": 64,
+      "axis": "polar",
+      "geometry": "torus",
+      "inward": 0.0635404374807192,
+      "r": 3.0,
+      "ratio_to_sphere": 0.5718639373264729,
+      "transverse": 1.5716903189046732e-18
+    },
+    {
+      "N": 64,
+      "axis": "equatorial",
+      "geometry": "torus",
+      "inward": 0.04575688987876034,
+      "r": 5.0,
+      "ratio_to_sphere": 1.1439222469690085,
+      "transverse": 2.8218368446277374e-20
+    },
+    {
+      "N": 64,
+      "axis": "polar",
+      "geometry": "torus",
+      "inward": 0.03191274961135007,
+      "r": 5.0,
+      "ratio_to_sphere": 0.7978187402837518,
+      "transverse": 4.768758761346305e-19
+    },
+    {
+      "N": 64,
+      "axis": "equatorial",
+      "geometry": "torus",
+      "inward": 0.010316764079162662,
+      "r": 10.0,
+      "ratio_to_sphere": 1.0316764079162661,
+      "transverse": 1.8157202657170995e-21
+    },
+    {
+      "N": 64,
+      "axis": "polar",
+      "geometry": "torus",
+      "inward": 0.009420156688850987,
+      "r": 10.0,
+      "ratio_to_sphere": 0.9420156688850988,
+      "transverse": 7.089137539659136e-20
+    },
+    {
+      "N": 64,
+      "axis": "equatorial",
+      "geometry": "torus",
+      "inward": 0.002519226020858037,
+      "r": 20.0,
+      "ratio_to_sphere": 1.0076904083432148,
+      "transverse": 1.4682344904776958e-21
+    },
+    {
+      "N": 64,
+      "axis": "polar",
+      "geometry": "torus",
+      "inward": 0.002462391726783498,
+      "r": 20.0,
+      "ratio_to_sphere": 0.9849566907133991,
+      "transverse": 9.146859540118928e-21
+    }
+  ],
+  "gravity_max_rel_32_64": 2.8248918866324857e-06,
+  "motion": [
+    {
+      "e": 0.0,
+      "inclination_rad": 0.0,
+      "leading_fraction": 0.5094905094905094,
+      "max_acceleration_fd_error": 3.347209009203076e-09,
+      "max_velocity_fd_error": 3.401180288623286e-09,
+      "rotating": false,
+      "s_max": 1.9999936834565077,
+      "s_min": -1.9999936834565089,
+      "trailing_fraction": 0.4885114885114885
+    },
+    {
+      "e": 0.0,
+      "inclination_rad": 0.0,
+      "leading_fraction": 0.48951048951048953,
+      "max_acceleration_fd_error": 5.261920091551833e-09,
+      "max_velocity_fd_error": 4.767218667879926e-09,
+      "rotating": true,
+      "s_max": 2.0000000000000004,
+      "s_min": -2.0000000000000004,
+      "trailing_fraction": 0.48951048951048953
+    },
+    {
+      "e": 0.0,
+      "inclination_rad": 0.5,
+      "leading_fraction": 0.5114885114885115,
+      "max_acceleration_fd_error": 3.34708144809915e-09,
+      "max_velocity_fd_error": 3.4020580691242077e-09,
+      "rotating": false,
+      "s_max": 1.9898747416119402,
+      "s_min": -1.9988621985244144,
+      "trailing_fraction": 0.4865134865134865
+    },
+    {
+      "e": 0.0,
+      "inclination_rad": 0.5,
+      "leading_fraction": 0.48951048951048953,
+      "max_acceleration_fd_error": 5.072136030683147e-09,
+      "max_velocity_fd_error": 4.628045792928335e-09,
+      "rotating": true,
+      "s_max": 1.7551651237807468,
+      "s_min": -1.7551651237807462,
+      "trailing_fraction": 0.48951048951048953
+    },
+    {
+      "e": 0.0,
+      "inclination_rad": 1.1,
+      "leading_fraction": 0.5154845154845155,
+      "max_acceleration_fd_error": 3.345275380764818e-09,
+      "max_velocity_fd_error": 3.3950331066835877e-09,
+      "rotating": false,
+      "s_max": 1.9689174816935229,
+      "s_min": -1.9960534568565431,
+      "trailing_fraction": 0.4825174825174825
+    },
+    {
+      "e": 0.0,
+      "inclination_rad": 1.1,
+      "leading_fraction": 0.48951048951048953,
+      "max_acceleration_fd_error": 4.420113969686439e-09,
+      "max_velocity_fd_error": 4.128165031010674e-09,
+      "rotating": true,
+      "s_max": 0.9071922428511547,
+      "s_min": -0.907192242851155,
+      "trailing_fraction": 0.48951048951048953
+    },
+    {
+      "e": 0.35,
+      "inclination_rad": 0.0,
+      "leading_fraction": 0.5304695304695305,
+      "max_acceleration_fd_error": 5.8932956364690004e-08,
+      "max_velocity_fd_error": 1.754997924763302e-08,
+      "rotating": false,
+      "s_max": 2.637240117322309,
+      "s_min": -2.6772093326243223,
+      "trailing_fraction": 0.46853146853146854
+    },
+    {
+      "e": 0.35,
+      "inclination_rad": 0.0,
+      "leading_fraction": 0.48951048951048953,
+      "max_acceleration_fd_error": 6.805387318800099e-08,
+      "max_velocity_fd_error": 2.061453908816792e-08,
+      "rotating": true,
+      "s_max": 1.872810476714543,
+      "s_min": -1.8728104767145426,
+      "trailing_fraction": 0.48951048951048953
+    },
+    {
+      "e": 0.35,
+      "inclination_rad": 0.5,
+      "leading_fraction": 0.5334665334665335,
+      "max_acceleration_fd_error": 5.893295636472159e-08,
+      "max_velocity_fd_error": 1.7542951204245234e-08,
+      "rotating": false,
+      "s_max": 2.614715773165922,
+      "s_min": -2.668980254046523,
+      "trailing_fraction": 0.46553446553446554
+    },
+    {
+      "e": 0.35,
+      "inclination_rad": 0.5,
+      "leading_fraction": 0.48951048951048953,
+      "max_acceleration_fd_error": 6.701809014887959e-08,
+      "max_velocity_fd_error": 2.0263695813195312e-08,
+      "rotating": true,
+      "s_max": 1.6435458160902792,
+      "s_min": -1.6435458160902792,
+      "trailing_fraction": 0.48951048951048953
+    },
+    {
+      "e": 0.35,
+      "inclination_rad": 1.1,
+      "leading_fraction": 0.5424575424575424,
+      "max_acceleration_fd_error": 5.893295636482598e-08,
+      "max_velocity_fd_error": 1.7518581842509816e-08,
+      "rotating": false,
+      "s_max": 2.572328767080909,
+      "s_min": -2.6538628891731055,
+      "trailing_fraction": 0.4565434565434565
+    },
+    {
+      "e": 0.35,
+      "inclination_rad": 1.1,
+      "leading_fraction": 0.48951048951048953,
+      "max_acceleration_fd_error": 6.344506861502856e-08,
+      "max_velocity_fd_error": 1.905428209235707e-08,
+      "rotating": true,
+      "s_max": 0.8494995684029035,
+      "s_min": -0.8494995684029032,
+      "trailing_fraction": 0.48951048951048953
+    }
+  ],
+  "nested_modes": [
+    {
+      "max_eigenvalue": -0.20961179679779246,
+      "max_error": 5.17736895022658e-13,
+      "min_amplitude": 0.009591062103384373,
+      "n": 2,
+      "norm_final_ratio": 0.04749344637870528
+    },
+    {
+      "max_eigenvalue": -0.1314854295554962,
+      "max_error": 1.0021428131778976e-12,
+      "min_amplitude": 0.0056465829337056855,
+      "n": 4,
+      "norm_final_ratio": 0.1119279968870491
+    },
+    {
+      "max_eigenvalue": -0.09516893178690791,
+      "max_error": 6.67401030274295e-13,
+      "min_amplitude": 0.0011746806755245412,
+      "n": 8,
+      "norm_final_ratio": 0.1337223358293677
+    },
+    {
+      "max_eigenvalue": -0.07663418371949132,
+      "max_error": 6.303508062743823e-13,
+      "min_amplitude": 0.0002388663907974713,
+      "n": 16,
+      "norm_final_ratio": 0.13772306132849454
+    },
+    {
+      "max_eigenvalue": -0.06624569387884797,
+      "max_error": 6.225688367611504e-13,
+      "min_amplitude": 9.462330654836915e-05,
+      "n": 32,
+      "norm_final_ratio": 0.13905026338076662
+    },
+    {
+      "max_eigenvalue": -0.06009411294421323,
+      "max_error": 6.323936600077795e-13,
+      "min_amplitude": 6.326864357203631e-05,
+      "n": 64,
+      "norm_final_ratio": 0.1396340231147726
+    }
+  ],
+  "offset": [
+    {
+      "centroid_y": 9.21369352798726e-18,
+      "leading_volume_fraction": 0.5,
+      "max_y_exact": 2.5,
+      "offset": 0.0,
+      "trailing_volume_fraction": 0.5
+    },
+    {
+      "centroid_y": -0.5,
+      "leading_volume_fraction": 0.4195239202526866,
+      "max_y_exact": 2.0,
+      "offset": 0.5,
+      "trailing_volume_fraction": 0.5804760797473134
+    },
+    {
+      "centroid_y": -1.0,
+      "leading_volume_fraction": 0.3328091331130516,
+      "max_y_exact": 1.5,
+      "offset": 1.0,
+      "trailing_volume_fraction": 0.6671908668869484
+    },
+    {
+      "centroid_y": -2.0,
+      "leading_volume_fraction": 0.07364960968863599,
+      "max_y_exact": 0.5,
+      "offset": 2.0,
+      "trailing_volume_fraction": 0.926350390311364
+    },
+    {
+      "centroid_y": -2.5000000000000004,
+      "leading_volume_fraction": 0.0,
+      "max_y_exact": 0.0,
+      "offset": 2.5,
+      "trailing_volume_fraction": 1.0
+    }
+  ],
+  "radial_envelope": [
+    {
+      "N": 32,
+      "beta": 1.0,
+      "max_amplitude": 0.9011669268696818
+    },
+    {
+      "N": 32,
+      "beta": 0.0,
+      "max_amplitude": 428579.2126109979
+    },
+    {
+      "N": 64,
+      "beta": 1.0,
+      "max_amplitude": 0.9011669268655873
+    },
+    {
+      "N": 64,
+      "beta": 0.0,
+      "max_amplitude": 428579.2126129858
+    }
+  ],
+  "recovery": [
+    {
+      "beta": -0.4,
+      "energy_final_ratio": 2488.8453285460914,
+      "max_energy_increase_per_sample": 0.2512161654166114,
+      "min_duration": -2.7032896871315146,
+      "regime": "negative"
+    },
+    {
+      "beta": 0.0,
+      "energy_final_ratio": 0.9999999999451779,
+      "max_energy_increase_per_sample": 5.429684479807406e-16,
+      "min_duration": 0.8500001902415095,
+      "regime": "undamped"
+    },
+    {
+      "beta": 0.4,
+      "energy_final_ratio": 0.00041661751953965634,
+      "max_energy_increase_per_sample": -8.345089021564577e-12,
+      "min_duration": 0.9210085164107917,
+      "regime": "under"
+    },
+    {
+      "beta": 2.0,
+      "energy_final_ratio": 3.572884087144634e-15,
+      "max_energy_increase_per_sample": -1.5588445494315608e-18,
+      "min_duration": 1.0000000064926506,
+      "regime": "critical"
+    },
+    {
+      "beta": 4.0,
+      "energy_final_ratio": 2.754685764636488e-05,
+      "max_energy_increase_per_sample": -3.3393849578658495e-09,
+      "min_duration": 1.0007604507096641,
+      "regime": "over"
+    }
+  ],
+  "saturation": {
+    "A0": 0.1,
+    "b": 0.8,
+    "beta": 1.0,
+    "equilibrium": 0.8944271909999159,
+    "max_analytic_error": 6.510647576618567e-11,
+    "saturated_final": 0.8944271909990806,
+    "t_end": 20.0,
+    "unsaturated_final": 888611.0520795677
+  },
+  "source_archive_sha256": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+  "sources": [
+    {
+      "path": "∞_ucc/1_∞△_foundations/∞△∫_equations/∞△∫_Toroidal_Collapse_and_Hypersphere_Subnested.md",
+      "sha256": "a6042bb6a20cd77ed5ba478ba0a436aba4e044cb232bdde0fe99294e3440b6b1"
+    },
+    {
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ△_foundations/∞γμ△𐌋μ_geological/∞γμ△𐌋μΩ⋐⌱_planetary_system_geometry/∞γμ△𐌋μΩ⋐⌱_Heliospheric_Continuity_and_Stellar_Field_Embedding.md",
+      "sha256": "d12c2ead2e55467702638e774b98792dcb7fc0cdbb5faf6ba2304065b4405927"
+    },
+    {
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ⧖γΩ_self_toroidal_halo/∞γμ⧖γΩ_Toroidal_Halo_Foundations.md",
+      "sha256": "fc49114a5b88b232940bbe9c1d831d6e926b15a12f45211ad915d89208f75908"
+    },
+    {
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦Ωυ_bridges/∞✦Ωυμ✦_morphic_dynamics/∞✦Ωυμ✦_Causal_Field_Stability.md",
+      "sha256": "b2e5d64752e12962f1a109ab47987ae3ecfd203168c1bf785d7559ca36ad18f8"
+    },
+    {
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦Ωυ_bridges/∞✦Ωυτ⇴_causal_field_dynamics/∞✦Ωυτ⇴Յ†_Causal_Field_Stability.md",
+      "sha256": "4ec4c6337b1d01bfa37d4ce16b1082689b561f31d2deeac9b4b9b74df4f47b62"
+    }
+  ],
+  "three_body": [
+    {
+      "angular_momentum_rel_max": 1.4424300753951524e-11,
+      "earth_radius_max": 1.0017971203984595,
+      "earth_radius_min": 1.0,
+      "energy_rel_max": 4.3972336882802665e-10,
+      "leading_samples": 996,
+      "moon_radius_max": 0.0025954265056896512,
+      "moon_radius_min": 0.0024991016066113697,
+      "rtol": 1e-09,
+      "trailing_samples": 1004,
+      "years": 10
+    },
+    {
+      "angular_momentum_rel_max": 1.5666175926507948e-13,
+      "earth_radius_max": 1.0017970976185675,
+      "earth_radius_min": 1.0,
+      "energy_rel_max": 4.707345624410664e-12,
+      "leading_samples": 997,
+      "moon_radius_max": 0.002595454833957089,
+      "moon_radius_min": 0.0024990982779877413,
+      "rtol": 1e-11,
+      "trailing_samples": 1003,
+      "years": 10
+    },
+    {
+      "angular_momentum_rel_max": 2.2280783539922416e-15,
+      "earth_radius_max": 1.001797097348702,
+      "earth_radius_min": 1.0,
+      "energy_rel_max": 3.68594044175552e-14,
+      "leading_samples": 997,
+      "moon_radius_max": 0.002595455160753077,
+      "moon_radius_min": 0.002499098280243366,
+      "rtol": 1e-13,
+      "trailing_samples": 1003,
+      "years": 10
+    }
+  ],
+  "three_body_refinement_differences": [
+    4.9930410948772385e-05,
+    5.132302782338921e-07
+  ]
+}

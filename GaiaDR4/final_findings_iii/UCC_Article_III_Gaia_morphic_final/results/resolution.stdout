@@ -1,0 +1,745 @@
+{
+  "scope": "Formal normalized source controls; no astrophysical calibration or private UTL equations used.",
+  "archive": "\u221e_ucc(20261201-202621).zip",
+  "archive_sha256": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+  "sources": [
+    {
+      "path": "\u221e_ucc/1_\u221e\u25b3_foundations/\u221e\u25b3\u2192\u25b3_foundations/\u221e\u25b3\u2192\u25b3\u2248\u03a3\u03c4_thermodynamics/\u221e\u25b3\u2192\u25b3\u2248\u03a3\u03c4_Phase_Transitions_and_Temporal_Recoherence.md",
+      "sha256": "5837f309a0088720f0dc854b0067bcc7be460f8a83ce08d77c9fe7d2755a1174",
+      "date": "2025-11-20"
+    },
+    {
+      "path": "\u221e_ucc/1_\u221e\u25b3_foundations/\u221e\u25b3\u2192\u25b3_foundations/\u221e\u25b3\u2192\u25b3\u2299\u03b3\u03c4_physics/\u221e\u25b3\u2192\u25b3\u2299\u03b3\u03c4_UCC_Phase_Transitions_and_Frictional_Memory.md",
+      "sha256": "12ee2c671056afc108fe9618d88280cdf481b37f641ba35e9e6deafe6f4f8d2f",
+      "date": "2025-11-20"
+    },
+    {
+      "path": "\u221e_ucc/2_\u221e\u2726\u03c4_curvature/\u221e\u2207\u00b2\u03c4_legacy_curvature/\u221e\u2207\u00b2\u03c4\u222b_equations/\u221e\u2207\u00b2\u03c4\u222b_recursive_entropy-memory_equation.md",
+      "sha256": "cb643b2760a83d64147d6744c9d743e5257b2745ce5c1163ea0fe4f9591eb4e3",
+      "date": "2025-11-20"
+    },
+    {
+      "path": "\u221e_ucc/2_\u221e\u2726\u03c4_curvature/\u221e\u2726\u03c4\u25b3_foundations/\u221e\u2726\u03c4\u25b3_curvature-entropy_stability_equation.md",
+      "sha256": "dbe680098f07bc51e8547d484cfc96a84acab6b57ccaccc3454074536f30797d",
+      "date": "2025-12-05"
+    },
+    {
+      "path": "\u221e_ucc/2_\u221e\u2726\u03c4_curvature/\u221e\u2726\u03c4\u25b3_foundations/\u221e\u2726\u03c4\u25b3_dark_delay_acceleration_equation.md",
+      "sha256": "144a3f7efcd1608d77f05dce1a977167130b1855fb01ff234906047e9f41e13d",
+      "date": "2025-12-04"
+    },
+    {
+      "path": "\u221e_ucc/2_\u221e\u2726\u03c4_curvature/\u221e\u2726\u03c4\u25b3_foundations/\u221e\u2726\u03c4\u25b3_galactic_delay-flux_equation.md",
+      "sha256": "bdcbfafce4566c62c29bd8da2f842b7af401ef9440be79759b70771ef0deec66",
+      "date": "2025-12-04"
+    },
+    {
+      "path": "\u221e_ucc/2_\u221e\u2726\u03c4_curvature/\u221e\u2726\u03c4\u25b3_foundations/\u221e\u2726\u03c4\u25b3\u0545\u2020_curvature-entropy_stability_equation.md",
+      "sha256": "b523f9128f8fdb902e9cf0c5e94f23aa004cd0679598962d5c277ceab8bcb9b3",
+      "date": "2025-12-05"
+    },
+    {
+      "path": "\u221e_ucc/2_\u221e\u2726\u03c4_curvature/\u221e\u2726\u03c4\u25b3\u2726_integrity_curvature/\u221e\u2726\u03c4\u25b3\u2726_integrity_recursion_loop_equation.md",
+      "sha256": "e300a1e181d5ebb7302c743fb8875a24c4de0b361e66416aaa76a6396b890143",
+      "date": "2025-12-05"
+    },
+    {
+      "path": "\u221e_ucc/3_\u221e\u03a3\u03b3_topology/\u221e\u03a3\u03b3\u25b3_foundations/\u221e\u03a3\u03b3\u25b3\u2299\u03c4_physics/\u221e\u03a3\u03b3\u25b3\u2299\u03c4_Thermodynamic_Closure_and_Coherence_Entropy.md",
+      "sha256": "565ffeb2ffa272b28301639c22675a147179fe89929fa50f839567593e6eb92d",
+      "date": "2025-11-20"
+    },
+    {
+      "path": "\u221e_ucc/5_\u221e\u2726\u03a9_dynamics/\u221e\u2726\u03a9\u03a3_ld_dynamic_classes/\u221e\u2726\u03a9\u03a3_ld_dynamic_operator_closure.md",
+      "sha256": "6bbd06f55e559ab26f1b7911e9fcc285c1f1dabf9ee15b68826ec007daded477",
+      "date": "2025-12-19"
+    },
+    {
+      "path": "\u221e_ucc/5_\u221e\u2726\u03a9_dynamics/\u221e\u2726\u03a9\u03c5_bridges/\u221e\u2726\u03a9\u03c5\u03bc\u2726_morphic_dynamics/\u221e\u2726\u03a9\u03c5\u03bc\u2726_Causal_Field_Stability.md",
+      "sha256": "b2e5d64752e12962f1a109ab47987ae3ecfd203168c1bf785d7559ca36ad18f8",
+      "date": "2025-11-25"
+    },
+    {
+      "path": "\u221e_ucc/5_\u221e\u2726\u03a9_dynamics/\u221e\u2726\u03a9\u03c5_bridges/\u221e\u2726\u03a9\u03c5\u03c4\u21f4_causal_field_dynamics/\u221e\u2726\u03a9\u03c5\u03c4\u21f4\u0545\u2020_Causal_Field_Stability.md",
+      "sha256": "4ec4c6337b1d01bfa37d4ce16b1082689b561f31d2deeac9b4b9b74df4f47b62",
+      "date": "2025-11-25"
+    },
+    {
+      "path": "\u221e_ucc/5_\u221e\u2726\u03a9_dynamics/\u221e\u2726\u03a9\u03c5_bridges/\u221e\u2726\u03a9\u03c5\u2331\u03c4_dynamic_geometry/\u221e\u2726\u03a9\u03c5\u2331\u03c4_Entropy_and_Memory_Exchange.md",
+      "sha256": "1e5d65d5db471ca5ab26100b5e4a3447809079769fc646857a655334ad12b314",
+      "date": "2025-11-25"
+    },
+    {
+      "path": "\u221e_ucc/6_\u221e\u03bb\u2331_dimensional/\u221e\u03bb\u2331\u2727\u2192\u2331\u2727_nested_ld_bands/\u221e\u03bb\u2331\u2727\u2192\u2331\u2727\u03bb\u2331\u2726\u2295_planetary/\u221e\u03bb\u2331\u2727\u2192\u2331\u2727\u03bb\u2331\u2726\u2295_ld3_to_ld4_planetary_metamorphics.md",
+      "sha256": "739794a3edbb320cbbc0bde8830e43ab2fc59387f007f88d259caa8197e0c4ac",
+      "date": "2025-12-23"
+    },
+    {
+      "path": "\u221e_ucc/6_\u221e\u03bb\u2331_dimensional/\u221e\u03bb\u2331\u2727\u2192\u2331\u2727_nested_ld_bands/\u221e\u03bb\u2331\u2727\u2192\u2331\u2727\u03bb\u2331\u2726\u2295_solar/\u221e\u03bb\u2331\u2727\u2192\u2331\u2727\u03bb\u2331\u2726\u2295_ld4_solar.md",
+      "sha256": "1f64f107632ef93db084f4868fc432ed2f888b5616c2ec787a2a7be8a828f0ae",
+      "date": "2025-12-23"
+    }
+  ],
+  "damped_oscillator": [
+    {
+      "omega": 1.0,
+      "A": 0.1,
+      "damping_ratio": -0.25,
+      "beta": -0.5,
+      "min_tau": -3763313260390.258,
+      "max_tau": 2435717796509.1025,
+      "positive_sampled_tau": false,
+      "final_norm": 5080290064244.8545,
+      "max_quadratic_energy": 1.2904673568432493e+25,
+      "initial_quadratic_energy": 0.005000000000000001,
+      "endpoint_error": 6889.4658203125,
+      "completed": true
+    },
+    {
+      "omega": 1.0,
+      "A": 0.1,
+      "damping_ratio": 0.0,
+      "beta": 0.0,
+      "min_tau": 0.9000000000046195,
+      "max_tau": 1.1,
+      "positive_sampled_tau": true,
+      "final_norm": 0.09999999981457842,
+      "max_quadratic_energy": 0.005000000000000001,
+      "initial_quadratic_energy": 0.005000000000000001,
+      "endpoint_error": 1.8555000591558013e-10,
+      "completed": true
+    },
+    {
+      "omega": 1.0,
+      "A": 0.1,
+      "damping_ratio": 0.25,
+      "beta": 0.5,
+      "min_tau": 0.9555672936609707,
+      "max_tau": 1.1,
+      "positive_sampled_tau": true,
+      "final_norm": 2.0552679935865198e-15,
+      "max_quadratic_energy": 0.005000000000000001,
+      "initial_quadratic_energy": 0.005000000000000001,
+      "endpoint_error": 6.737761825665719e-22,
+      "completed": true
+    },
+    {
+      "omega": 1.0,
+      "A": 0.1,
+      "damping_ratio": 0.5,
+      "beta": 1.0,
+      "min_tau": 0.9836984328991368,
+      "max_tau": 1.1,
+      "positive_sampled_tau": true,
+      "final_norm": 5.402190724887789e-29,
+      "max_quadratic_energy": 0.005000000000000001,
+      "initial_quadratic_energy": 0.005000000000000001,
+      "endpoint_error": 1.9604722683383994e-35,
+      "completed": true
+    },
+    {
+      "omega": 1.0,
+      "A": 0.1,
+      "damping_ratio": 1.0,
+      "beta": 2.0,
+      "min_tau": 1.0,
+      "max_tau": 1.1,
+      "positive_sampled_tau": true,
+      "final_norm": 4.746777266103158e-54,
+      "max_quadratic_energy": 0.005000000000000001,
+      "initial_quadratic_energy": 0.005000000000000001,
+      "endpoint_error": 1.2481393588168919e-60,
+      "completed": true
+    },
+    {
+      "omega": 1.0,
+      "A": 0.1,
+      "damping_ratio": 2.0,
+      "beta": 4.0,
+      "min_tau": 1.0000000000000002,
+      "max_tau": 1.1,
+      "positive_sampled_tau": true,
+      "final_norm": 2.655042388475111e-16,
+      "max_quadratic_energy": 0.005000000000000001,
+      "initial_quadratic_energy": 0.005000000000000001,
+      "endpoint_error": 3.387067973798909e-26,
+      "completed": true
+    },
+    {
+      "omega": 1.0,
+      "A": 1.2,
+      "damping_ratio": -0.25,
+      "beta": -0.5,
+      "min_tau": -45159759124185.11,
+      "max_tau": 29228613558287.902,
+      "positive_sampled_tau": false,
+      "final_norm": 60963480770947.53,
+      "max_quadratic_energy": 1.8582729938548447e+27,
+      "initial_quadratic_energy": 0.72,
+      "endpoint_error": 82098.4921875,
+      "completed": true
+    },
+    {
+      "omega": 1.0,
+      "A": 1.2,
+      "damping_ratio": 0.0,
+      "beta": 0.0,
+      "min_tau": -0.19999999995466244,
+      "max_tau": 2.2,
+      "positive_sampled_tau": false,
+      "final_norm": 1.1999999981846543,
+      "max_quadratic_energy": 0.720000000000046,
+      "initial_quadratic_energy": 0.72,
+      "endpoint_error": 1.8168868631818214e-09,
+      "completed": true
+    },
+    {
+      "omega": 1.0,
+      "A": 1.2,
+      "damping_ratio": 0.25,
+      "beta": 0.5,
+      "min_tau": 0.46680752392002445,
+      "max_tau": 2.2,
+      "positive_sampled_tau": true,
+      "final_norm": 2.4663215993717702e-14,
+      "max_quadratic_energy": 0.72,
+      "initial_quadratic_energy": 0.72,
+      "endpoint_error": 7.304861928304862e-21,
+      "completed": true
+    },
+    {
+      "omega": 1.0,
+      "A": 1.2,
+      "damping_ratio": 0.5,
+      "beta": 1.0,
+      "min_tau": 0.8043811947910079,
+      "max_tau": 2.2,
+      "positive_sampled_tau": true,
+      "final_norm": 6.48262876176038e-28,
+      "max_quadratic_energy": 0.72,
+      "initial_quadratic_energy": 0.72,
+      "endpoint_error": 2.2462641779029254e-34,
+      "completed": true
+    },
+    {
+      "omega": 1.0,
+      "A": 1.2,
+      "damping_ratio": 1.0,
+      "beta": 2.0,
+      "min_tau": 1.0,
+      "max_tau": 2.2,
+      "positive_sampled_tau": true,
+      "final_norm": 5.6961326608938275e-53,
+      "max_quadratic_energy": 0.72,
+      "initial_quadratic_energy": 0.72,
+      "endpoint_error": 1.4562792105904957e-59,
+      "completed": true
+    },
+    {
+      "omega": 1.0,
+      "A": 1.2,
+      "damping_ratio": 2.0,
+      "beta": 4.0,
+      "min_tau": 1.000000000000003,
+      "max_tau": 2.2,
+      "positive_sampled_tau": true,
+      "final_norm": 3.186050866169572e-15,
+      "max_quadratic_energy": 0.72,
+      "initial_quadratic_energy": 0.72,
+      "endpoint_error": 4.059068010596612e-25,
+      "completed": true
+    },
+    {
+      "omega": 1.1224972160321822,
+      "A": 0.1,
+      "damping_ratio": -0.25,
+      "beta": -0.5612486080160911,
+      "min_tau": -3763313260386.7544,
+      "max_tau": 2435717796515.6597,
+      "positive_sampled_tau": false,
+      "final_norm": 5080290064244.8955,
+      "max_quadratic_energy": 1.6259888696225196e+25,
+      "initial_quadratic_energy": 0.006299999999999999,
+      "endpoint_error": 7729.033203125,
+      "completed": true
+    },
+    {
+      "omega": 1.1224972160321822,
+      "A": 0.1,
+      "damping_ratio": 0.0,
+      "beta": 0.0,
+      "min_tau": 0.900000000004558,
+      "max_tau": 1.1,
+      "positive_sampled_tau": true,
+      "final_norm": 0.09999999981660283,
+      "max_quadratic_energy": 0.006300000000000154,
+      "initial_quadratic_energy": 0.006299999999999999,
+      "endpoint_error": 1.835254309634493e-10,
+      "completed": true
+    },
+    {
+      "omega": 1.1224972160321822,
+      "A": 0.1,
+      "damping_ratio": 0.25,
+      "beta": 0.5612486080160911,
+      "min_tau": 0.9555672936605516,
+      "max_tau": 1.1,
+      "positive_sampled_tau": true,
+      "final_norm": 2.05526799372269e-15,
+      "max_quadratic_energy": 0.006299999999999999,
+      "initial_quadratic_energy": 0.006299999999999999,
+      "endpoint_error": 6.722777562654618e-22,
+      "completed": true
+    },
+    {
+      "omega": 1.1224972160321822,
+      "A": 0.1,
+      "damping_ratio": 0.5,
+      "beta": 1.1224972160321822,
+      "min_tau": 0.9836984328988465,
+      "max_tau": 1.1,
+      "positive_sampled_tau": true,
+      "final_norm": 5.402190723586484e-29,
+      "max_quadratic_energy": 0.006299999999999999,
+      "initial_quadratic_energy": 0.006299999999999999,
+      "endpoint_error": 2.199187837150457e-35,
+      "completed": true
+    },
+    {
+      "omega": 1.1224972160321822,
+      "A": 0.1,
+      "damping_ratio": 1.0,
+      "beta": 2.2449944320643644,
+      "min_tau": 1.0,
+      "max_tau": 1.1,
+      "positive_sampled_tau": true,
+      "final_norm": 4.746777265125359e-54,
+      "max_quadratic_energy": 0.006299999999999999,
+      "initial_quadratic_energy": 0.006299999999999999,
+      "endpoint_error": 1.3886255800253664e-60,
+      "completed": true
+    },
+    {
+      "omega": 1.1224972160321822,
+      "A": 0.1,
+      "damping_ratio": 2.0,
+      "beta": 4.489988864128729,
+      "min_tau": 1.0000000000000002,
+      "max_tau": 1.1,
+      "positive_sampled_tau": true,
+      "final_norm": 2.655042388475066e-16,
+      "max_quadratic_energy": 0.006299999999999999,
+      "initial_quadratic_energy": 0.006299999999999999,
+      "endpoint_error": 3.386481258500651e-26,
+      "completed": true
+    },
+    {
+      "omega": 1.1224972160321822,
+      "A": 1.2,
+      "damping_ratio": -0.25,
+      "beta": -0.5612486080160911,
+      "min_tau": -45159759124193.7,
+      "max_tau": 29228613558259.734,
+      "positive_sampled_tau": false,
+      "final_norm": 60963480770947.445,
+      "max_quadratic_energy": 2.3414239722570968e+27,
+      "initial_quadratic_energy": 0.9071999999999996,
+      "endpoint_error": 92166.5078125,
+      "completed": true
+    },
+    {
+      "omega": 1.1224972160321822,
+      "A": 1.2,
+      "damping_ratio": 0.0,
+      "beta": 0.0,
+      "min_tau": -0.1999999999547002,
+      "max_tau": 2.2,
+      "positive_sampled_tau": false,
+      "final_norm": 1.1999999981866236,
+      "max_quadratic_energy": 0.907200000000056,
+      "initial_quadratic_energy": 0.9071999999999996,
+      "endpoint_error": 1.814915329134692e-09,
+      "completed": true
+    },
+    {
+      "omega": 1.1224972160321822,
+      "A": 1.2,
+      "damping_ratio": 0.25,
+      "beta": 0.5612486080160911,
+      "min_tau": 0.4668075239200147,
+      "max_tau": 2.2,
+      "positive_sampled_tau": true,
+      "final_norm": 2.4663215995593298e-14,
+      "max_quadratic_energy": 0.9071999999999996,
+      "initial_quadratic_energy": 0.9071999999999996,
+      "endpoint_error": 7.284203387224785e-21,
+      "completed": true
+    },
+    {
+      "omega": 1.1224972160321822,
+      "A": 1.2,
+      "damping_ratio": 0.5,
+      "beta": 1.1224972160321822,
+      "min_tau": 0.8043811947911529,
+      "max_tau": 2.2,
+      "positive_sampled_tau": true,
+      "final_norm": 6.482628760342259e-28,
+      "max_quadratic_energy": 0.9071999999999996,
+      "initial_quadratic_energy": 0.9071999999999996,
+      "endpoint_error": 2.519859351771914e-34,
+      "completed": true
+    },
+    {
+      "omega": 1.1224972160321822,
+      "A": 1.2,
+      "damping_ratio": 1.0,
+      "beta": 2.2449944320643644,
+      "min_tau": 1.0,
+      "max_tau": 2.2,
+      "positive_sampled_tau": true,
+      "final_norm": 5.696132660124012e-53,
+      "max_quadratic_energy": 0.9071999999999996,
+      "initial_quadratic_energy": 0.9071999999999996,
+      "endpoint_error": 1.6204859616147508e-59,
+      "completed": true
+    },
+    {
+      "omega": 1.1224972160321822,
+      "A": 1.2,
+      "damping_ratio": 2.0,
+      "beta": 4.489988864128729,
+      "min_tau": 1.000000000000003,
+      "max_tau": 2.2,
+      "positive_sampled_tau": true,
+      "final_norm": 3.1860508661696587e-15,
+      "max_quadratic_energy": 0.9071999999999996,
+      "initial_quadratic_energy": 0.9071999999999996,
+      "endpoint_error": 4.059718820843419e-25,
+      "completed": true
+    }
+  ],
+  "thermal_relaxation": [
+    {
+      "N": 32,
+      "alpha": 0.0,
+      "min_tau": 0.5038522186622425,
+      "max_tau": 2.0961477813377574,
+      "final_spatial_range": 1.1137379907211198e-10,
+      "final_mean": 1.3000000000000003,
+      "endpoint_error": 1.1370238084396078e-11,
+      "completed": true
+    },
+    {
+      "N": 32,
+      "alpha": 0.5,
+      "min_tau": 0.5038522186622425,
+      "max_tau": 2.0961477813377574,
+      "final_spatial_range": 4.440892098500626e-15,
+      "final_mean": 1.0000136201440069,
+      "endpoint_error": 1.6507839539769975e-10,
+      "completed": true
+    },
+    {
+      "N": 64,
+      "alpha": 0.0,
+      "min_tau": 0.500963635035862,
+      "max_tau": 2.099036364964138,
+      "final_spatial_range": 1.0523248938909546e-10,
+      "final_mean": 1.3000000000000012,
+      "endpoint_error": 1.0724088284064237e-11,
+      "completed": true
+    },
+    {
+      "N": 64,
+      "alpha": 0.5,
+      "min_tau": 0.500963635035862,
+      "max_tau": 2.099036364964138,
+      "final_spatial_range": 4.218847493575595e-15,
+      "final_mean": 1.0000136201450207,
+      "endpoint_error": 1.6609225106378744e-10,
+      "completed": true
+    },
+    {
+      "N": 128,
+      "alpha": 0.0,
+      "min_tau": 0.5002409450430366,
+      "max_tau": 2.0997590549569636,
+      "final_spatial_range": 1.037328001274318e-10,
+      "final_mean": 1.3000000000000034,
+      "endpoint_error": 1.1047163184230158e-11,
+      "completed": true
+    },
+    {
+      "N": 128,
+      "alpha": 0.5,
+      "min_tau": 0.5002409450430366,
+      "max_tau": 2.0997590549569636,
+      "final_spatial_range": 4.440892098500626e-15,
+      "final_mean": 1.0000136201455359,
+      "endpoint_error": 1.6660761659181844e-10,
+      "completed": true
+    }
+  ],
+  "entropy_memory": [
+    {
+      "product": 0.5,
+      "S0": 0.8,
+      "Sin": 1.0,
+      "t": 20.0,
+      "S_final": 0.9999909200140475,
+      "mu_final": 0.6999818400280948,
+      "finite_equilibrium_for_constant_input": true
+    },
+    {
+      "product": 0.5,
+      "S0": 1.0,
+      "Sin": 1.0,
+      "t": 20.0,
+      "S_final": 1.0,
+      "mu_final": 0.3,
+      "finite_equilibrium_for_constant_input": true
+    },
+    {
+      "product": 1.0,
+      "S0": 0.8,
+      "Sin": 1.0,
+      "t": 20.0,
+      "S_final": 0.8,
+      "mu_final": 4.299999999999999,
+      "finite_equilibrium_for_constant_input": false
+    },
+    {
+      "product": 1.0,
+      "S0": 1.0,
+      "Sin": 1.0,
+      "t": 20.0,
+      "S_final": 1.0,
+      "mu_final": 0.3,
+      "finite_equilibrium_for_constant_input": true
+    },
+    {
+      "product": 1.5,
+      "S0": 0.8,
+      "Sin": 1.0,
+      "t": 20.0,
+      "S_final": -4404.293158961343,
+      "mu_final": 8810.486317922685,
+      "finite_equilibrium_for_constant_input": false
+    },
+    {
+      "product": 1.5,
+      "S0": 1.0,
+      "Sin": 1.0,
+      "t": 20.0,
+      "S_final": 1.0,
+      "mu_final": 0.3,
+      "finite_equilibrium_for_constant_input": true
+    }
+  ],
+  "curvature_balance": [
+    {
+      "I": 0.7,
+      "D": 0.3,
+      "mu": 0.0,
+      "omega": 0.5,
+      "imbalance": -0.39999999999999997,
+      "S_tau_weighted": -0.39999999999999997,
+      "A_DD": -0.3,
+      "galactic_flux": -0.13999999999999996,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.7,
+      "D": 0.3,
+      "mu": 0.0,
+      "omega": 2.0,
+      "imbalance": -0.39999999999999997,
+      "S_tau_weighted": -0.39999999999999997,
+      "A_DD": -1.2,
+      "galactic_flux": -0.8599999999999999,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.7,
+      "D": 0.3,
+      "mu": 1.0,
+      "omega": 0.5,
+      "imbalance": -0.39999999999999997,
+      "S_tau_weighted": -0.19999999999999998,
+      "A_DD": -0.3,
+      "galactic_flux": -0.13999999999999996,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.7,
+      "D": 0.3,
+      "mu": 1.0,
+      "omega": 2.0,
+      "imbalance": -0.39999999999999997,
+      "S_tau_weighted": -0.19999999999999998,
+      "A_DD": -1.2,
+      "galactic_flux": -0.8599999999999999,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.7,
+      "D": 0.3,
+      "mu": 10.0,
+      "omega": 0.5,
+      "imbalance": -0.39999999999999997,
+      "S_tau_weighted": -0.03636363636363636,
+      "A_DD": -0.3,
+      "galactic_flux": -0.13999999999999996,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.7,
+      "D": 0.3,
+      "mu": 10.0,
+      "omega": 2.0,
+      "imbalance": -0.39999999999999997,
+      "S_tau_weighted": -0.03636363636363636,
+      "A_DD": -1.2,
+      "galactic_flux": -0.8599999999999999,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.5,
+      "D": 0.5,
+      "mu": 0.0,
+      "omega": 0.5,
+      "imbalance": 0.0,
+      "S_tau_weighted": 0.0,
+      "A_DD": 0.0,
+      "galactic_flux": 0.1,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.5,
+      "D": 0.5,
+      "mu": 0.0,
+      "omega": 2.0,
+      "imbalance": 0.0,
+      "S_tau_weighted": 0.0,
+      "A_DD": 0.0,
+      "galactic_flux": 0.1,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.5,
+      "D": 0.5,
+      "mu": 1.0,
+      "omega": 0.5,
+      "imbalance": 0.0,
+      "S_tau_weighted": 0.0,
+      "A_DD": 0.0,
+      "galactic_flux": 0.1,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.5,
+      "D": 0.5,
+      "mu": 1.0,
+      "omega": 2.0,
+      "imbalance": 0.0,
+      "S_tau_weighted": 0.0,
+      "A_DD": 0.0,
+      "galactic_flux": 0.1,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.5,
+      "D": 0.5,
+      "mu": 10.0,
+      "omega": 0.5,
+      "imbalance": 0.0,
+      "S_tau_weighted": 0.0,
+      "A_DD": 0.0,
+      "galactic_flux": 0.1,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.5,
+      "D": 0.5,
+      "mu": 10.0,
+      "omega": 2.0,
+      "imbalance": 0.0,
+      "S_tau_weighted": 0.0,
+      "A_DD": 0.0,
+      "galactic_flux": 0.1,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.3,
+      "D": 0.7,
+      "mu": 0.0,
+      "omega": 0.5,
+      "imbalance": 0.39999999999999997,
+      "S_tau_weighted": 0.39999999999999997,
+      "A_DD": 0.3,
+      "galactic_flux": 0.33999999999999997,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.3,
+      "D": 0.7,
+      "mu": 0.0,
+      "omega": 2.0,
+      "imbalance": 0.39999999999999997,
+      "S_tau_weighted": 0.39999999999999997,
+      "A_DD": 1.2,
+      "galactic_flux": 1.0599999999999998,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.3,
+      "D": 0.7,
+      "mu": 1.0,
+      "omega": 0.5,
+      "imbalance": 0.39999999999999997,
+      "S_tau_weighted": 0.19999999999999998,
+      "A_DD": 0.3,
+      "galactic_flux": 0.33999999999999997,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.3,
+      "D": 0.7,
+      "mu": 1.0,
+      "omega": 2.0,
+      "imbalance": 0.39999999999999997,
+      "S_tau_weighted": 0.19999999999999998,
+      "A_DD": 1.2,
+      "galactic_flux": 1.0599999999999998,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.3,
+      "D": 0.7,
+      "mu": 10.0,
+      "omega": 0.5,
+      "imbalance": 0.39999999999999997,
+      "S_tau_weighted": 0.03636363636363636,
+      "A_DD": 0.3,
+      "galactic_flux": 0.33999999999999997,
+      "retention_derivative": 0.1
+    },
+    {
+      "I": 0.3,
+      "D": 0.7,
+      "mu": 10.0,
+      "omega": 2.0,
+      "imbalance": 0.39999999999999997,
+      "S_tau_weighted": 0.03636363636363636,
+      "A_DD": 1.2,
+      "galactic_flux": 1.0599999999999998,
+      "retention_derivative": 0.1
+    }
+  ],
+  "limits": [
+    "Positive beta is damping, not necessarily overdamping; critical beta=2*omega0.",
+    "Oscillator quadratic energy derivative is -beta*v^2; dissipation requires a destination if coupled to a total energy ledger.",
+    "Source damping is a standalone candidate; it does not establish the physical mu evolution or combined invariant.",
+    "Structural recursion requires a qualified stage map; no numeric stellar threshold or reset derived here.",
+    "Dark Delay sign controls assume scalar, normalized positive substrate and constraint; no gravitational source calibration."
+  ]
+}

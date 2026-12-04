@@ -1,0 +1,1626 @@
+{
+  "scope": "Stage 02 conditional mathematical and catalogue-conditioned clock controls; no independent observational prediction.",
+  "source_register": [
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "archive_sha256": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ⌱_ld_geometry/∞γμ⌱_PROTO-LD_GEOMETRY.md",
+      "sha256": "911037d19f4795962fc3a9ffee8cfe116210b812a97ef6bcc89601dc88f2b9c7"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "archive_sha256": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦ΩΣ_ld_dynamic_classes/∞✦ΩΣ_ld_dynamic_emergence_thresholds.md",
+      "sha256": "8cfdfe3859a45ccb0ca79d988773b629b86cf4a7af138f9691befa460844c2eb"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "archive_sha256": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_solar/∞λ⌱✧→⌱✧λ⌱✦⊕_ld4_solar_systems.md",
+      "sha256": "d374f38a0888bad9d735e905dbe48567e16ac2db8b384d48120ce0872e4f58ca"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "archive_sha256": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+      "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∫τλ_scaling_equations/∞Σγτ⧖△Σ∫τλ_Continuity_Invariants.md",
+      "sha256": "15240085c38a7d1e6e54cac9f894f91cd55b4a7d5981b24db5d1624979d56b10"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "archive_sha256": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦Ωυ_bridges/∞✦ΩυτΣω_uds_dynamic_scaling/∞✦ΩυτΣω_Temporal_Continuum_Scaling.md",
+      "sha256": "e35cfa70ba1d457338549ebac83769e4f5630fbbfe66e2cbbac9d8d41bf87a88"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "archive_sha256": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+      "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∫τλ_scaling_equations/∞Σγτ⧖△Σ∫τλ_Scaling_Equations.md",
+      "sha256": "ee72e8421945238ee5d33ff09d9af7919e40bbea71bd24a7bccd48c7724c4bc7"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "archive_sha256": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_definition_equation.md",
+      "sha256": "21d03a383943df7b6bdd47aee7f07b230362f4d330a94886a8461dfc1b5e3791"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "archive_sha256": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_dark_delay_acceleration_equation.md",
+      "sha256": "144a3f7efcd1608d77f05dce1a977167130b1855fb01ff234906047e9f41e13d"
+    },
+    {
+      "archive": "Universal_Order_of_Time-1.zip",
+      "archive_sha256": "bc887da5f5b9abe60f4f548a4c9fff4deeca1cee45255a02b6ca42020c789757",
+      "path": "Universal_Order_of_Time-1/Foundations/τ/equations.md",
+      "sha256": "f1587d50d655bd3f378be06fb3092297f5cd242b54da11f2f351ad74c4eca00c"
+    },
+    {
+      "archive": "Universal_Order_of_Time-1.zip",
+      "archive_sha256": "bc887da5f5b9abe60f4f548a4c9fff4deeca1cee45255a02b6ca42020c789757",
+      "path": "Universal_Order_of_Time-1/Bridge/Equations.md",
+      "sha256": "3e097661c09570eac685431ad16b3d24fe3d7305f16ce49973ac29ab24490ac5"
+    },
+    {
+      "archive": "Universal_Order_of_Time-1.zip",
+      "archive_sha256": "bc887da5f5b9abe60f4f548a4c9fff4deeca1cee45255a02b6ca42020c789757",
+      "path": "Universal_Order_of_Time-1/Bridge/RC.md",
+      "sha256": "36735faff984ecd86df27ab97bed7a87014de1cf3adc174e746526c62c779820"
+    },
+    {
+      "archive": "Recursive-Collapse-Theory-1.zip",
+      "archive_sha256": "0386a65b4a2f148c068f702d2f356b737a9d75ee0c597f5c0d5f38238dd27f90",
+      "path": "Recursive-Collapse-Theory-1/recursion_path/recursive_parenthood.md",
+      "sha256": "45adab8ba99163fd983601cd31bc79b2a62115f36d0b58e7137646a2493ad2a6"
+    }
+  ],
+  "qualification_output_sha256": "621498cce673e8df9943ff10e0681c16e29a2820c9ef2a2f99cdd2c832bebcdf",
+  "local_clocks": [
+    {
+      "a": 0.25,
+      "b": -0.02,
+      "q_end": 80.47189562170503,
+      "numerical_end": 80.47189562169972,
+      "max_abs_error": 2.1258017568470677e-10,
+      "derivative_errors": [
+        4.104016258776877e-10,
+        2.2797661328177732e-10,
+        2.6704672674571217e-09
+      ],
+      "omitted_chain_term": 0.0018112143570439235
+    },
+    {
+      "a": 0.25,
+      "b": 0.0,
+      "q_end": 40.0,
+      "numerical_end": 39.99999999999999,
+      "max_abs_error": 7.105427357601002e-15,
+      "derivative_errors": [
+        1.2496869303268987e-09,
+        3.0599735939551564e-10,
+        4.170196618580313e-10
+      ],
+      "omitted_chain_term": 0.0
+    },
+    {
+      "a": 0.25,
+      "b": 0.03,
+      "q_end": 26.28191201214234,
+      "numerical_end": 26.28191201214234,
+      "max_abs_error": 3.521072322598684e-13,
+      "derivative_errors": [
+        2.8766533460844457e-09,
+        1.516630140918629e-09,
+        2.071741653231207e-09
+      ],
+      "omitted_chain_term": 0.007041415143930888
+    },
+    {
+      "a": 0.25,
+      "b": 0.2,
+      "q_end": 10.986122886681096,
+      "numerical_end": 10.986122886682674,
+      "max_abs_error": 3.050670827065005e-11,
+      "derivative_errors": [
+        1.6543541003777307e-07,
+        4.245045448492135e-08,
+        1.3473633542204766e-08
+      ],
+      "omitted_chain_term": 0.12017154233204012
+    },
+    {
+      "a": 1.0,
+      "b": -0.02,
+      "q_end": 11.157177565710487,
+      "numerical_end": 11.157177565710496,
+      "max_abs_error": 8.881784197001252e-15,
+      "derivative_errors": [
+        1.6403601033054827e-07,
+        4.110656592892781e-08,
+        1.1019521961586065e-08
+      ],
+      "omitted_chain_term": 0.009596709560356815
+    },
+    {
+      "a": 1.0,
+      "b": 0.0,
+      "q_end": 10.0,
+      "numerical_end": 9.999999999999998,
+      "max_abs_error": 1.7763568394002505e-15,
+      "derivative_errors": [
+        3.1964418523156013e-07,
+        7.994703421498883e-08,
+        1.999499088523038e-08
+      ],
+      "omitted_chain_term": 0.0
+    },
+    {
+      "a": 1.0,
+      "b": 0.03,
+      "q_end": 8.745475482249702,
+      "numerical_end": 8.745475482249702,
+      "max_abs_error": 3.552713678800501e-15,
+      "derivative_errors": [
+        5.565973169030514e-07,
+        1.3920897079522376e-07,
+        3.484800648045905e-08
+      ],
+      "omitted_chain_term": 0.0013635669550173756
+    },
+    {
+      "a": 1.0,
+      "b": 0.2,
+      "q_end": 5.493061443340548,
+      "numerical_end": 5.493061443340563,
+      "max_abs_error": 6.856182288572654e-13,
+      "derivative_errors": [
+        4.5286871297456344e-07,
+        1.1345965655884527e-07,
+        3.3523598785834e-08
+      ],
+      "omitted_chain_term": 0.30085152112427777
+    },
+    {
+      "a": 4.0,
+      "b": -0.02,
+      "q_end": 2.564664719377527,
+      "numerical_end": 2.564664719377528,
+      "max_abs_error": 2.220446049250313e-15,
+      "derivative_errors": [
+        7.146835900506687e-05,
+        1.786651382040816e-05,
+        4.4644565786455814e-06
+      ],
+      "omitted_chain_term": 0.02686348231914207
+    },
+    {
+      "a": 4.0,
+      "b": 0.0,
+      "q_end": 2.5,
+      "numerical_end": 2.4999999999999996,
+      "max_abs_error": 4.440892098500626e-16,
+      "derivative_errors": [
+        8.182805343004418e-05,
+        2.0457145074814775e-05,
+        5.114306963704962e-06
+      ],
+      "omitted_chain_term": 0.0
+    },
+    {
+      "a": 4.0,
+      "b": 0.03,
+      "q_end": 2.410688719320871,
+      "numerical_end": 2.410688719320869,
+      "max_abs_error": 2.220446049250313e-15,
+      "derivative_errors": [
+        9.750468553448854e-05,
+        2.4376154527772087e-05,
+        6.092779713640084e-06
+      ],
+      "omitted_chain_term": 0.024379090387932085
+    },
+    {
+      "a": 4.0,
+      "b": 0.2,
+      "q_end": 2.0273255405408217,
+      "numerical_end": 2.0273255405408213,
+      "max_abs_error": 8.881784197001252e-16,
+      "derivative_errors": [
+        0.00017514375080196487,
+        4.3786298110859434e-05,
+        1.0946456153959616e-05
+      ],
+      "omitted_chain_term": 0.21142129105191235
+    },
+    {
+      "a": 16.0,
+      "b": -0.02,
+      "q_end": 0.628939110343006,
+      "numerical_end": 0.6289391103430055,
+      "max_abs_error": 4.440892098500626e-16,
+      "derivative_errors": [
+        0.020281128070053,
+        0.005070409940572063,
+        0.0012676113090321905
+      ],
+      "omitted_chain_term": 0.09498601731155049
+    },
+    {
+      "a": 16.0,
+      "b": 0.0,
+      "q_end": 0.625,
+      "numerical_end": 0.6249999999999999,
+      "max_abs_error": 1.1102230246251565e-16,
+      "derivative_errors": [
+        0.02094730542467005,
+        0.005236960455277995,
+        0.0013092488548807069
+      ],
+      "omitted_chain_term": 0.0
+    },
+    {
+      "a": 16.0,
+      "b": 0.03,
+      "q_end": 0.6192128524311804,
+      "numerical_end": 0.6192128524311803,
+      "max_abs_error": 2.220446049250313e-16,
+      "derivative_errors": [
+        0.021949138815955394,
+        0.005487428265723793,
+        0.0013718657083074959
+      ],
+      "omitted_chain_term": 0.12660465690903683
+    },
+    {
+      "a": 16.0,
+      "b": 0.2,
+      "q_end": 0.5889151782819172,
+      "numerical_end": 0.5889151782819173,
+      "max_abs_error": 2.220446049250313e-16,
+      "derivative_errors": [
+        0.027621791207536717,
+        0.006905648156532607,
+        0.0017264248840547225
+      ],
+      "omitted_chain_term": 0.47505257840577203
+    }
+  ],
+  "differential_pair_errors": [
+    3.552713678800501e-15,
+    2.1255175397527637e-10,
+    0.0,
+    2.1948415307448954e-13
+  ],
+  "graphs": [
+    {
+      "loci": 2,
+      "branch": false,
+      "handoffs": 1,
+      "events": 4,
+      "max_ledger_residual": 0.0,
+      "parent_count": 1,
+      "min_local_count": 1,
+      "max_local_count": 1,
+      "first_durations_positive": true,
+      "max_depth_final_time": 3.6875,
+      "sample": [
+        {
+          "i": 1,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        }
+      ]
+    },
+    {
+      "loci": 2,
+      "branch": true,
+      "handoffs": 1,
+      "events": 4,
+      "max_ledger_residual": 0.0,
+      "parent_count": 1,
+      "min_local_count": 1,
+      "max_local_count": 1,
+      "first_durations_positive": true,
+      "max_depth_final_time": 3.6875,
+      "sample": [
+        {
+          "i": 1,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        }
+      ]
+    },
+    {
+      "loci": 3,
+      "branch": false,
+      "handoffs": 2,
+      "events": 8,
+      "max_ledger_residual": 0.0,
+      "parent_count": 2,
+      "min_local_count": 2,
+      "max_local_count": 2,
+      "first_durations_positive": true,
+      "max_depth_final_time": 5.125,
+      "sample": [
+        {
+          "i": 1,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        },
+        {
+          "i": 2,
+          "p": 1,
+          "emit": "47/16",
+          "receive": "49/16",
+          "admit": "25/8",
+          "commit": "33/8",
+          "amount": "1/16",
+          "tau": "1",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "Σ✧ → Σ✦"
+        }
+      ]
+    },
+    {
+      "loci": 3,
+      "branch": true,
+      "handoffs": 2,
+      "events": 8,
+      "max_ledger_residual": 0.0,
+      "parent_count": 1,
+      "min_local_count": 1,
+      "max_local_count": 1,
+      "first_durations_positive": true,
+      "max_depth_final_time": 3.6875,
+      "sample": [
+        {
+          "i": 1,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        },
+        {
+          "i": 2,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "Σ✧ → Σ✦"
+        }
+      ]
+    },
+    {
+      "loci": 4,
+      "branch": false,
+      "handoffs": 3,
+      "events": 12,
+      "max_ledger_residual": 0.0,
+      "parent_count": 2,
+      "min_local_count": 2,
+      "max_local_count": 3,
+      "first_durations_positive": true,
+      "max_depth_final_time": 5.9375,
+      "sample": [
+        {
+          "i": 1,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        },
+        {
+          "i": 2,
+          "p": 1,
+          "emit": "47/16",
+          "receive": "49/16",
+          "admit": "25/8",
+          "commit": "33/8",
+          "amount": "1/16",
+          "tau": "1",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "Σ✧ → Σ✦"
+        },
+        {
+          "i": 3,
+          "p": 2,
+          "emit": "17/4",
+          "receive": "35/8",
+          "admit": "71/16",
+          "commit": "79/16",
+          "amount": "1/64",
+          "tau": "1/2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        }
+      ]
+    },
+    {
+      "loci": 4,
+      "branch": true,
+      "handoffs": 3,
+      "events": 12,
+      "max_ledger_residual": 0.0,
+      "parent_count": 2,
+      "min_local_count": 2,
+      "max_local_count": 2,
+      "first_durations_positive": true,
+      "max_depth_final_time": 5.125,
+      "sample": [
+        {
+          "i": 1,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        },
+        {
+          "i": 2,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "Σ✧ → Σ✦"
+        },
+        {
+          "i": 3,
+          "p": 1,
+          "emit": "47/16",
+          "receive": "49/16",
+          "admit": "25/8",
+          "commit": "33/8",
+          "amount": "1/16",
+          "tau": "1",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        }
+      ]
+    },
+    {
+      "loci": 8,
+      "branch": false,
+      "handoffs": 7,
+      "events": 28,
+      "max_ledger_residual": 0.0,
+      "parent_count": 2,
+      "min_local_count": 2,
+      "max_local_count": 21,
+      "first_durations_positive": true,
+      "max_depth_final_time": 7.3046875,
+      "sample": [
+        {
+          "i": 1,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        },
+        {
+          "i": 2,
+          "p": 1,
+          "emit": "47/16",
+          "receive": "49/16",
+          "admit": "25/8",
+          "commit": "33/8",
+          "amount": "1/16",
+          "tau": "1",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "Σ✧ → Σ✦"
+        },
+        {
+          "i": 3,
+          "p": 2,
+          "emit": "17/4",
+          "receive": "35/8",
+          "admit": "71/16",
+          "commit": "79/16",
+          "amount": "1/64",
+          "tau": "1/2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        }
+      ]
+    },
+    {
+      "loci": 8,
+      "branch": true,
+      "handoffs": 7,
+      "events": 28,
+      "max_ledger_residual": 0.0,
+      "parent_count": 2,
+      "min_local_count": 2,
+      "max_local_count": 3,
+      "first_durations_positive": true,
+      "max_depth_final_time": 5.9375,
+      "sample": [
+        {
+          "i": 1,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        },
+        {
+          "i": 2,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "Σ✧ → Σ✦"
+        },
+        {
+          "i": 3,
+          "p": 1,
+          "emit": "47/16",
+          "receive": "49/16",
+          "admit": "25/8",
+          "commit": "33/8",
+          "amount": "1/16",
+          "tau": "1",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        }
+      ]
+    },
+    {
+      "loci": 16,
+      "branch": false,
+      "handoffs": 15,
+      "events": 60,
+      "max_ledger_residual": 0.0,
+      "parent_count": 3,
+      "min_local_count": 3,
+      "max_local_count": 54,
+      "first_durations_positive": true,
+      "max_depth_final_time": 9.3671875,
+      "sample": [
+        {
+          "i": 1,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        },
+        {
+          "i": 2,
+          "p": 1,
+          "emit": "47/16",
+          "receive": "49/16",
+          "admit": "25/8",
+          "commit": "33/8",
+          "amount": "1/16",
+          "tau": "1",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "Σ✧ → Σ✦"
+        },
+        {
+          "i": 3,
+          "p": 2,
+          "emit": "17/4",
+          "receive": "35/8",
+          "admit": "71/16",
+          "commit": "79/16",
+          "amount": "1/64",
+          "tau": "1/2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        }
+      ]
+    },
+    {
+      "loci": 16,
+      "branch": true,
+      "handoffs": 15,
+      "events": 60,
+      "max_ledger_residual": 0.0,
+      "parent_count": 2,
+      "min_local_count": 2,
+      "max_local_count": 5,
+      "first_durations_positive": true,
+      "max_depth_final_time": 6.4375,
+      "sample": [
+        {
+          "i": 1,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        },
+        {
+          "i": 2,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "Σ✧ → Σ✦"
+        },
+        {
+          "i": 3,
+          "p": 1,
+          "emit": "47/16",
+          "receive": "49/16",
+          "admit": "25/8",
+          "commit": "33/8",
+          "amount": "1/16",
+          "tau": "1",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        }
+      ]
+    },
+    {
+      "loci": 32,
+      "branch": false,
+      "handoffs": 31,
+      "events": 124,
+      "max_ledger_residual": 0.0,
+      "parent_count": 4,
+      "min_local_count": 4,
+      "max_local_count": 120,
+      "first_durations_positive": true,
+      "max_depth_final_time": 13.4921875,
+      "sample": [
+        {
+          "i": 1,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        },
+        {
+          "i": 2,
+          "p": 1,
+          "emit": "47/16",
+          "receive": "49/16",
+          "admit": "25/8",
+          "commit": "33/8",
+          "amount": "1/16",
+          "tau": "1",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "Σ✧ → Σ✦"
+        },
+        {
+          "i": 3,
+          "p": 2,
+          "emit": "17/4",
+          "receive": "35/8",
+          "admit": "71/16",
+          "commit": "79/16",
+          "amount": "1/64",
+          "tau": "1/2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        }
+      ]
+    },
+    {
+      "loci": 32,
+      "branch": true,
+      "handoffs": 31,
+      "events": 124,
+      "max_ledger_residual": 0.0,
+      "parent_count": 2,
+      "min_local_count": 2,
+      "max_local_count": 9,
+      "first_durations_positive": true,
+      "max_depth_final_time": 6.78125,
+      "sample": [
+        {
+          "i": 1,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        },
+        {
+          "i": 2,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "Σ✧ → Σ✦"
+        },
+        {
+          "i": 3,
+          "p": 1,
+          "emit": "47/16",
+          "receive": "49/16",
+          "admit": "25/8",
+          "commit": "33/8",
+          "amount": "1/16",
+          "tau": "1",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        }
+      ]
+    },
+    {
+      "loci": 64,
+      "branch": false,
+      "handoffs": 63,
+      "events": 252,
+      "max_ledger_residual": 0.0,
+      "parent_count": 6,
+      "min_local_count": 6,
+      "max_local_count": 252,
+      "first_durations_positive": true,
+      "max_depth_final_time": 21.7421875,
+      "sample": [
+        {
+          "i": 1,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        },
+        {
+          "i": 2,
+          "p": 1,
+          "emit": "47/16",
+          "receive": "49/16",
+          "admit": "25/8",
+          "commit": "33/8",
+          "amount": "1/16",
+          "tau": "1",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "Σ✧ → Σ✦"
+        },
+        {
+          "i": 3,
+          "p": 2,
+          "emit": "17/4",
+          "receive": "35/8",
+          "admit": "71/16",
+          "commit": "79/16",
+          "amount": "1/64",
+          "tau": "1/2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        }
+      ]
+    },
+    {
+      "loci": 64,
+      "branch": true,
+      "handoffs": 63,
+      "events": 252,
+      "max_ledger_residual": 0.0,
+      "parent_count": 2,
+      "min_local_count": 2,
+      "max_local_count": 17,
+      "first_durations_positive": true,
+      "max_depth_final_time": 7.046875,
+      "sample": [
+        {
+          "i": 1,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        },
+        {
+          "i": 2,
+          "p": 0,
+          "emit": "1/2",
+          "receive": "5/8",
+          "admit": "11/16",
+          "commit": "43/16",
+          "amount": "1/4",
+          "tau": "2",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "Σ✧ → Σ✦"
+        },
+        {
+          "i": 3,
+          "p": 1,
+          "emit": "47/16",
+          "receive": "49/16",
+          "admit": "25/8",
+          "commit": "33/8",
+          "amount": "1/16",
+          "tau": "1",
+          "ops": [
+            "✧",
+            "τ",
+            "σ",
+            "Σ",
+            "μ",
+            "✦",
+            "△",
+            "⊙",
+            "⊕"
+          ],
+          "sigma_route": "σ✧ → Σ✦"
+        }
+      ]
+    }
+  ],
+  "negative_controls_rejected": [
+    "before_source",
+    "receive_before_emit",
+    "pre_receive_admission",
+    "zero_duration",
+    "wrong_first_index",
+    "pre_memory",
+    "skip_gate",
+    "overdraw",
+    "reset_substrate",
+    "no_coupling"
+  ],
+  "candidate_delay": {
+    "delta_as": 1.4,
+    "propagation_length_nm": 0.4197094412,
+    "serial_parallel": [
+      {
+        "n": 1,
+        "serial_as": 1.4,
+        "parallel_as": 1.4,
+        "length_nm": 0.4197094412
+      },
+      {
+        "n": 2,
+        "serial_as": 2.8,
+        "parallel_as": 1.4,
+        "length_nm": 0.8394188824
+      },
+      {
+        "n": 3,
+        "serial_as": 4.2,
+        "parallel_as": 1.4,
+        "length_nm": 1.2591283236
+      },
+      {
+        "n": 4,
+        "serial_as": 5.6,
+        "parallel_as": 1.4,
+        "length_nm": 1.6788377648
+      },
+      {
+        "n": 8,
+        "serial_as": 11.2,
+        "parallel_as": 1.4,
+        "length_nm": 3.3576755296
+      },
+      {
+        "n": 16,
+        "serial_as": 22.4,
+        "parallel_as": 1.4,
+        "length_nm": 6.7153510592
+      },
+      {
+        "n": 32,
+        "serial_as": 44.8,
+        "parallel_as": 1.4,
+        "length_nm": 13.4307021184
+      },
+      {
+        "n": 64,
+        "serial_as": 89.6,
+        "parallel_as": 1.4,
+        "length_nm": 26.8614042368
+      }
+    ],
+    "phase_rad": {
+      "400": 0.0065927804855809855,
+      "532": 0.004956977808707508,
+      "1064": 0.002478488904353754
+    },
+    "precision": [
+      {
+        "epoch_s": 0.0,
+        "ulp_s": 5e-324,
+        "increment_retained": true
+      },
+      {
+        "epoch_s": 0.001,
+        "ulp_s": 2.168404344971009e-19,
+        "increment_retained": true
+      },
+      {
+        "epoch_s": 0.01,
+        "ulp_s": 1.734723475976807e-18,
+        "increment_retained": true
+      },
+      {
+        "epoch_s": 1.0,
+        "ulp_s": 2.220446049250313e-16,
+        "increment_retained": false
+      },
+      {
+        "epoch_s": 47.619587,
+        "ulp_s": 7.105427357601002e-15,
+        "increment_retained": false
+      },
+      {
+        "epoch_s": 3567.588486,
+        "ulp_s": 4.547473508864641e-13,
+        "increment_retained": false
+      },
+      {
+        "epoch_s": 2110422.9091947,
+        "ulp_s": 4.656612873077393e-10,
+        "increment_retained": false
+      }
+    ]
+  },
+  "propagation_controls": [
+    {
+      "initial_separation_m": 1.0,
+      "v_over_c": -0.1,
+      "receive_s": 3.032400865437746e-09,
+      "relative_null_residual": 8.326672684688674e-17
+    },
+    {
+      "initial_separation_m": 1.0,
+      "v_over_c": 0.0,
+      "receive_s": 3.3356409519815204e-09,
+      "relative_null_residual": 0.0
+    },
+    {
+      "initial_separation_m": 1.0,
+      "v_over_c": 0.1,
+      "receive_s": 3.7062677244239117e-09,
+      "relative_null_residual": 4.163336342344337e-17
+    },
+    {
+      "initial_separation_m": 1.0,
+      "v_over_c": 0.9,
+      "receive_s": 3.335640951981519e-08,
+      "relative_null_residual": 0.0
+    },
+    {
+      "initial_separation_m": 299792458.0,
+      "v_over_c": -0.1,
+      "receive_s": 0.9090909090909091,
+      "relative_null_residual": 1.2426230877569021e-17
+    },
+    {
+      "initial_separation_m": 299792458.0,
+      "v_over_c": 0.0,
+      "receive_s": 1.0,
+      "relative_null_residual": 0.0
+    },
+    {
+      "initial_separation_m": 299792458.0,
+      "v_over_c": 0.1,
+      "receive_s": 1.1111111111111112,
+      "relative_null_residual": 2.4852461755138043e-17
+    },
+    {
+      "initial_separation_m": 299792458.0,
+      "v_over_c": 0.9,
+      "receive_s": 9.999999999999996,
+      "relative_null_residual": 0.0
+    },
+    {
+      "initial_separation_m": 149597870700.0,
+      "v_over_c": -0.1,
+      "receive_s": 453.6407125783241,
+      "relative_null_residual": 1.6574789541147193e-16
+    },
+    {
+      "initial_separation_m": 149597870700.0,
+      "v_over_c": 0.0,
+      "receive_s": 499.00478383615643,
+      "relative_null_residual": 0.0
+    },
+    {
+      "initial_separation_m": 149597870700.0,
+      "v_over_c": 0.1,
+      "receive_s": 554.4497598179516,
+      "relative_null_residual": 5.099935243429905e-17
+    },
+    {
+      "initial_separation_m": 149597870700.0,
+      "v_over_c": 0.9,
+      "receive_s": 4990.047838361562,
+      "relative_null_residual": 0.0
+    }
+  ],
+  "candidate_sensitivity": [
+    {
+      "delta_as": 0.0,
+      "phase_1064_rad": 0.0,
+      "serial_64_as": 0.0
+    },
+    {
+      "delta_as": 0.014,
+      "phase_1064_rad": 2.478488904353754e-05,
+      "serial_64_as": 0.896
+    },
+    {
+      "delta_as": 0.14,
+      "phase_1064_rad": 0.00024784889043537545,
+      "serial_64_as": 8.96
+    },
+    {
+      "delta_as": 1.4,
+      "phase_1064_rad": 0.002478488904353754,
+      "serial_64_as": 89.6
+    },
+    {
+      "delta_as": 14.0,
+      "phase_1064_rad": 0.02478488904353754,
+      "serial_64_as": 896.0
+    },
+    {
+      "delta_as": 140.0,
+      "phase_1064_rad": 0.2478488904353754,
+      "serial_64_as": 8960.0
+    }
+  ],
+  "proportional_controls": [
+    {
+      "r": 0.5,
+      "depth": 8,
+      "final_over_initial": 0.00390625,
+      "signed_increment_over_initial": -0.99609375
+    },
+    {
+      "r": 1.0,
+      "depth": 8,
+      "final_over_initial": 1.0,
+      "signed_increment_over_initial": 0.0
+    },
+    {
+      "r": 2.0,
+      "depth": 8,
+      "final_over_initial": 256.0,
+      "signed_increment_over_initial": 255.0
+    }
+  ],
+  "proper_time_control": [
+    {
+      "v_over_c": 0.0,
+      "proper_s": 99.99999999999999,
+      "error_s": 1.4210854715202004e-14
+    },
+    {
+      "v_over_c": 0.0001,
+      "proper_s": 99.99999949999997,
+      "error_s": 1.4210854715202004e-14
+    },
+    {
+      "v_over_c": 0.01,
+      "proper_s": 99.99499987499375,
+      "error_s": 0.0
+    },
+    {
+      "v_over_c": 0.1,
+      "proper_s": 99.498743710662,
+      "error_s": 0.0
+    },
+    {
+      "v_over_c": 0.5,
+      "proper_s": 86.60254037844385,
+      "error_s": 1.4210854715202004e-14
+    },
+    {
+      "v_over_c": 0.9,
+      "proper_s": 43.588989435406724,
+      "error_s": 7.105427357601002e-15
+    }
+  ],
+  "temporal_continuum": {
+    "refinement": [
+      {
+        "N": 32,
+        "steps": 52,
+        "max_error": 0.0006964158640041518,
+        "mean_drift": 0.0,
+        "min_product": 1.6339156002484698
+      },
+      {
+        "N": 64,
+        "steps": 208,
+        "max_error": 0.00017382914056085497,
+        "mean_drift": 0.0,
+        "min_product": 1.6344381869719131
+      },
+      {
+        "N": 128,
+        "steps": 831,
+        "max_error": 4.346728502468977e-05,
+        "mean_drift": 0.0,
+        "min_product": 1.634568548827449
+      },
+      {
+        "N": 256,
+        "steps": 3321,
+        "max_error": 1.0870847401367456e-05,
+        "mean_drift": 8.881784197001252e-16,
+        "min_product": 1.6346011452650724
+      }
+    ],
+    "orders": [
+      2.002279112706681,
+      1.9996680620041192,
+      1.9994655820856715
+    ]
+  },
+  "catalogue": {
+    "count": 33748,
+    "min_tau_s": 47.619587482997765,
+    "median_tau_s": 3567.5884863205865,
+    "max_tau_s": 2110422.909194687,
+    "scenarios": [
+      {
+        "parent_multiplier": 100,
+        "horizon_s": 356758.84863205865,
+        "count": 33748,
+        "parent_q": 1.0,
+        "min_q": 0.16904614097853674,
+        "median_q": 100.00000000042115,
+        "max_q": 7491.850885088764,
+        "faster_than_parent": 33499,
+        "max_relative_integration_error": 3.801814520109402e-15,
+        "candidate_as_absorbed_count": 33748
+      },
+      {
+        "parent_multiplier": 1000,
+        "horizon_s": 3567588.4863205864,
+        "count": 33748,
+        "parent_q": 1.0,
+        "min_q": 1.6904614097853672,
+        "median_q": 1000.0000000042114,
+        "max_q": 74918.50885088764,
+        "faster_than_parent": 33748,
+        "max_relative_integration_error": 3.801648859082225e-15,
+        "candidate_as_absorbed_count": 33748
+      }
+    ]
+  },
+  "limitations": [
+    "Manufactured linear tau and TCS coefficients; no derived physical tau law.",
+    "Graph labels and rational energy transfers verify accounting and ordering, not physical generation; root-C preservation is a label, not conservation of physical C.",
+    "Candidate 1.4 as is unauthenticated; no empirical bounds or physical curvature-delay closure obtained.",
+    "Catalogue q uses freshly derived stellar dynamical durations and prescribed parent horizons, not observed nested clocks.",
+    "No black-hole metric, singularity resolution, actual PROTO-LD elapsed duration, or physical dark-delay measurement."
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "scope": "Fresh offline numerical investigation, not full empirical confirmation of UCC. All executed positive assertions passed; morphic onset, geometry change, and unresolved full-field clearance are separately reported.",
+  "source_manuscripts_verified": 91,
+  "curvature_topology_branch_files_read": 828,
+  "ld_band_field_branch_files_read": 71,
+  "morphic_resonance_controls": 12,
+  "geometric_memory_echo_controls": 6,
+  "display_equation_blocks_inventoried": 562,
+  "gates": [
+    {
+      "name": "source identity",
+      "status": "pass",
+      "count": 91
+    },
+    {
+      "name": "raw Gaia decoding",
+      "status": "pass",
+      "rows": 46123,
+      "columns": 99,
+      "crc_checks": 302,
+      "minmax_checks": 96
+    },
+    {
+      "name": "population and state restart",
+      "status": "pass within prescribed model",
+      "cases": 67496,
+      "max_relative_energy_drift": 5.773159728050814e-15
+    },
+    {
+      "name": "element and composition bookkeeping",
+      "status": "pass",
+      "elements": 118,
+      "compositions": 78
+    },
+    {
+      "name": "spatial state-as-substrate continuation",
+      "status": "numerical pass; morphic clearance not established",
+      "cases": 67496,
+      "max_relative_energy_drift": 6.661338147750939e-16,
+      "max_complement_residual": 1.6653345369377348e-16,
+      "threshold_positive_cells": 556643,
+      "threshold_negative_cells": 1603229,
+      "threshold_neutral_cells": 0,
+      "morphic_owner_events": 134992,
+      "morphic_owner_geometry_changed": 134992,
+      "morphic_owner_cleared": 0,
+      "morphic_owner_pending": 134992,
+      "morphic_supercritical_final_cells": 1630773,
+      "extended_subset_owner_cleared": 0,
+      "extended_subset_owner_count": 64,
+      "subset_restart_cases": 32
+    },
+    {
+      "name": "complete locus-dependent galactic rotation",
+      "status": "not evaluated",
+      "reason": "No independently defined physical tau and mu fields in supplied data; no independent galaxy curve sample."
+    },
+    {
+      "name": "independent lensing, mergers, cosmology and remaining historical forecasts",
+      "status": "not evaluated",
+      "reason": "Required observations and physical forward models unavailable."
+    },
+    {
+      "name": "every equation independently validated",
+      "status": "not established",
+      "reason": "Display blocks inventoried, module-level controls only; not every source expression is executable or tested."
+    }
+  ],
+  "exact_reciprocal_controls": 168740,
+  "raw_sha256": "516737b1bd4d255af64388c03880a806a745d2c989c996aa87e715c6c328ff02",
+  "raw_md5": "a6f8a3f43a6c12cf24aaa2fc47eabe04",
+  "raw_bytes": 11964167,
+  "gaia_release_metadata": "Gaia DR4",
+  "spectral_fraction_closure": 5.10702591327572e-14,
+  "spectral_exchange_relative_drift": 8.907943212011307e-16,
+  "conventional_archival_rotation_rms_percent": {
+    "Newtonian": 34.219951497207234,
+    "empirical_RAR": 7.364914658561108,
+    "MOND_simple": 7.325819919777885,
+    "MOND_standard": 11.13484554305906
+  }
+}

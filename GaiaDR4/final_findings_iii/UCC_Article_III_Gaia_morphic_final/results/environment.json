@@ -1,0 +1,344 @@
+{
+  "status": "conditional controls only; no measured UCC field or orbital stabilization zone",
+  "source_archive_sha256": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+  "sources": {
+    "Heliospheric_Continuity_and_Stellar_Field_Embedding.md": {
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ△_foundations/∞γμ△𐌋μ_geological/∞γμ△𐌋μΩ⋐⌱_planetary_system_geometry/∞γμ△𐌋μΩ⋐⌱_Heliospheric_Continuity_and_Stellar_Field_Embedding.md",
+      "sha256": "d12c2ead2e55467702638e774b98792dcb7fc0cdbb5faf6ba2304065b4405927",
+      "bytes": 11055
+    },
+    "integrity_curvature_definition_equation.md": {
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_definition_equation.md",
+      "sha256": "21d03a383943df7b6bdd47aee7f07b230362f4d330a94886a8461dfc1b5e3791",
+      "bytes": 8517
+    },
+    "dark_delay_acceleration_equation.md": {
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_dark_delay_acceleration_equation.md",
+      "sha256": "144a3f7efcd1608d77f05dce1a977167130b1855fb01ff234906047e9f41e13d",
+      "bytes": 9447
+    },
+    "integrity_curvature_stabilization_equation.md": {
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_stabilization_equation.md",
+      "sha256": "221b62fa466947f2d73d8d36587c543a6502e388250a35203573aa4519b83519",
+      "bytes": 9579
+    }
+  },
+  "resonance": [
+    {
+      "N": 32,
+      "q_max_error": 0.004501591965095253,
+      "H_residual": 1.403391292065237e-15,
+      "minimum_mu": 0.7429042931197516,
+      "mean_balance_residual": 4.163336342344337e-17
+    },
+    {
+      "N": 64,
+      "q_max_error": 0.0011314395029775604,
+      "H_residual": 1.165734175856414e-15,
+      "minimum_mu": 0.7414872104464537,
+      "mean_balance_residual": 2.6020852139652106e-18
+    },
+    {
+      "N": 128,
+      "q_max_error": 0.00028323905902571944,
+      "H_residual": 1.0026701691145945e-15,
+      "minimum_mu": 0.7409904845087516,
+      "mean_balance_residual": 5.204170427930421e-18
+    },
+    {
+      "N": 256,
+      "q_max_error": 7.083348863035077e-05,
+      "H_residual": 1.5994150448506161e-15,
+      "minimum_mu": 0.7408893590780526,
+      "mean_balance_residual": 2.2551405187698492e-17
+    },
+    {
+      "N": 512,
+      "q_max_error": 1.7709855063774427e-05,
+      "H_residual": 1.1136924715771102e-15,
+      "minimum_mu": 0.740851696227108,
+      "mean_balance_residual": 1.734723475976807e-18
+    }
+  ],
+  "stationary_periodic_negative_control_mean_residual": 0.01125,
+  "open_boundary_resonance_residual": 0.0,
+  "wake": [
+    {
+      "N": 32,
+      "max_error": 0.004095538038051183,
+      "max_omitted_gradient_error": 0.45999999999999996
+    },
+    {
+      "N": 64,
+      "max_error": 0.0010270317171026666,
+      "max_omitted_gradient_error": 0.45999999999999996
+    },
+    {
+      "N": 128,
+      "max_error": 0.0002569551579937879,
+      "max_omitted_gradient_error": 0.45999999999999996
+    },
+    {
+      "N": 256,
+      "max_error": 6.428401289654273e-05,
+      "max_omitted_gradient_error": 0.45999999999999996
+    },
+    {
+      "N": 512,
+      "max_error": 1.607177398943449e-05,
+      "max_omitted_gradient_error": 0.45999999999999996
+    }
+  ],
+  "wake_reflection_residual": 0.0,
+  "magnetic_divergence_negative_control": {
+    "constant_gradient_divergence": 0.0,
+    "periodic_tau_max_divergence": 0.3,
+    "periodic_tau_rms_divergence": 0.21213203435596423
+  },
+  "redistribution": [
+    {
+      "u": -0.8,
+      "N": 120,
+      "steps": 103,
+      "held": 1.9284311242059577,
+      "donor": 1.5999999999999868,
+      "released": 0.47156887579404283,
+      "centroid": -0.12196125850769471,
+      "trailing_fraction": 0.4925525622974139,
+      "max_relative_ledger_error": 3.774758283725532e-15,
+      "minimum_density": 0.0
+    },
+    {
+      "u": -0.8,
+      "N": 240,
+      "steps": 412,
+      "held": 1.9315945981648868,
+      "donor": 1.600000000000059,
+      "released": 0.46840540183511276,
+      "centroid": -0.11321544153879173,
+      "trailing_fraction": 0.49042580534767044,
+      "max_relative_ledger_error": 1.5987211554602254e-14,
+      "minimum_density": 0.0
+    },
+    {
+      "u": -0.8,
+      "N": 480,
+      "steps": 1646,
+      "held": 1.9323856864471596,
+      "donor": 1.600000000000108,
+      "released": 0.46761431355282757,
+      "centroid": -0.1110313645883452,
+      "trailing_fraction": 0.490796671998324,
+      "max_relative_ledger_error": 2.4868995751603507e-14,
+      "minimum_density": 0.0
+    },
+    {
+      "u": 0.0,
+      "N": 120,
+      "steps": 103,
+      "held": 1.9284311242059577,
+      "donor": 1.5999999999999868,
+      "released": 0.47156887579404283,
+      "centroid": 0.9999999999459833,
+      "trailing_fraction": 0.055685744566961036,
+      "max_relative_ledger_error": 3.552713678800501e-15,
+      "minimum_density": 0.0
+    },
+    {
+      "u": 0.0,
+      "N": 240,
+      "steps": 412,
+      "held": 1.9315945981648814,
+      "donor": 1.600000000000059,
+      "released": 0.4684054018351124,
+      "centroid": 0.9999999999129663,
+      "trailing_fraction": 0.0553126433480124,
+      "max_relative_ledger_error": 1.4876988529977098e-14,
+      "minimum_density": 0.0
+    },
+    {
+      "u": 0.0,
+      "N": 480,
+      "steps": 1646,
+      "held": 1.9323856864471634,
+      "donor": 1.600000000000108,
+      "released": 0.46761431355282773,
+      "centroid": 0.9999999999027683,
+      "trailing_fraction": 0.05521947669853759,
+      "max_relative_ledger_error": 2.531308496145357e-14,
+      "minimum_density": 0.0
+    },
+    {
+      "u": 0.8,
+      "N": 120,
+      "steps": 103,
+      "held": 1.9284311242059582,
+      "donor": 1.5999999999999868,
+      "released": 0.4715688757940427,
+      "centroid": 2.121880459089136,
+      "trailing_fraction": 0.0009865424466110983,
+      "max_relative_ledger_error": 3.774758283725532e-15,
+      "minimum_density": 0.0
+    },
+    {
+      "u": 0.8,
+      "N": 240,
+      "steps": 412,
+      "held": 1.9315945981648868,
+      "donor": 1.600000000000059,
+      "released": 0.4684054018351128,
+      "centroid": 2.113156978113375,
+      "trailing_fraction": 0.0005891457587845599,
+      "max_relative_ledger_error": 1.5765166949677223e-14,
+      "minimum_density": 0.0
+    },
+    {
+      "u": 0.8,
+      "N": 480,
+      "steps": 1646,
+      "held": 1.9323856864471591,
+      "donor": 1.600000000000108,
+      "released": 0.4676143135528275,
+      "centroid": 2.1109883504215614,
+      "trailing_fraction": 0.000430789023626767,
+      "max_relative_ledger_error": 2.4646951146678475e-14,
+      "minimum_density": 0.0
+    }
+  ],
+  "ballistic": [
+    {
+      "e": 1.1,
+      "rtol": 1e-09,
+      "relative_energy_error": 1.3709278157136838e-09,
+      "relative_angular_momentum_error": 4.1386928974188957e-11,
+      "terminal_velocity_error": 1.3180872411040981e-10,
+      "positive_energy": true,
+      "asymptotic_deflection_deg": 130.7600453426858
+    },
+    {
+      "e": 1.1,
+      "rtol": 1e-12,
+      "relative_energy_error": 3.786970736996406e-12,
+      "relative_angular_momentum_error": 1.981203575040311e-13,
+      "terminal_velocity_error": 3.7005777340516525e-13,
+      "positive_energy": true,
+      "asymptotic_deflection_deg": 130.7600453426858
+    },
+    {
+      "e": 1.5,
+      "rtol": 1e-09,
+      "relative_energy_error": 2.9064173290294093e-10,
+      "relative_angular_momentum_error": 2.5673882555668954e-11,
+      "terminal_velocity_error": 1.7226510242259023e-11,
+      "positive_energy": true,
+      "asymptotic_deflection_deg": 83.62062979155719
+    },
+    {
+      "e": 1.5,
+      "rtol": 1e-12,
+      "relative_energy_error": 7.058797990566745e-13,
+      "relative_angular_momentum_error": 5.79989689008871e-14,
+      "terminal_velocity_error": 5.156268855592775e-14,
+      "positive_energy": true,
+      "asymptotic_deflection_deg": 83.62062979155719
+    },
+    {
+      "e": 2.0,
+      "rtol": 1e-09,
+      "relative_energy_error": 1.8624390918375866e-10,
+      "relative_angular_momentum_error": 1.535575443335974e-11,
+      "terminal_velocity_error": 1.1149127707032402e-11,
+      "positive_energy": true,
+      "asymptotic_deflection_deg": 60.00000000000001
+    },
+    {
+      "e": 2.0,
+      "rtol": 1e-12,
+      "relative_energy_error": 4.285460875053104e-13,
+      "relative_angular_momentum_error": 4.179238905073612e-14,
+      "terminal_velocity_error": 2.103788557687166e-13,
+      "positive_energy": true,
+      "asymptotic_deflection_deg": 60.00000000000001
+    },
+    {
+      "e": 4.0,
+      "rtol": 1e-09,
+      "relative_energy_error": 1.0132901924938172e-10,
+      "relative_angular_momentum_error": 8.87674772108321e-12,
+      "terminal_velocity_error": 2.3676834748564812e-11,
+      "positive_energy": true,
+      "asymptotic_deflection_deg": 28.95502437185985
+    },
+    {
+      "e": 4.0,
+      "rtol": 1e-12,
+      "relative_energy_error": 3.455014052633487e-13,
+      "relative_angular_momentum_error": 3.3365259019643346e-14,
+      "terminal_velocity_error": 3.0133997723746943e-13,
+      "positive_energy": true,
+      "asymptotic_deflection_deg": 28.95502437185985
+    }
+  ],
+  "gyro": [
+    {
+      "w": -2.0,
+      "velocity_max_error": 2.8123836592897078e-11,
+      "relative_energy_error": 4.916657051991321e-11
+    },
+    {
+      "w": -0.5,
+      "velocity_max_error": 2.6251223417261826e-11,
+      "relative_energy_error": 5.1690412029344274e-11
+    },
+    {
+      "w": 0.0,
+      "velocity_max_error": 0.0,
+      "relative_energy_error": 0.0
+    },
+    {
+      "w": 0.5,
+      "velocity_max_error": 2.881639371565825e-11,
+      "relative_energy_error": 5.7611142994827565e-11
+    },
+    {
+      "w": 2.0,
+      "velocity_max_error": 2.6737057012837795e-11,
+      "relative_energy_error": 6.006365513117209e-11
+    }
+  ],
+  "pressure": {
+    "solar_wind_1AU_Pa": 1.338097538952e-09,
+    "cases": [
+      {
+        "Pext_pPa": 0.05,
+        "standoff_AU": 163.5908028559063
+      },
+      {
+        "Pext_pPa": 0.1,
+        "standoff_AU": 115.67616603916296
+      },
+      {
+        "Pext_pPa": 0.2,
+        "standoff_AU": 81.79540142795315
+      },
+      {
+        "Pext_pPa": 0.4,
+        "standoff_AU": 57.83808301958148
+      }
+    ],
+    "solar_gravity_at_120AU_relative_1AU": 6.944444444444444e-05
+  },
+  "nodes": {
+    "manufactured_roots": [
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0
+    ],
+    "max_root_error": 0.0
+  }
+}

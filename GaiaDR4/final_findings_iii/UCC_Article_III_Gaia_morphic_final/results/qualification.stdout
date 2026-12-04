@@ -1,0 +1,274 @@
+{
+  "scope": "Source-derived normalized mathematical controls; no measured cosmological duration or new observational prediction.",
+  "source_register": [
+    {
+      "path": "\u221e_ucc/4_\u221e\u03b3\u03bc_geometry/\u221e\u03b3\u03bc\u2331_ld_geometry/\u221e\u03b3\u03bc\u2331_PROTO-LD_GEOMETRY.md",
+      "sha256": "911037d19f4795962fc3a9ffee8cfe116210b812a97ef6bcc89601dc88f2b9c7"
+    },
+    {
+      "path": "\u221e_ucc/5_\u221e\u2726\u03a9_dynamics/\u221e\u2726\u03a9\u03a3_ld_dynamic_classes/\u221e\u2726\u03a9\u03a3_ld_dynamic_emergence_thresholds.md",
+      "sha256": "8cfdfe3859a45ccb0ca79d988773b629b86cf4a7af138f9691befa460844c2eb"
+    },
+    {
+      "path": "\u221e_ucc/1_\u221e\u25b3_foundations/\u221e\u25b3\u222b_equations/\u221e\u25b3\u222b_Toroidal_Collapse_and_Hypersphere_Subnested.md",
+      "sha256": "a6042bb6a20cd77ed5ba478ba0a436aba4e044cb232bdde0fe99294e3440b6b1"
+    },
+    {
+      "path": "\u221e_ucc/2_\u221e\u2726\u03c4_curvature/\u221e\u2726\u03c4\u25b3\u2726_integrity_curvature/\u221e\u2726\u03c4\u25b3\u2726_integrity_curvature_definition_equation.md",
+      "sha256": "21d03a383943df7b6bdd47aee7f07b230362f4d330a94886a8461dfc1b5e3791"
+    },
+    {
+      "path": "\u221e_ucc/2_\u221e\u2726\u03c4_curvature/\u221e\u2726\u03c4\u25b3\u2726_integrity_curvature/\u221e\u2726\u03c4\u25b3\u2726_integrity_curvature_stabilization_equation.md",
+      "sha256": "221b62fa466947f2d73d8d36587c543a6502e388250a35203573aa4519b83519"
+    },
+    {
+      "path": "\u221e_ucc/2_\u221e\u2726\u03c4_curvature/\u221e\u2726\u03c4\u25b3_foundations/\u221e\u2726\u03c4\u25b3_dark_delay_acceleration_equation.md",
+      "sha256": "144a3f7efcd1608d77f05dce1a977167130b1855fb01ff234906047e9f41e13d"
+    },
+    {
+      "path": "\u221e_ucc/2_\u221e\u2726\u03c4_curvature/\u221e\u2726\u03c4\u25b3_foundations/\u221e\u2726\u03c4\u25b3_galactic_delay-flux_equation.md",
+      "sha256": "bdcbfafce4566c62c29bd8da2f842b7af401ef9440be79759b70771ef0deec66"
+    },
+    {
+      "path": "\u221e_ucc/4_\u221e\u03b3\u03bc_geometry/\u221e\u03b3\u03bc\u25b3_foundations/\u221e\u03b3\u03bc\u25b3\ud800\udf0b\u03bc_geological/\u221e\u03b3\u03bc\u25b3\ud800\udf0b\u03bc\u03a9\u22d0\u2331_planetary_system_geometry/\u221e\u03b3\u03bc\u25b3\ud800\udf0b\u03bc\u03a9\u22d0\u2331_Heliospheric_Continuity_and_Stellar_Field_Embedding.md",
+      "sha256": "d12c2ead2e55467702638e774b98792dcb7fc0cdbb5faf6ba2304065b4405927"
+    },
+    {
+      "path": "\u221e_ucc/4_\u221e\u03b3\u03bc_geometry/\u221e\u03b3\u03bc\u29d6\u03b3\u03a9_self_toroidal_halo/\u221e\u03b3\u03bc\u29d6\u03b3\u03a9_Toroidal_Halo_Foundations.md",
+      "sha256": "fc49114a5b88b232940bbe9c1d831d6e926b15a12f45211ad915d89208f75908"
+    },
+    {
+      "path": "\u221e_ucc/2_\u221e\u2726\u03c4_curvature/\u221e\u2207\u00b2\u03c4_legacy_curvature/\u221e\u2207\u00b2\u03c4\u0394_foundations/\u221e\u2207\u00b2\u03c4\u0394_delay_curvature_cosmic_feedback.md",
+      "sha256": "b8f73b1f01338f01c47c483ae8eea4aada940c1108d8515b72b546a7c2dff6b4"
+    },
+    {
+      "path": "\u221e_ucc/3_\u221e\u03a3\u03b3_topology/\u221e\u03a3\u03b3\u03c4\u03bb\u03a9_uds/\u221e\u03a3\u03b3\u03c4\u03bb\u03a9\u25b3\u03a3_extensions/\u221e\u03a3\u03b3\u03c4\u29d6\u25b3\u03a3\u222b\u03c4\u03bb_scaling_equations/\u221e\u03a3\u03b3\u03c4\u29d6\u25b3\u03a3\u222b\u03c4\u03bb_Continuity_Invariants.md",
+      "sha256": "15240085c38a7d1e6e54cac9f894f91cd55b4a7d5981b24db5d1624979d56b10"
+    },
+    {
+      "path": "\u221e_ucc/6_\u221e\u03bb\u2331_dimensional/\u221e\u03bb\u2331\u2727\u2192\u2331\u2727_nested_ld_bands/\u221e\u03bb\u2331\u2727\u2192\u2331\u2727\u03bb\u2331\u2726\u2295_solar/\u221e\u03bb\u2331\u2727\u2192\u2331\u2727\u03bb\u2331\u2726\u2295_ld4_solar_systems.md",
+      "sha256": "d374f38a0888bad9d735e905dbe48567e16ac2db8b384d48120ce0872e4f58ca"
+    }
+  ],
+  "admission_predicate": {
+    "combinations": 128,
+    "admitted": 9,
+    "rejected": 119
+  },
+  "finite_admission": {
+    "cases": [
+      {
+        "b": 0.3,
+        "threshold": 0.4,
+        "equilibrium": 0.5477225575051661,
+        "admitted": true,
+        "analytic_admission": 1.6347154216862114,
+        "numeric_admission": 1.6347154216864581,
+        "absolute_event_error": 2.466915560717098e-13,
+        "ledger_residual": 0.0,
+        "child": {
+          "first_resolution_time": 1.8847154216864581,
+          "tau_1": 0.25,
+          "mu_history_indices": [
+            1
+          ],
+          "held_energy": 0.125
+        }
+      },
+      {
+        "b": 0.3,
+        "threshold": 0.6,
+        "equilibrium": 0.5477225575051661,
+        "admitted": false,
+        "analytic_admission": null,
+        "numeric_admission": null,
+        "absolute_event_error": null,
+        "ledger_residual": 0.0,
+        "child": null
+      },
+      {
+        "b": 0.3,
+        "threshold": 0.8,
+        "equilibrium": 0.5477225575051661,
+        "admitted": false,
+        "analytic_admission": null,
+        "numeric_admission": null,
+        "absolute_event_error": null,
+        "ledger_residual": 0.0,
+        "child": null
+      },
+      {
+        "b": 0.3,
+        "threshold": 0.9,
+        "equilibrium": 0.5477225575051661,
+        "admitted": false,
+        "analytic_admission": null,
+        "numeric_admission": null,
+        "absolute_event_error": null,
+        "ledger_residual": 0.0,
+        "child": null
+      },
+      {
+        "b": 0.5,
+        "threshold": 0.4,
+        "equilibrium": 0.7071067811865476,
+        "admitted": true,
+        "analytic_admission": 0.7625756869917084,
+        "numeric_admission": 0.7625756869949697,
+        "absolute_event_error": 3.2612801348363973e-12,
+        "ledger_residual": 0.0,
+        "child": {
+          "first_resolution_time": 1.0125756869949698,
+          "tau_1": 0.25,
+          "mu_history_indices": [
+            1
+          ],
+          "held_energy": 0.125
+        }
+      },
+      {
+        "b": 0.5,
+        "threshold": 0.6,
+        "equilibrium": 0.7071067811865476,
+        "admitted": true,
+        "analytic_admission": 2.46080909820894,
+        "numeric_admission": 2.460809098200796,
+        "absolute_event_error": 8.143707930230448e-12,
+        "ledger_residual": 0.0,
+        "child": {
+          "first_resolution_time": 2.710809098200796,
+          "tau_1": 0.25,
+          "mu_history_indices": [
+            1
+          ],
+          "held_energy": 0.125
+        }
+      },
+      {
+        "b": 0.5,
+        "threshold": 0.8,
+        "equilibrium": 0.7071067811865476,
+        "admitted": false,
+        "analytic_admission": null,
+        "numeric_admission": null,
+        "absolute_event_error": null,
+        "ledger_residual": 0.0,
+        "child": null
+      },
+      {
+        "b": 0.5,
+        "threshold": 0.9,
+        "equilibrium": 0.7071067811865476,
+        "admitted": false,
+        "analytic_admission": null,
+        "numeric_admission": null,
+        "absolute_event_error": null,
+        "ledger_residual": 0.0,
+        "child": null
+      },
+      {
+        "b": 0.7,
+        "threshold": 0.4,
+        "equilibrium": 0.8366600265340756,
+        "admitted": true,
+        "analytic_admission": 0.49803854465185654,
+        "numeric_admission": 0.49803854464643277,
+        "absolute_event_error": 5.423772542201277e-12,
+        "ledger_residual": 0.0,
+        "child": {
+          "first_resolution_time": 0.7480385446464328,
+          "tau_1": 0.25,
+          "mu_history_indices": [
+            1
+          ],
+          "held_energy": 0.125
+        }
+      },
+      {
+        "b": 0.7,
+        "threshold": 0.6,
+        "equilibrium": 0.8366600265340756,
+        "admitted": true,
+        "analytic_admission": 1.4077197861978863,
+        "numeric_admission": 1.4077197862276178,
+        "absolute_event_error": 2.973155055485677e-11,
+        "ledger_residual": 0.0,
+        "child": {
+          "first_resolution_time": 1.6577197862276178,
+          "tau_1": 0.25,
+          "mu_history_indices": [
+            1
+          ],
+          "held_energy": 0.125
+        }
+      },
+      {
+        "b": 0.7,
+        "threshold": 0.8,
+        "equilibrium": 0.8366600265340756,
+        "admitted": true,
+        "analytic_admission": 3.057694929263365,
+        "numeric_admission": 3.0576949292826203,
+        "absolute_event_error": 1.9255264049888865e-11,
+        "ledger_residual": 0.0,
+        "child": {
+          "first_resolution_time": 3.3076949292826203,
+          "tau_1": 0.25,
+          "mu_history_indices": [
+            1
+          ],
+          "held_energy": 0.125
+        }
+      },
+      {
+        "b": 0.7,
+        "threshold": 0.9,
+        "equilibrium": 0.8366600265340756,
+        "admitted": false,
+        "analytic_admission": null,
+        "numeric_admission": null,
+        "absolute_event_error": null,
+        "ledger_residual": 0.0,
+        "child": null
+      }
+    ],
+    "admitted": 6,
+    "blocked": 6,
+    "max_event_error": 2.973155055485677e-11,
+    "max_ledger_residual": 0.0
+  },
+  "continuity_gradient": {
+    "refinement": [
+      {
+        "h": 0.04,
+        "max_error": 0.0015773563430715454
+      },
+      {
+        "h": 0.02,
+        "max_error": 0.00039392173406538333
+      },
+      {
+        "h": 0.01,
+        "max_error": 9.845438148636809e-05
+      },
+      {
+        "h": 0.005,
+        "max_error": 2.4611967658350054e-05
+      }
+    ],
+    "orders": [
+      2.0015276955865895,
+      2.000381701271791,
+      2.0000954095262093
+    ],
+    "omitted_term_max_absolute_error": 0.9760061847993321,
+    "complement_max_absolute_error": 1.1102230246251565e-16
+  },
+  "limitations": [
+    "Admission thresholds, energy allocations and first local duration are declared numerical assumptions.",
+    "Pre-admission evolution belongs to already qualified parent; no executable PROTO-LD clock or memory.",
+    "A literal physical early-universe formation time is not derived.",
+    "The source C gradient does not fix absolute C.",
+    "The normalized gradient and complement are not acceleration in SI units."
+  ]
+}

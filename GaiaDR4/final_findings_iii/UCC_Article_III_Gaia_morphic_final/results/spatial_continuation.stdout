@@ -1,0 +1,567 @@
+{
+  "scope": "Catalogue-conditioned LD4 same-owner morphic continuation of Article II states. Conditional normalized transition model, no empirical rotation prediction.",
+  "sources": {
+    "Toroidal_Collapse_and_Hypersphere_Subnested.md": {
+      "path": "∞_ucc/1_∞△_foundations/∞△∫_equations/∞△∫_Toroidal_Collapse_and_Hypersphere_Subnested.md",
+      "sha256": "a6042bb6a20cd77ed5ba478ba0a436aba4e044cb232bdde0fe99294e3440b6b1"
+    },
+    "integrity_curvature_definition_equation.md": {
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_definition_equation.md",
+      "sha256": "21d03a383943df7b6bdd47aee7f07b230362f4d330a94886a8461dfc1b5e3791"
+    },
+    "integrity_curvature_stabilization_equation.md": {
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_stabilization_equation.md",
+      "sha256": "221b62fa466947f2d73d8d36587c543a6502e388250a35203573aa4519b83519"
+    },
+    "integrity_curvature_threshold_equation.md": {
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_threshold_equation.md",
+      "sha256": "e75473a9008fc06f1eb6bfac385536bdab1226f85f4efc46853fd826e9d8b6d1"
+    },
+    "dark_delay_acceleration_equation.md": {
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_dark_delay_acceleration_equation.md",
+      "sha256": "144a3f7efcd1608d77f05dce1a977167130b1855fb01ff234906047e9f41e13d"
+    },
+    "galactic_delay-flux_equation.md": {
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_galactic_delay-flux_equation.md",
+      "sha256": "bdcbfafce4566c62c29bd8da2f842b7af401ef9440be79759b70771ef0deec66"
+    },
+    "Rotation_Curves_and_RAR_Framework.md": {
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ△_foundations/∞γμ△⤢✧_astronomy/∞γμ△⤢✧_Rotation_Curves_and_RAR_Framework.md",
+      "sha256": "9b47c44b9f440cd4983595f281a3ab7ab24d178b8181d9061e03b94377006379"
+    },
+    "Temporal_Continuum_Scaling.md": {
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦Ωυ_bridges/∞✦ΩυτΣω_uds_dynamic_scaling/∞✦ΩυτΣω_Temporal_Continuum_Scaling.md",
+      "sha256": "e35cfa70ba1d457338549ebac83769e4f5630fbbfe66e2cbbac9d8d41bf87a88"
+    },
+    "distorted_curvature_collapse_threshold.md": {
+      "path": "∞_ucc/2_∞✦τ_curvature/∞∇✦τ_distorted_curvature/∞∇✦τ_distorted_curvature_collapse_threshold.md",
+      "sha256": "77081e10eb27dda607be2cf2dc063d47295c4201f6b3fe0aad910396253ab179"
+    },
+    "LD-LDF-LDSF_pattern.md": {
+      "path": "∞_ucc/∞_LD-LDF-LDSF_pattern.md",
+      "sha256": "b89e02bc7a9d2598748da291e380abc79a4b2d276cad78cb67b07aec36b2b9b9"
+    },
+    "ld_dynamic_emergence_thresholds.md": {
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦ΩΣ_ld_dynamic_classes/∞✦ΩΣ_ld_dynamic_emergence_thresholds.md",
+      "sha256": "8cfdfe3859a45ccb0ca79d988773b629b86cf4a7af138f9691befa460844c2eb"
+    },
+    "ld3_to_ld4_planetary_metamorphics.md": {
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_planetary/∞λ⌱✧→⌱✧λ⌱✦⊕_ld3_to_ld4_planetary_metamorphics.md",
+      "sha256": "739794a3edbb320cbbc0bde8830e43ab2fc59387f007f88d259caa8197e0c4ac"
+    },
+    "ld4_solar.md": {
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_solar/∞λ⌱✧→⌱✧λ⌱✦⊕_ld4_solar.md",
+      "sha256": "1f64f107632ef93db084f4868fc432ed2f888b5616c2ec787a2a7be8a828f0ae"
+    },
+    "ld4_union_solar.md": {
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_solar/∞λ⌱✧→⌱✧λ⌱✦⊕_ld4_union_solar.md",
+      "sha256": "075f493d4a35df750f6a38b082d9852a2a223f1dc57692a69a70188a0701086d"
+    },
+    "ld4_union_galactic.md": {
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_galactic/∞λ⌱✧→⌱✧λ⌱✦⊕_ld4_union_galactic.md",
+      "sha256": "b44333d14cfd74a02f08aee25a3f3323d11350c2ea58d699e3fd86e275d31d96"
+    },
+    "Morphic_Resonance_and_Structural_Continuity.md": {
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμυ_bridges/∞γμυμ⋓_morphic_geometry/∞γμυμ⋓_Morphic_Resonance_and_Structural_Continuity.md",
+      "sha256": "1b03ba226b776621784b0ef9f0eb6337849d2c9207ae799501399063aa34773e"
+    },
+    "ld4_nested_systems_galactic.md": {
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_galactic/∞λ⌱✧→⌱✧λ⌱✦⊕_ld4_nested_systems_galactic.md",
+      "sha256": "253685731fb749cbef9691057baf93d5bc6f5eca2e168876c63f28587acaac15"
+    },
+    "ld4_planetary_spacetime_recursion.md": {
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_planetary/∞λ⌱✧→⌱✧λ⌱✦⊕_ld4_planetary_spacetime_recursion.md",
+      "sha256": "7f92176391b5f918393d9f2204cc158772f57772350ab2a967f4521085bd23d8"
+    }
+  },
+  "parameters": {
+    "coordinate": "normalized 1D minor-radius envelope, reflecting boundaries",
+    "gain_before": 0.7,
+    "gain_after": 0.5,
+    "saturation": 1.0,
+    "diffusion_before": 0.03,
+    "diffusion_after_morphic_event": 0.06,
+    "geometry_exponent_target_before": 1.0,
+    "geometry_exponent_target_after": 2.0,
+    "geometry_relaxation_rate": 0.5,
+    "perturbation": 0.02,
+    "base_cells": 16,
+    "dt": 0.05,
+    "horizon": 2.0,
+    "Y": 2.0,
+    "D_c": ".2*q*exp(-x) as Article II",
+    "restorative_diagnostic": "I-abs(D)",
+    "morphic_drive": "(D-I-F-floor)/Y, signed scalar source reduction; F=change in normalized transit energy/local elapsed time; floor=0 primary, 0.1/0.2 sensitivity only",
+    "clearance": "event, shape change >1e-6, max drive nonpositive continuously for >=0.1 owner-local normalized time; not proof of dynamical attractor",
+    "transport": "Article II donor-limited exchange; distinct parent rates",
+    "owner": "same LD4 owner after event; no new independent locus inferred",
+    "geometry": "proposed exponential shape relaxation and diffusion map; not source-derived physical closure"
+  },
+  "reports": [
+    {
+      "scenario": "A",
+      "cases": 33748,
+      "energy_relative_drift": 6.661338147750939e-16,
+      "complement_residual": 1.6653345369377348e-16,
+      "max_amplitude": 0.7210739653341239,
+      "initial_perturbation": 0.028148074750527607,
+      "final_perturbation": 0.025171143672113594,
+      "threshold_max": 0.8251481639449267,
+      "candidate_max": -2.1103926878373963e-18,
+      "max_geometry_exponent": 1.9968729213951095,
+      "max_morphic_drive": 0.29375898412643553,
+      "max_geometric_retention_integral": 0.004322754762602204,
+      "min_positive_delay": 0.9841982479718617,
+      "min_energy_compartment": 0.00030639766675108666,
+      "threshold_min": -0.5876673363248965,
+      "candidate_min": -1.2153077500828542e-14,
+      "min_morphic_drive": -0.3722553641033773,
+      "min_geometric_retention_integral": 0.0,
+      "threshold_positive_cells": 315694,
+      "threshold_negative_cells": 764242,
+      "threshold_neutral_cells": 0,
+      "threshold_cells": 1079936,
+      "morphic_supercritical_cells": 784691,
+      "morphic_nonpositive_cells": 295245,
+      "owner_count": 67496,
+      "owner_event_count": 67496,
+      "owner_geometry_changed_count": 67496,
+      "owner_cleared_count": 0,
+      "owner_pending_count": 67496,
+      "owner_never_supercritical_count": 0,
+      "owner_untriggered_supercritical_count": 0,
+      "subset_restart_cases": 16,
+      "subset_restart_exact": true,
+      "cell_mean_refinement_16_to_32": 0.0011265106428041405,
+      "cell_mean_refinement_32_to_64": 0.0005531534713041908,
+      "subset_event_counts_by_resolution": [
+        32,
+        32,
+        32
+      ],
+      "subset_support_sensitivity": [
+        {
+          "dimensional_support_proxy": 0.1,
+          "energy_relative_drift": 4.440892098500626e-16,
+          "complement_residual": 1.6653345369377348e-16,
+          "min_positive_delay": 0.986960999982798,
+          "min_energy_compartment": 0.00030639766675108666,
+          "max_amplitude": 0.7210652974472535,
+          "initial_perturbation": 0.028148074750527607,
+          "final_perturbation": 0.025098072086999212,
+          "threshold_positive_cells": 144,
+          "threshold_neutral_cells": 0,
+          "threshold_negative_cells": 368,
+          "threshold_min": -0.5876673363248965,
+          "threshold_max": 0.8169280725415334,
+          "threshold_cells": 512,
+          "candidate_min": -1.0999226052554348e-14,
+          "candidate_max": -3.1436701745094953e-18,
+          "morphic_supercritical_cells": 342,
+          "morphic_nonpositive_cells": 170,
+          "owner_count": 32,
+          "owner_event_count": 32,
+          "owner_geometry_changed_count": 32,
+          "owner_cleared_count": 0,
+          "owner_pending_count": 32,
+          "owner_never_supercritical_count": 0,
+          "owner_untriggered_supercritical_count": 0,
+          "max_geometry_exponent": 1.9968729213951095,
+          "max_morphic_drive": 0.24375898412643554,
+          "min_morphic_drive": -0.41836537390424666,
+          "max_geometric_retention_integral": 0.004322754762602204,
+          "min_geometric_retention_integral": 0.0,
+          "min_postevent_elapsed": 0.00023662268332477846
+        },
+        {
+          "dimensional_support_proxy": 0.2,
+          "energy_relative_drift": 4.440892098500626e-16,
+          "complement_residual": 1.6653345369377348e-16,
+          "min_positive_delay": 0.986960999982798,
+          "min_energy_compartment": 0.00030639766675108666,
+          "max_amplitude": 0.7210652974472535,
+          "initial_perturbation": 0.028148074750527607,
+          "final_perturbation": 0.025098072086999212,
+          "threshold_positive_cells": 144,
+          "threshold_neutral_cells": 0,
+          "threshold_negative_cells": 368,
+          "threshold_min": -0.5876673363248965,
+          "threshold_max": 0.8169280725415334,
+          "threshold_cells": 512,
+          "candidate_min": -1.0999226052554348e-14,
+          "candidate_max": -3.1436701745094953e-18,
+          "morphic_supercritical_cells": 247,
+          "morphic_nonpositive_cells": 265,
+          "owner_count": 32,
+          "owner_event_count": 23,
+          "owner_geometry_changed_count": 23,
+          "owner_cleared_count": 0,
+          "owner_pending_count": 23,
+          "owner_never_supercritical_count": 9,
+          "owner_untriggered_supercritical_count": 0,
+          "max_geometry_exponent": 1.9968729213951095,
+          "max_morphic_drive": 0.19375898412643552,
+          "min_morphic_drive": -0.4683653739042467,
+          "max_geometric_retention_integral": 0.004322754762602204,
+          "min_geometric_retention_integral": 0.0,
+          "min_postevent_elapsed": 0.00023662268332477846
+        }
+      ],
+      "subset_disabled_morphic_control": {
+        "energy_relative_drift": 4.440892098500626e-16,
+        "complement_residual": 1.6653345369377348e-16,
+        "min_positive_delay": 0.986960999982798,
+        "min_energy_compartment": 0.00030639766675108666,
+        "max_amplitude": 0.7210652974472535,
+        "initial_perturbation": 0.028148074750527607,
+        "final_perturbation": 0.025538462706934273,
+        "threshold_positive_cells": 165,
+        "threshold_neutral_cells": 0,
+        "threshold_negative_cells": 347,
+        "threshold_min": -0.41365896821786663,
+        "threshold_max": 0.8175004948052881,
+        "threshold_cells": 512,
+        "candidate_min": -1.0999226052554348e-14,
+        "candidate_max": -3.1436701745094953e-18,
+        "morphic_supercritical_cells": 358,
+        "morphic_nonpositive_cells": 154,
+        "owner_count": 32,
+        "owner_event_count": 0,
+        "owner_geometry_changed_count": 0,
+        "owner_cleared_count": 0,
+        "owner_pending_count": 0,
+        "owner_never_supercritical_count": 0,
+        "owner_untriggered_supercritical_count": 32,
+        "max_geometry_exponent": 1.0,
+        "max_morphic_drive": 0.20836965730175594,
+        "min_morphic_drive": -0.368651585036124,
+        "max_geometric_retention_integral": 0.004322754762602204,
+        "min_geometric_retention_integral": 0.0,
+        "min_postevent_elapsed": null
+      },
+      "subset_extended_horizon_20": {
+        "energy_relative_drift": 1.1102230246251565e-15,
+        "complement_residual": 1.6653345369377348e-16,
+        "min_positive_delay": 0.984198251223377,
+        "min_energy_compartment": 3.8289828157036845e-17,
+        "max_amplitude": 0.7210652974472535,
+        "initial_perturbation": 0.028148074750527607,
+        "final_perturbation": 0.017810764626081,
+        "threshold_positive_cells": 124,
+        "threshold_neutral_cells": 0,
+        "threshold_negative_cells": 388,
+        "threshold_min": -0.6139313193429423,
+        "threshold_max": 0.8372901848080616,
+        "threshold_cells": 512,
+        "candidate_min": 3.780316660408036e-22,
+        "candidate_max": 1.322675573131749e-18,
+        "morphic_supercritical_cells": 391,
+        "morphic_nonpositive_cells": 121,
+        "owner_count": 32,
+        "owner_event_count": 32,
+        "owner_geometry_changed_count": 32,
+        "owner_cleared_count": 0,
+        "owner_pending_count": 32,
+        "owner_never_supercritical_count": 0,
+        "owner_untriggered_supercritical_count": 0,
+        "max_geometry_exponent": 1.9999999999999993,
+        "max_morphic_drive": 0.3083840304951734,
+        "min_morphic_drive": -0.3971229374268147,
+        "max_geometric_retention_integral": 0.004322449267725912,
+        "min_geometric_retention_integral": 0.0,
+        "min_postevent_elapsed": 0.002420835828959745
+      }
+    },
+    {
+      "scenario": "B",
+      "cases": 33748,
+      "energy_relative_drift": 6.661338147750939e-16,
+      "complement_residual": 1.6653345369377348e-16,
+      "max_amplitude": 0.7210739421224698,
+      "initial_perturbation": 0.028148074750527607,
+      "final_perturbation": 0.02517098769017534,
+      "threshold_max": 0.8241072408852774,
+      "candidate_max": -2.1103926878373963e-18,
+      "max_geometry_exponent": 1.6228076464368433,
+      "max_morphic_drive": 0.27294027853581093,
+      "max_geometric_retention_integral": 0.004323544503047492,
+      "min_positive_delay": 0.9841982480379937,
+      "min_energy_compartment": 3.0057502292525363e-05,
+      "threshold_min": -0.5432542615324838,
+      "candidate_min": -1.2153077500828542e-14,
+      "min_morphic_drive": -0.3717544695954652,
+      "min_geometric_retention_integral": 0.0,
+      "threshold_positive_cells": 240949,
+      "threshold_negative_cells": 838987,
+      "threshold_neutral_cells": 0,
+      "threshold_cells": 1079936,
+      "morphic_supercritical_cells": 846082,
+      "morphic_nonpositive_cells": 233854,
+      "owner_count": 67496,
+      "owner_event_count": 67496,
+      "owner_geometry_changed_count": 67496,
+      "owner_cleared_count": 0,
+      "owner_pending_count": 67496,
+      "owner_never_supercritical_count": 0,
+      "owner_untriggered_supercritical_count": 0,
+      "subset_restart_cases": 16,
+      "subset_restart_exact": true,
+      "cell_mean_refinement_16_to_32": 0.0003311806131269211,
+      "cell_mean_refinement_32_to_64": 0.00015033836669045217,
+      "subset_event_counts_by_resolution": [
+        32,
+        32,
+        32
+      ],
+      "subset_support_sensitivity": [
+        {
+          "dimensional_support_proxy": 0.1,
+          "energy_relative_drift": 4.440892098500626e-16,
+          "complement_residual": 1.6653345369377348e-16,
+          "min_positive_delay": 1.0,
+          "min_energy_compartment": 3.0057502292525363e-05,
+          "max_amplitude": 0.7206401221457256,
+          "initial_perturbation": 0.028148074750527607,
+          "final_perturbation": 0.021911168388015434,
+          "threshold_positive_cells": 112,
+          "threshold_neutral_cells": 0,
+          "threshold_negative_cells": 400,
+          "threshold_min": -0.5432542615324838,
+          "threshold_max": 0.8003026926438835,
+          "threshold_cells": 512,
+          "candidate_min": -1.0999226052554348e-14,
+          "candidate_max": -3.1436701745094953e-18,
+          "morphic_supercritical_cells": 361,
+          "morphic_nonpositive_cells": 151,
+          "owner_count": 32,
+          "owner_event_count": 32,
+          "owner_geometry_changed_count": 32,
+          "owner_cleared_count": 0,
+          "owner_pending_count": 32,
+          "owner_never_supercritical_count": 0,
+          "owner_untriggered_supercritical_count": 0,
+          "max_geometry_exponent": 1.6228076464368433,
+          "max_morphic_drive": 0.22291512944711228,
+          "min_morphic_drive": -0.41691559527967975,
+          "max_geometric_retention_integral": 0.004323544503047492,
+          "min_geometric_retention_integral": 0.0,
+          "min_postevent_elapsed": 2.3662075585552494e-05
+        },
+        {
+          "dimensional_support_proxy": 0.2,
+          "energy_relative_drift": 4.440892098500626e-16,
+          "complement_residual": 1.6653345369377348e-16,
+          "min_positive_delay": 1.0,
+          "min_energy_compartment": 3.0057502292525363e-05,
+          "max_amplitude": 0.7206401221457256,
+          "initial_perturbation": 0.028148074750527607,
+          "final_perturbation": 0.022066374894791685,
+          "threshold_positive_cells": 112,
+          "threshold_neutral_cells": 0,
+          "threshold_negative_cells": 400,
+          "threshold_min": -0.5432542615324838,
+          "threshold_max": 0.8006964581776629,
+          "threshold_cells": 512,
+          "candidate_min": -1.0999226052554348e-14,
+          "candidate_max": -3.1436701745094953e-18,
+          "morphic_supercritical_cells": 214,
+          "morphic_nonpositive_cells": 298,
+          "owner_count": 32,
+          "owner_event_count": 20,
+          "owner_geometry_changed_count": 20,
+          "owner_cleared_count": 0,
+          "owner_pending_count": 20,
+          "owner_never_supercritical_count": 12,
+          "owner_untriggered_supercritical_count": 0,
+          "max_geometry_exponent": 1.6228076464368433,
+          "max_morphic_drive": 0.17291513031679415,
+          "min_morphic_drive": -0.4671124780465694,
+          "max_geometric_retention_integral": 0.004323544503047492,
+          "min_geometric_retention_integral": 0.0,
+          "min_postevent_elapsed": 2.3662075585552494e-05
+        }
+      ],
+      "subset_disabled_morphic_control": {
+        "energy_relative_drift": 4.440892098500626e-16,
+        "complement_residual": 1.6653345369377348e-16,
+        "min_positive_delay": 1.0,
+        "min_energy_compartment": 3.0057502292525363e-05,
+        "max_amplitude": 0.7206401221457256,
+        "initial_perturbation": 0.028148074750527607,
+        "final_perturbation": 0.022066374894791685,
+        "threshold_positive_cells": 130,
+        "threshold_neutral_cells": 0,
+        "threshold_negative_cells": 382,
+        "threshold_min": -0.41365906985618217,
+        "threshold_max": 0.8006964581776629,
+        "threshold_cells": 512,
+        "candidate_min": -1.0999226052554348e-14,
+        "candidate_max": -3.1436701745094953e-18,
+        "morphic_supercritical_cells": 385,
+        "morphic_nonpositive_cells": 127,
+        "owner_count": 32,
+        "owner_event_count": 0,
+        "owner_geometry_changed_count": 0,
+        "owner_cleared_count": 0,
+        "owner_pending_count": 0,
+        "owner_never_supercritical_count": 0,
+        "owner_untriggered_supercritical_count": 32,
+        "max_geometry_exponent": 1.0,
+        "max_morphic_drive": 0.2083395762561483,
+        "min_morphic_drive": -0.36711247804656943,
+        "max_geometric_retention_integral": 0.004323544503047492,
+        "min_geometric_retention_integral": 0.0,
+        "min_postevent_elapsed": null
+      },
+      "subset_extended_horizon_20": {
+        "energy_relative_drift": 6.661338147750939e-16,
+        "complement_residual": 1.6653345369377348e-16,
+        "min_positive_delay": 0.9999999999999961,
+        "min_energy_compartment": 1.0679089551067331e-08,
+        "max_amplitude": 0.7206401221457256,
+        "initial_perturbation": 0.028148074750527607,
+        "final_perturbation": 0.017819800084923343,
+        "threshold_positive_cells": 97,
+        "threshold_neutral_cells": 0,
+        "threshold_negative_cells": 415,
+        "threshold_min": -0.6139314541315724,
+        "threshold_max": 0.8356830361506816,
+        "threshold_cells": 512,
+        "candidate_min": 3.780316660408036e-22,
+        "candidate_max": 1.322675573131749e-18,
+        "morphic_supercritical_cells": 415,
+        "morphic_nonpositive_cells": 97,
+        "owner_count": 32,
+        "owner_event_count": 32,
+        "owner_geometry_changed_count": 32,
+        "owner_cleared_count": 0,
+        "owner_pending_count": 32,
+        "owner_never_supercritical_count": 0,
+        "owner_untriggered_supercritical_count": 0,
+        "max_geometry_exponent": 1.9999534507655434,
+        "max_morphic_drive": 0.3083755729808044,
+        "min_morphic_drive": -0.39659759293891494,
+        "max_geometric_retention_integral": 0.004323541427199337,
+        "min_geometric_retention_integral": 0.0,
+        "min_postevent_elapsed": 0.00024208123862230367
+      }
+    }
+  ],
+  "morphic_resonance_controls": [
+    {
+      "mode": 1,
+      "cells": 32,
+      "normalized_helmholtz_residual": 0.0008019652934700594,
+      "geometric_retention_relative_error": 0.0008029324607687904
+    },
+    {
+      "mode": 1,
+      "cells": 64,
+      "normalized_helmholtz_residual": 0.00020072101675626682,
+      "geometric_retention_relative_error": 0.00020078148840307897
+    },
+    {
+      "mode": 1,
+      "cells": 128,
+      "normalized_helmholtz_residual": 5.019461638569432e-05,
+      "geometric_retention_relative_error": 5.019839591435815e-05
+    },
+    {
+      "mode": 1,
+      "cells": 256,
+      "normalized_helmholtz_residual": 1.2549551826212601e-05,
+      "geometric_retention_relative_error": 1.25497879744918e-05
+    },
+    {
+      "mode": 2,
+      "cells": 32,
+      "normalized_helmholtz_residual": 0.0031931854959096955,
+      "geometric_retention_relative_error": 0.003208635955039063
+    },
+    {
+      "mode": 2,
+      "cells": 64,
+      "normalized_helmholtz_residual": 0.0008019652934700594,
+      "geometric_retention_relative_error": 0.0008029324607687904
+    },
+    {
+      "mode": 2,
+      "cells": 128,
+      "normalized_helmholtz_residual": 0.00020072101675626682,
+      "geometric_retention_relative_error": 0.00020078148840307897
+    },
+    {
+      "mode": 2,
+      "cells": 256,
+      "normalized_helmholtz_residual": 5.019461638569432e-05,
+      "geometric_retention_relative_error": 5.019839591435815e-05
+    },
+    {
+      "mode": 3,
+      "cells": 32,
+      "normalized_helmholtz_residual": 0.007199162618675798,
+      "geometric_retention_relative_error": 0.007207844783382655
+    },
+    {
+      "mode": 3,
+      "cells": 64,
+      "normalized_helmholtz_residual": 0.0018053287932055667,
+      "geometric_retention_relative_error": 0.0018058726882963505
+    },
+    {
+      "mode": 3,
+      "cells": 128,
+      "normalized_helmholtz_residual": 0.00045167898247619974,
+      "geometric_retention_relative_error": 0.00045171299560686773
+    },
+    {
+      "mode": 3,
+      "cells": 256,
+      "normalized_helmholtz_residual": 0.00011294142989859394,
+      "geometric_retention_relative_error": 0.00011294355592861294
+    }
+  ],
+  "geometric_memory_echo_controls": [
+    {
+      "gamma": 0.1,
+      "initial": 0.2,
+      "reference": 1.0,
+      "max_error": 3.2234215296966795e-12
+    },
+    {
+      "gamma": 0.1,
+      "initial": 1.0,
+      "reference": 0.2,
+      "max_error": 1.1022072143873629e-11
+    },
+    {
+      "gamma": 0.5,
+      "initial": 0.2,
+      "reference": 1.0,
+      "max_error": 6.5778493762991275e-12
+    },
+    {
+      "gamma": 0.5,
+      "initial": 1.0,
+      "reference": 0.2,
+      "max_error": 9.366063480342746e-12
+    },
+    {
+      "gamma": 1.0,
+      "initial": 0.2,
+      "reference": 1.0,
+      "max_error": 6.639244709560899e-12
+    },
+    {
+      "gamma": 1.0,
+      "initial": 1.0,
+      "reference": 0.2,
+      "max_error": 7.082223696386336e-12
+    }
+  ],
+  "conventional_gravitational_delay_projection": {
+    "cases": 33748,
+    "maximum_relative_log_lapse_gradient_vs_Newtonian": 4.0351947349526185e-05,
+    "scope": "Conventional weak-field log-lapse gradient, not additional UCC force."
+  }
+}

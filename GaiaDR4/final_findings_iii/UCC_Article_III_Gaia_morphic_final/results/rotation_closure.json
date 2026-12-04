@@ -1,0 +1,244 @@
+{
+  "scope": "Normalized source formula/gradient controls and observation-implied diagnostic only. No independent locus-dependent UCC rotation prediction.",
+  "sources": {
+    "Rotation_Curves_and_RAR_Framework.md": {
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ△_foundations/∞γμ△⤢✧_astronomy/∞γμ△⤢✧_Rotation_Curves_and_RAR_Framework.md",
+      "sha256": "9b47c44b9f440cd4983595f281a3ab7ab24d178b8181d9061e03b94377006379"
+    },
+    "Rotation_Curves_and_RAR_from_Tau.md": {
+      "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Rotation_Curves_and_RAR_from_Tau.md",
+      "sha256": "f91bdbb2e679100e758d03b4b1ab38c2de997aaf816d2cc7d74a9f6366f875df"
+    },
+    "GALACTIC_GEOMETRY_AND_ROTATION_CURVATURE.md": {
+      "path": "∞_ucc/𝔇_∞_proof_datasets/∞𝔇→𝔇⤢✧𝔇_GALACTIC_GEOMETRY_AND_ROTATION_CURVATURE.md",
+      "sha256": "7f373717e31c8f43f7e4044738a483333e6a8f57e79b8b1f65c5c4abcacd941c"
+    }
+  },
+  "delay_gradient_controls": [
+    {
+      "L_m": 1000000000.0,
+      "log_profile_slope": 0.01,
+      "threshold_m_s2": 898755.1787368177,
+      "relative_gradient_error": 1.0727937427290613e-09
+    },
+    {
+      "L_m": 1000000000.0,
+      "log_profile_slope": 0.1,
+      "threshold_m_s2": 8987551.787368177,
+      "relative_gradient_error": 1.1696132951044547e-10
+    },
+    {
+      "L_m": 1000000000.0,
+      "log_profile_slope": 1.0,
+      "threshold_m_s2": 89875517.87368175,
+      "relative_gradient_error": 1.565336749109747e-11
+    },
+    {
+      "L_m": 1000000000000.0,
+      "log_profile_slope": 0.01,
+      "threshold_m_s2": 898.7551787368176,
+      "relative_gradient_error": 1.0727937427290613e-09
+    },
+    {
+      "L_m": 1000000000000.0,
+      "log_profile_slope": 0.1,
+      "threshold_m_s2": 8987.551787368177,
+      "relative_gradient_error": 1.1696132951044547e-10
+    },
+    {
+      "L_m": 1000000000000.0,
+      "log_profile_slope": 1.0,
+      "threshold_m_s2": 89875.51787368176,
+      "relative_gradient_error": 1.565336749109747e-11
+    },
+    {
+      "L_m": 1e+19,
+      "log_profile_slope": 0.01,
+      "threshold_m_s2": 8.987551787368177e-05,
+      "relative_gradient_error": 1.0727937427290613e-09
+    },
+    {
+      "L_m": 1e+19,
+      "log_profile_slope": 0.1,
+      "threshold_m_s2": 0.0008987551787368176,
+      "relative_gradient_error": 1.1696132951044547e-10
+    },
+    {
+      "L_m": 1e+19,
+      "log_profile_slope": 1.0,
+      "threshold_m_s2": 0.008987551787368176,
+      "relative_gradient_error": 1.565336749109747e-11
+    }
+  ],
+  "retention_profile_controls": [
+    {
+      "mu0_UCC_units": 115.0,
+      "scale_kpc": 12.0,
+      "n_assumed": 1.0,
+      "gradient_max_abs_error": 1.5476846471074168e-09,
+      "physical_velocity_prediction": null
+    },
+    {
+      "mu0_UCC_units": 115.0,
+      "scale_kpc": 12.0,
+      "n_assumed": 1.5,
+      "gradient_max_abs_error": 2.5152591121013756e-09,
+      "physical_velocity_prediction": null
+    },
+    {
+      "mu0_UCC_units": 115.0,
+      "scale_kpc": 12.0,
+      "n_assumed": 2.0,
+      "gradient_max_abs_error": 2.691049161285264e-09,
+      "physical_velocity_prediction": null
+    },
+    {
+      "mu0_UCC_units": 140.0,
+      "scale_kpc": 18.0,
+      "n_assumed": 1.0,
+      "gradient_max_abs_error": 1.842365371373944e-09,
+      "physical_velocity_prediction": null
+    },
+    {
+      "mu0_UCC_units": 140.0,
+      "scale_kpc": 18.0,
+      "n_assumed": 1.5,
+      "gradient_max_abs_error": 2.7906068567062903e-09,
+      "physical_velocity_prediction": null
+    },
+    {
+      "mu0_UCC_units": 140.0,
+      "scale_kpc": 18.0,
+      "n_assumed": 2.0,
+      "gradient_max_abs_error": 3.3621425643559633e-09,
+      "physical_velocity_prediction": null
+    }
+  ],
+  "observation_implied_parameters": [
+    {
+      "galaxy": "Milky Way (GAIA DR3 + APOGEE + eROSITA)",
+      "r_kpc": 2.0,
+      "observation_implied_threshold_m_s2": 2.104311871488923e-10,
+      "observation_implied_abs_mu_gradient_m_s2": 5.671363756527639e-11,
+      "used_for_prediction": false
+    },
+    {
+      "galaxy": "Milky Way (GAIA DR3 + APOGEE + eROSITA)",
+      "r_kpc": 4.0,
+      "observation_implied_threshold_m_s2": 2.2841680536305602e-10,
+      "observation_implied_abs_mu_gradient_m_s2": 1.5373446754301708e-10,
+      "used_for_prediction": false
+    },
+    {
+      "galaxy": "Milky Way (GAIA DR3 + APOGEE + eROSITA)",
+      "r_kpc": 8.0,
+      "observation_implied_threshold_m_s2": 1.4577516142687072e-10,
+      "observation_implied_abs_mu_gradient_m_s2": 1.0492022949576132e-10,
+      "used_for_prediction": false
+    },
+    {
+      "galaxy": "Milky Way (GAIA DR3 + APOGEE + eROSITA)",
+      "r_kpc": 12.0,
+      "observation_implied_threshold_m_s2": 1.0029211700764742e-10,
+      "observation_implied_abs_mu_gradient_m_s2": 7.919654388579667e-11,
+      "used_for_prediction": false
+    },
+    {
+      "galaxy": "Milky Way (GAIA DR3 + APOGEE + eROSITA)",
+      "r_kpc": 20.0,
+      "observation_implied_threshold_m_s2": 5.4424883277549164e-11,
+      "observation_implied_abs_mu_gradient_m_s2": 4.52088710877489e-11,
+      "used_for_prediction": false
+    },
+    {
+      "galaxy": "Andromeda (M31) — SPARC & HST measurements",
+      "r_kpc": 5.0,
+      "observation_implied_threshold_m_s2": 2.337528774112539e-10,
+      "observation_implied_abs_mu_gradient_m_s2": 1.1926067785155264e-10,
+      "used_for_prediction": false
+    },
+    {
+      "galaxy": "Andromeda (M31) — SPARC & HST measurements",
+      "r_kpc": 15.0,
+      "observation_implied_threshold_m_s2": 1.0727079316809187e-10,
+      "observation_implied_abs_mu_gradient_m_s2": 7.605028732562777e-11,
+      "used_for_prediction": false
+    },
+    {
+      "galaxy": "Andromeda (M31) — SPARC & HST measurements",
+      "r_kpc": 30.0,
+      "observation_implied_threshold_m_s2": 4.387647595705414e-11,
+      "observation_implied_abs_mu_gradient_m_s2": 3.28398967997029e-11,
+      "used_for_prediction": false
+    },
+    {
+      "galaxy": "Triangulum Galaxy (M33)",
+      "r_kpc": 2.0,
+      "observation_implied_threshold_m_s2": 9.132538824249603e-11,
+      "observation_implied_abs_mu_gradient_m_s2": 4.4965812641040567e-11,
+      "used_for_prediction": false
+    },
+    {
+      "galaxy": "Triangulum Galaxy (M33)",
+      "r_kpc": 5.0,
+      "observation_implied_threshold_m_s2": 5.83100645707483e-11,
+      "observation_implied_abs_mu_gradient_m_s2": 4.1968091798304534e-11,
+      "used_for_prediction": false
+    },
+    {
+      "galaxy": "Triangulum Galaxy (M33)",
+      "r_kpc": 10.0,
+      "observation_implied_threshold_m_s2": 2.951284985411935e-11,
+      "observation_implied_abs_mu_gradient_m_s2": 2.4062786224124414e-11,
+      "used_for_prediction": false
+    },
+    {
+      "galaxy": "NGC 2403 (benchmark high-precision)",
+      "r_kpc": 3.0,
+      "observation_implied_threshold_m_s2": 9.111320855330887e-11,
+      "observation_implied_abs_mu_gradient_m_s2": 4.753142957851736e-11,
+      "used_for_prediction": false
+    },
+    {
+      "galaxy": "NGC 2403 (benchmark high-precision)",
+      "r_kpc": 7.0,
+      "observation_implied_threshold_m_s2": 6.624982741921188e-11,
+      "observation_implied_abs_mu_gradient_m_s2": 5.0926531691268595e-11,
+      "used_for_prediction": false
+    },
+    {
+      "galaxy": "NGC 2403 (benchmark high-precision)",
+      "r_kpc": 12.0,
+      "observation_implied_threshold_m_s2": 3.8647525241145285e-11,
+      "observation_implied_abs_mu_gradient_m_s2": 3.240779289444365e-11,
+      "used_for_prediction": false
+    },
+    {
+      "galaxy": "NGC 3198 (classic “DM halo” case)",
+      "r_kpc": 5.0,
+      "observation_implied_threshold_m_s2": 9.135646216012281e-11,
+      "observation_implied_abs_mu_gradient_m_s2": 5.250062448899872e-11,
+      "used_for_prediction": false
+    },
+    {
+      "galaxy": "NGC 3198 (classic “DM halo” case)",
+      "r_kpc": 15.0,
+      "observation_implied_threshold_m_s2": 4.131308241097833e-11,
+      "observation_implied_abs_mu_gradient_m_s2": 3.4784364373369515e-11,
+      "used_for_prediction": false
+    },
+    {
+      "galaxy": "NGC 3198 (classic “DM halo” case)",
+      "r_kpc": 30.0,
+      "observation_implied_threshold_m_s2": 1.994891853657097e-11,
+      "observation_implied_abs_mu_gradient_m_s2": 1.7419188680763462e-11,
+      "used_for_prediction": false
+    }
+  ],
+  "unresolved": [
+    "The supplied ApRvs partition has no independent galaxy delay field or physical retention gradient; the conversion of historical mu units to velocity squared is unspecified.",
+    "Spherical Poisson equation with regular center and constant coefficients gives signed tau gradient proportional to M(r)/r^2; a constant multiplier of Newtonian acceleration does not independently produce the low-acceleration square-root RAR. Source sign and physical constitutive closure must be resolved.",
+    "The source acceleration law requires an independently determined local positive threshold. No universal threshold is assigned in this implementation.",
+    "Observation-implied thresholds are diagnostic inversions, not predictions. No target fitting performed."
+  ]
+}

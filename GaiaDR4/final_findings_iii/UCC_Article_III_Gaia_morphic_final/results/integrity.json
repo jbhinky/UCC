@@ -1,0 +1,5110 @@
+{
+  "conditional_gravity_projection": [
+    {
+      "environment_weight": 0.0,
+      "max_acceleration_error": 4.82985873517805e-11,
+      "max_enclosed_mass_error": 7.771561172376096e-16,
+      "max_surface_density_error": 1.1102230246251565e-16,
+      "v_inner": 0.23888743351399186,
+      "v_outer": 0.17664733071454042
+    },
+    {
+      "environment_weight": 0.5,
+      "max_acceleration_error": 5.6417981397771655e-11,
+      "max_enclosed_mass_error": 8.881784197001252e-16,
+      "max_surface_density_error": 1.6653345369377348e-16,
+      "v_inner": 0.23990131309437476,
+      "v_outer": 0.21556923003173434
+    },
+    {
+      "environment_weight": 1.0,
+      "max_acceleration_error": 4.9667187029811544e-11,
+      "max_enclosed_mass_error": 6.661338147750939e-16,
+      "max_surface_density_error": 1.1102230246251565e-16,
+      "v_inner": 0.2409109257752927,
+      "v_outer": 0.24846711336588867
+    },
+    {
+      "environment_weight": 2.0,
+      "max_acceleration_error": 4.539119080604337e-11,
+      "max_enclosed_mass_error": 2.220446049250313e-15,
+      "max_surface_density_error": 1.6653345369377348e-16,
+      "v_inner": 0.24291756302275735,
+      "v_outer": 0.3037557133622058
+    }
+  ],
+  "coupled_recovery_transport": [
+    {
+      "amplitude": 0.1,
+      "completed": true,
+      "max_relative_ledger_drift": 1.8765863862846284e-09,
+      "min_compartment": 0.0,
+      "min_duration": 0.9000000024521793,
+      "receiver_fraction": 0.0,
+      "residence": 1.0,
+      "zeta": 0.0
+    },
+    {
+      "amplitude": 1.2,
+      "completed": true,
+      "max_relative_ledger_drift": 1.7925355644266006e-09,
+      "min_compartment": 0.0,
+      "min_duration": -0.19999997038013206,
+      "receiver_fraction": 0.0,
+      "residence": 1.0,
+      "zeta": 0.0
+    },
+    {
+      "amplitude": 0.1,
+      "completed": true,
+      "max_relative_ledger_drift": 1.8765863862846284e-09,
+      "min_compartment": 0.0,
+      "min_duration": 0.9000000024521793,
+      "receiver_fraction": 0.0,
+      "residence": 10.0,
+      "zeta": 0.0
+    },
+    {
+      "amplitude": 1.2,
+      "completed": true,
+      "max_relative_ledger_drift": 1.7925355644266006e-09,
+      "min_compartment": 0.0,
+      "min_duration": -0.19999997038013206,
+      "receiver_fraction": 0.0,
+      "residence": 10.0,
+      "zeta": 0.0
+    },
+    {
+      "amplitude": 0.1,
+      "completed": true,
+      "max_relative_ledger_drift": 1.8765863862846284e-09,
+      "min_compartment": 0.0,
+      "min_duration": 0.9000000024521793,
+      "receiver_fraction": 0.0,
+      "residence": 100.0,
+      "zeta": 0.0
+    },
+    {
+      "amplitude": 1.2,
+      "completed": true,
+      "max_relative_ledger_drift": 1.7925355644266006e-09,
+      "min_compartment": 0.0,
+      "min_duration": -0.19999997038013206,
+      "receiver_fraction": 0.0,
+      "residence": 100.0,
+      "zeta": 0.0
+    },
+    {
+      "amplitude": 0.1,
+      "completed": true,
+      "max_relative_ledger_drift": 4.811394338499752e-11,
+      "min_compartment": -2.243113708966034e-23,
+      "min_duration": 0.9555662192747615,
+      "receiver_fraction": 1.0000000000045806,
+      "residence": 1.0,
+      "zeta": 0.25
+    },
+    {
+      "amplitude": 1.2,
+      "completed": true,
+      "max_relative_ledger_drift": 1.0452749776845849e-11,
+      "min_compartment": 0.0,
+      "min_duration": 0.4667946313037339,
+      "receiver_fraction": 1.0000000000006335,
+      "residence": 1.0,
+      "zeta": 0.25
+    },
+    {
+      "amplitude": 0.1,
+      "completed": true,
+      "max_relative_ledger_drift": 2.1424632901112512e-10,
+      "min_compartment": 0.0,
+      "min_duration": 0.9555662192741671,
+      "receiver_fraction": 0.9993770839726882,
+      "residence": 10.0,
+      "zeta": 0.25
+    },
+    {
+      "amplitude": 1.2,
+      "completed": true,
+      "max_relative_ledger_drift": 8.354243223133533e-11,
+      "min_compartment": 0.0,
+      "min_duration": 0.4667946312958472,
+      "receiver_fraction": 0.9993770839618494,
+      "residence": 10.0,
+      "zeta": 0.25
+    },
+    {
+      "amplitude": 0.1,
+      "completed": true,
+      "max_relative_ledger_drift": 4.786933002765003e-10,
+      "min_compartment": 0.0,
+      "min_duration": 0.955566219273825,
+      "receiver_fraction": 0.2559670922812197,
+      "residence": 100.0,
+      "zeta": 0.25
+    },
+    {
+      "amplitude": 1.2,
+      "completed": true,
+      "max_relative_ledger_drift": 7.910123173755008e-11,
+      "min_compartment": 0.0,
+      "min_duration": 0.4667946312964174,
+      "receiver_fraction": 0.2559670922783713,
+      "residence": 100.0,
+      "zeta": 0.25
+    },
+    {
+      "amplitude": 0.1,
+      "completed": true,
+      "max_relative_ledger_drift": 8.980281795967214e-11,
+      "min_compartment": -1.5830161977027118e-11,
+      "min_duration": 0.9999999999650421,
+      "receiver_fraction": 1.000000000065372,
+      "residence": 1.0,
+      "zeta": 1.0
+    },
+    {
+      "amplitude": 1.2,
+      "completed": true,
+      "max_relative_ledger_drift": 6.642680233031544e-12,
+      "min_compartment": -8.272171939562542e-11,
+      "min_duration": 0.9999999999827328,
+      "receiver_fraction": 1.0000000000018407,
+      "residence": 1.0,
+      "zeta": 1.0
+    },
+    {
+      "amplitude": 0.1,
+      "completed": true,
+      "max_relative_ledger_drift": 1.2670437615769356e-10,
+      "min_compartment": 0.0,
+      "min_duration": 0.9999999999999974,
+      "receiver_fraction": 0.999425886205736,
+      "residence": 10.0,
+      "zeta": 1.0
+    },
+    {
+      "amplitude": 1.2,
+      "completed": true,
+      "max_relative_ledger_drift": 8.43532034345963e-11,
+      "min_compartment": 0.0,
+      "min_duration": 1.0,
+      "receiver_fraction": 0.9994258862074776,
+      "residence": 10.0,
+      "zeta": 1.0
+    },
+    {
+      "amplitude": 0.1,
+      "completed": true,
+      "max_relative_ledger_drift": 1.2936752363801316e-10,
+      "min_compartment": 0.0,
+      "min_duration": 0.9999999973485503,
+      "receiver_fraction": 0.2587233928635126,
+      "residence": 100.0,
+      "zeta": 1.0
+    },
+    {
+      "amplitude": 1.2,
+      "completed": true,
+      "max_relative_ledger_drift": 1.8224480566628484e-10,
+      "min_compartment": 0.0,
+      "min_duration": 0.9999998244317184,
+      "receiver_fraction": 0.25872339286247426,
+      "residence": 100.0,
+      "zeta": 1.0
+    }
+  ],
+  "exact_complement_controls": [
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/10",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/10",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/10",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/10",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/20",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/20",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/20",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/20",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/40",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/40",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/40",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/40",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "12/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "12/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "12/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "12/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "6/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "6/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "6/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "6/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/10",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/10",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/10",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "3/10",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "48/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "48/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "48/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "48/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "24/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "24/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "24/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "24/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "12/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "12/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "12/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "12/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "6/5",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "6/5",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "6/5",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "2/5",
+      "I": "2/5",
+      "K": "6/5",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "1/50",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "2/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "1/5",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "2/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "2",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "2/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "20",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "2/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "1/100",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "1/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "1/10",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "1/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "1",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "1/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "10",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "1/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "1/200",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "1/10",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "1/20",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "1/10",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "1/2",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "1/10",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "5",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "1/10",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "1/400",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "1/20",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "1/40",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "1/20",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "1/4",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "1/20",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "5/2",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "1/20",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "2/25",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "8/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "4/5",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "8/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "8",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "8/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "80",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "8/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "1/25",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "4/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "2/5",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "4/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "4",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "4/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "40",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "4/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "1/50",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "2/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "1/5",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "2/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "2",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "2/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "20",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "2/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "1/100",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "1/5",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "1/10",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "1/5",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "1",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "1/5",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "10",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "1/5",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "8/25",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "32/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "16/5",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "32/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "32",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "32/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "320",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "32/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "4/25",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "16/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "8/5",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "16/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "16",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "16/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "160",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "16/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "2/25",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "8/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "4/5",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "8/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "8",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "8/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "80",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "8/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "1/25",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "4/5",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "2/5",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "4/5",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "4",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "4/5",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "40",
+      "D": "4/5",
+      "I": "2/5",
+      "K": "4/5",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "1/25",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "2/5",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "4",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "40",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "1/50",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/10",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "1/5",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/10",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "2",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/10",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "20",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/10",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "1/100",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/20",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "1/10",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/20",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "1",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/20",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "10",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/20",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "1/200",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/40",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "1/20",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/40",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "1/2",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/40",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "5",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/40",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "4/25",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "4/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "8/5",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "4/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "16",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "4/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "160",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "4/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "2/25",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "2/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "4/5",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "2/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "8",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "2/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "80",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "2/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "1/25",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "2/5",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "4",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "40",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "1/50",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/10",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "1/5",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/10",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "2",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/10",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "20",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "1/10",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "16/25",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "16/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "32/5",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "16/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "64",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "16/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "640",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "16/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "8/25",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "8/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "16/5",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "8/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "32",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "8/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "320",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "8/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "4/25",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "4/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "8/5",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "4/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "16",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "4/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "160",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "4/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "2/25",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "2/5",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "4/5",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "2/5",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "8",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "2/5",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "80",
+      "D": "6/5",
+      "I": "2/5",
+      "K": "2/5",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "-1/50",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "4/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "-1/5",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "4/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "-2",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "4/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "-20",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "4/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "-1/100",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "2/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "-1/10",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "2/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "-1",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "2/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "-10",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "2/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "-1/200",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "1/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "-1/20",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "1/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "-1/2",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "1/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "-5",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "1/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "-1/400",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "1/10",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "-1/40",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "1/10",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "-1/4",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "1/10",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "-5/2",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "1/10",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "-2/25",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "16/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "-4/5",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "16/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "-8",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "16/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "-80",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "16/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "-1/25",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "8/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "-2/5",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "8/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "-4",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "8/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "-40",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "8/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "-1/50",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "4/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "-1/5",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "4/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "-2",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "4/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "-20",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "4/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "-1/100",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "2/5",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "-1/10",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "2/5",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "-1",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "2/5",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "-10",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "2/5",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "-8/25",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "64/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "-16/5",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "64/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "-32",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "64/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "-320",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "64/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "-4/25",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "32/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "-8/5",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "32/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "-16",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "32/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "-160",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "32/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "-2/25",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "16/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "-4/5",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "16/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "-8",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "16/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "-80",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "16/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "-1/25",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "8/5",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "-2/5",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "8/5",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "-4",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "8/5",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "-40",
+      "D": "2/5",
+      "I": "4/5",
+      "K": "8/5",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/10",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/10",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/10",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/10",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/20",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/20",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/20",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/20",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/40",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/40",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/40",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/40",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "12/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "12/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "12/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "12/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "6/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "6/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "6/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "6/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/10",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/10",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/10",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "3/10",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "48/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "48/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "48/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "48/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "24/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "24/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "24/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "24/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "12/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "12/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "12/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "12/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "6/5",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "6/5",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "6/5",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "4/5",
+      "I": "4/5",
+      "K": "6/5",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "1/50",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "2/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "1/5",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "2/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "2",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "2/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "20",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "2/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "1/100",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "1/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "1/10",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "1/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "1",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "1/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "10",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "1/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "1/200",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "1/10",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "1/20",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "1/10",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "1/2",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "1/10",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "5",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "1/10",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "1/400",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "1/20",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "1/40",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "1/20",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "1/4",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "1/20",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "5/2",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "1/20",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "2/25",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "8/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "4/5",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "8/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "8",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "8/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "80",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "8/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "1/25",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "4/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "2/5",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "4/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "4",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "4/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "40",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "4/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "1/50",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "2/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "1/5",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "2/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "2",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "2/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "20",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "2/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "1/100",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "1/5",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "1/10",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "1/5",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "1",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "1/5",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "10",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "1/5",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "8/25",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "32/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "16/5",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "32/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "32",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "32/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "320",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "32/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "4/25",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "16/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "8/5",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "16/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "16",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "16/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "160",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "16/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "2/25",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "8/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "4/5",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "8/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "8",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "8/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "80",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "8/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "1/25",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "4/5",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "2/5",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "4/5",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "4",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "4/5",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "40",
+      "D": "6/5",
+      "I": "4/5",
+      "K": "4/5",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "-1/25",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "-2/5",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "-4",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "-40",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "-1/50",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1/2",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "-1/5",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1/2",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "-2",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1/2",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "-20",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1/2",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "-1/100",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1/4",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "-1/10",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1/4",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "-1",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1/4",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "-10",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1/4",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "-1/200",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1/8",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "-1/20",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1/8",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "-1/2",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1/8",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "-5",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1/8",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "-4/25",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "4",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "-8/5",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "4",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "-16",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "4",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "-160",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "4",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "-2/25",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "2",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "-4/5",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "2",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "-8",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "2",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "-80",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "2",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "-1/25",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "-2/5",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "-4",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "-40",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "-1/50",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1/2",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "-1/5",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1/2",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "-2",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1/2",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "-20",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "1/2",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "-16/25",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "16",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "-32/5",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "16",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "-64",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "16",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "-640",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "16",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "-8/25",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "8",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "-16/5",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "8",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "-32",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "8",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "-320",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "8",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "-4/25",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "4",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "-8/5",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "4",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "-16",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "4",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "-160",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "4",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "-2/25",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "2",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "-4/5",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "2",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "-8",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "2",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "-80",
+      "D": "2/5",
+      "I": "6/5",
+      "K": "2",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "-1/50",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "4/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "-1/5",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "4/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "-2",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "4/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "-20",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "4/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "-1/100",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "2/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "-1/10",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "2/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "-1",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "2/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "-10",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "2/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "-1/200",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "1/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "-1/20",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "1/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "-1/2",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "1/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "-5",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "1/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "-1/400",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "1/10",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "-1/40",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "1/10",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "-1/4",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "1/10",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "-5/2",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "1/10",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "-2/25",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "16/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "-4/5",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "16/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "-8",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "16/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "-80",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "16/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "-1/25",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "8/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "-2/5",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "8/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "-4",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "8/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "-40",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "8/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "-1/50",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "4/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "-1/5",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "4/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "-2",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "4/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "-20",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "4/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "-1/100",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "2/5",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "-1/10",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "2/5",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "-1",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "2/5",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "-10",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "2/5",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "-8/25",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "64/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "-16/5",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "64/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "-32",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "64/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "-320",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "64/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "-4/25",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "32/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "-8/5",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "32/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "-16",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "32/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "-160",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "32/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "-2/25",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "16/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "-4/5",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "16/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "-8",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "16/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "-80",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "16/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "-1/25",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "8/5",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "-2/5",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "8/5",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "-4",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "8/5",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "-40",
+      "D": "4/5",
+      "I": "6/5",
+      "K": "8/5",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/10",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/10",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/10",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/10",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/20",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/20",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/20",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/20",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/20"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/40",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/40",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/40",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/40",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1/4",
+      "sum": "3/40"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "12/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "12/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "12/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "12/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "6/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "6/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "6/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "6/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/10",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/10",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/10",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "3/10",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "1",
+      "sum": "3/10"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "48/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "48/5",
+      "Y": "1/2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "48/5",
+      "Y": "1/2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "48/5",
+      "Y": "1/2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "48/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "24/5",
+      "Y": "1",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "24/5",
+      "Y": "1",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "24/5",
+      "Y": "1",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "24/5",
+      "Y": "1",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "24/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "12/5",
+      "Y": "2",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "12/5",
+      "Y": "2",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "12/5",
+      "Y": "2",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "12/5",
+      "Y": "2",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "12/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "6/5",
+      "Y": "4",
+      "curved_delay_factor": "1/10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "6/5",
+      "Y": "4",
+      "curved_delay_factor": "1",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "6/5",
+      "Y": "4",
+      "curved_delay_factor": "10",
+      "omega": "4",
+      "sum": "6/5"
+    },
+    {
+      "A": "0",
+      "D": "6/5",
+      "I": "6/5",
+      "K": "6/5",
+      "Y": "4",
+      "curved_delay_factor": "100",
+      "omega": "4",
+      "sum": "6/5"
+    }
+  ],
+  "integrity_gradient_refinement": [
+    {
+      "max_error_interior": 4.5488207491117816e-05,
+      "max_error_omitting_omega_gradient": 0.33809166040571,
+      "n": 257
+    },
+    {
+      "max_error_interior": 1.1544151641340594e-05,
+      "max_error_omitting_omega_gradient": 0.33809166040571,
+      "n": 513
+    },
+    {
+      "max_error_interior": 2.908992876304861e-06,
+      "max_error_omitting_omega_gradient": 0.33809166040571,
+      "n": 1025
+    },
+    {
+      "max_error_interior": 7.302117359664351e-07,
+      "max_error_omitting_omega_gradient": 0.33809166040571,
+      "n": 2049
+    }
+  ],
+  "scalar_controls": [
+    {
+      "A_DD": 0.0,
+      "D": 0.4,
+      "I": 0.4,
+      "dissipation": 0.08000000000000002,
+      "drift": 0.025,
+      "drift_times_dissipation": 0.0020000000000000005,
+      "flux": 0.05,
+      "imbalance": 0.0,
+      "omega": 0.25,
+      "threshold": 0.0
+    },
+    {
+      "A_DD": 0.0,
+      "D": 0.4,
+      "I": 0.4,
+      "dissipation": 0.020000000000000004,
+      "drift": 0.1,
+      "drift_times_dissipation": 0.0020000000000000005,
+      "flux": 0.05,
+      "imbalance": 0.0,
+      "omega": 1.0,
+      "threshold": 0.0
+    },
+    {
+      "A_DD": 0.0,
+      "D": 0.4,
+      "I": 0.4,
+      "dissipation": 0.005000000000000001,
+      "drift": 0.4,
+      "drift_times_dissipation": 0.0020000000000000005,
+      "flux": 0.05,
+      "imbalance": 0.0,
+      "omega": 4.0,
+      "threshold": 0.0
+    },
+    {
+      "A_DD": 0.15000000000000002,
+      "D": 0.8,
+      "I": 0.4,
+      "dissipation": 0.08000000000000002,
+      "drift": 0.025,
+      "drift_times_dissipation": 0.0020000000000000005,
+      "flux": 0.16999999999999998,
+      "imbalance": 0.4,
+      "omega": 0.25,
+      "threshold": -0.4
+    },
+    {
+      "A_DD": 0.6000000000000001,
+      "D": 0.8,
+      "I": 0.4,
+      "dissipation": 0.020000000000000004,
+      "drift": 0.1,
+      "drift_times_dissipation": 0.0020000000000000005,
+      "flux": 0.53,
+      "imbalance": 0.4,
+      "omega": 1.0,
+      "threshold": -0.4
+    },
+    {
+      "A_DD": 2.4000000000000004,
+      "D": 0.8,
+      "I": 0.4,
+      "dissipation": 0.005000000000000001,
+      "drift": 0.4,
+      "drift_times_dissipation": 0.0020000000000000005,
+      "flux": 1.97,
+      "imbalance": 0.4,
+      "omega": 4.0,
+      "threshold": -0.4
+    },
+    {
+      "A_DD": 0.3,
+      "D": 1.2,
+      "I": 0.4,
+      "dissipation": 0.08000000000000002,
+      "drift": 0.025,
+      "drift_times_dissipation": 0.0020000000000000005,
+      "flux": 0.29,
+      "imbalance": 0.7999999999999999,
+      "omega": 0.25,
+      "threshold": -0.7999999999999999
+    },
+    {
+      "A_DD": 1.2,
+      "D": 1.2,
+      "I": 0.4,
+      "dissipation": 0.020000000000000004,
+      "drift": 0.1,
+      "drift_times_dissipation": 0.0020000000000000005,
+      "flux": 1.0099999999999998,
+      "imbalance": 0.7999999999999999,
+      "omega": 1.0,
+      "threshold": -0.7999999999999999
+    },
+    {
+      "A_DD": 4.8,
+      "D": 1.2,
+      "I": 0.4,
+      "dissipation": 0.005000000000000001,
+      "drift": 0.4,
+      "drift_times_dissipation": 0.0020000000000000005,
+      "flux": 3.8899999999999992,
+      "imbalance": 0.7999999999999999,
+      "omega": 4.0,
+      "threshold": -0.7999999999999999
+    },
+    {
+      "A_DD": -0.15000000000000002,
+      "D": 0.4,
+      "I": 0.8,
+      "dissipation": 0.16000000000000003,
+      "drift": 0.025,
+      "drift_times_dissipation": 0.004000000000000001,
+      "flux": -0.06999999999999999,
+      "imbalance": -0.4,
+      "omega": 0.25,
+      "threshold": 0.4
+    },
+    {
+      "A_DD": -0.6000000000000001,
+      "D": 0.4,
+      "I": 0.8,
+      "dissipation": 0.04000000000000001,
+      "drift": 0.1,
+      "drift_times_dissipation": 0.004000000000000001,
+      "flux": -0.43,
+      "imbalance": -0.4,
+      "omega": 1.0,
+      "threshold": 0.4
+    },
+    {
+      "A_DD": -2.4000000000000004,
+      "D": 0.4,
+      "I": 0.8,
+      "dissipation": 0.010000000000000002,
+      "drift": 0.4,
+      "drift_times_dissipation": 0.004000000000000001,
+      "flux": -1.8699999999999999,
+      "imbalance": -0.4,
+      "omega": 4.0,
+      "threshold": 0.4
+    },
+    {
+      "A_DD": 0.0,
+      "D": 0.8,
+      "I": 0.8,
+      "dissipation": 0.16000000000000003,
+      "drift": 0.025,
+      "drift_times_dissipation": 0.004000000000000001,
+      "flux": 0.05,
+      "imbalance": 0.0,
+      "omega": 0.25,
+      "threshold": 0.0
+    },
+    {
+      "A_DD": 0.0,
+      "D": 0.8,
+      "I": 0.8,
+      "dissipation": 0.04000000000000001,
+      "drift": 0.1,
+      "drift_times_dissipation": 0.004000000000000001,
+      "flux": 0.05,
+      "imbalance": 0.0,
+      "omega": 1.0,
+      "threshold": 0.0
+    },
+    {
+      "A_DD": 0.0,
+      "D": 0.8,
+      "I": 0.8,
+      "dissipation": 0.010000000000000002,
+      "drift": 0.4,
+      "drift_times_dissipation": 0.004000000000000001,
+      "flux": 0.05,
+      "imbalance": 0.0,
+      "omega": 4.0,
+      "threshold": 0.0
+    },
+    {
+      "A_DD": 0.14999999999999997,
+      "D": 1.2,
+      "I": 0.8,
+      "dissipation": 0.16000000000000003,
+      "drift": 0.025,
+      "drift_times_dissipation": 0.004000000000000001,
+      "flux": 0.16999999999999998,
+      "imbalance": 0.3999999999999999,
+      "omega": 0.25,
+      "threshold": -0.3999999999999999
+    },
+    {
+      "A_DD": 0.5999999999999999,
+      "D": 1.2,
+      "I": 0.8,
+      "dissipation": 0.04000000000000001,
+      "drift": 0.1,
+      "drift_times_dissipation": 0.004000000000000001,
+      "flux": 0.5299999999999999,
+      "imbalance": 0.3999999999999999,
+      "omega": 1.0,
+      "threshold": -0.3999999999999999
+    },
+    {
+      "A_DD": 2.3999999999999995,
+      "D": 1.2,
+      "I": 0.8,
+      "dissipation": 0.010000000000000002,
+      "drift": 0.4,
+      "drift_times_dissipation": 0.004000000000000001,
+      "flux": 1.9699999999999995,
+      "imbalance": 0.3999999999999999,
+      "omega": 4.0,
+      "threshold": -0.3999999999999999
+    },
+    {
+      "A_DD": -0.3,
+      "D": 0.4,
+      "I": 1.2,
+      "dissipation": 0.24,
+      "drift": 0.025,
+      "drift_times_dissipation": 0.006,
+      "flux": -0.18999999999999995,
+      "imbalance": -0.7999999999999999,
+      "omega": 0.25,
+      "threshold": 0.7999999999999999
+    },
+    {
+      "A_DD": -1.2,
+      "D": 0.4,
+      "I": 1.2,
+      "dissipation": 0.06,
+      "drift": 0.1,
+      "drift_times_dissipation": 0.006,
+      "flux": -0.9099999999999998,
+      "imbalance": -0.7999999999999999,
+      "omega": 1.0,
+      "threshold": 0.7999999999999999
+    },
+    {
+      "A_DD": -4.8,
+      "D": 0.4,
+      "I": 1.2,
+      "dissipation": 0.015,
+      "drift": 0.4,
+      "drift_times_dissipation": 0.006,
+      "flux": -3.7899999999999996,
+      "imbalance": -0.7999999999999999,
+      "omega": 4.0,
+      "threshold": 0.7999999999999999
+    },
+    {
+      "A_DD": -0.14999999999999997,
+      "D": 0.8,
+      "I": 1.2,
+      "dissipation": 0.24,
+      "drift": 0.025,
+      "drift_times_dissipation": 0.006,
+      "flux": -0.06999999999999997,
+      "imbalance": -0.3999999999999999,
+      "omega": 0.25,
+      "threshold": 0.3999999999999999
+    },
+    {
+      "A_DD": -0.5999999999999999,
+      "D": 0.8,
+      "I": 1.2,
+      "dissipation": 0.06,
+      "drift": 0.1,
+      "drift_times_dissipation": 0.006,
+      "flux": -0.4299999999999999,
+      "imbalance": -0.3999999999999999,
+      "omega": 1.0,
+      "threshold": 0.3999999999999999
+    },
+    {
+      "A_DD": -2.3999999999999995,
+      "D": 0.8,
+      "I": 1.2,
+      "dissipation": 0.015,
+      "drift": 0.4,
+      "drift_times_dissipation": 0.006,
+      "flux": -1.8699999999999994,
+      "imbalance": -0.3999999999999999,
+      "omega": 4.0,
+      "threshold": 0.3999999999999999
+    },
+    {
+      "A_DD": 0.0,
+      "D": 1.2,
+      "I": 1.2,
+      "dissipation": 0.24,
+      "drift": 0.025,
+      "drift_times_dissipation": 0.006,
+      "flux": 0.05,
+      "imbalance": 0.0,
+      "omega": 0.25,
+      "threshold": 0.0
+    },
+    {
+      "A_DD": 0.0,
+      "D": 1.2,
+      "I": 1.2,
+      "dissipation": 0.06,
+      "drift": 0.1,
+      "drift_times_dissipation": 0.006,
+      "flux": 0.05,
+      "imbalance": 0.0,
+      "omega": 1.0,
+      "threshold": 0.0
+    },
+    {
+      "A_DD": 0.0,
+      "D": 1.2,
+      "I": 1.2,
+      "dissipation": 0.015,
+      "drift": 0.4,
+      "drift_times_dissipation": 0.006,
+      "flux": 0.05,
+      "imbalance": 0.0,
+      "omega": 4.0,
+      "threshold": 0.0
+    }
+  ],
+  "scope": "Manufactured normalized fields; no new observational fit. The extra potential weight is not fixed by integrity definition. Coupled control is a new implementation of quadratic perturbation-energy accounting, not the complete physical UCC solver.",
+  "source_archive_sha256": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+  "source_register": [
+    {
+      "equations": [
+        "\n\\triangle ✦ \\tau\n=\n\\nabla(\\Sigma)\n-\n\\nabla(\\mathrm{D}_{\\mu})\n+\n\\nabla(\\mathrm{C})\n",
+        "\n\\nabla(\\Sigma)\n",
+        "\n\\nabla(\\mathrm{D}_{\\mu})\n=\n\\nabla(\\mu - \\mu_{\\text{stable}})\n",
+        "\n\\nabla(\\mathrm{C})\n=\n\\nabla(\\omega \\cdot \\tau)\n",
+        "\n\\triangle✦\\tau \\;\\; \\text{acts to counter} \\;\\; \\nabla✦\\tau\n",
+        "\n\\triangle✦\\tau_{\\text{constrained}}\n=\n\\frac{\n\\nabla(\\Sigma)\n-\n\\nabla(\\mathrm{D}_{\\mu})\n+\n\\nabla(\\mathrm{C})\n}{\n|\\;Յ\\;|}\n",
+        "\n\\triangle ✦ \\tau\n=\n\\nabla(\\Sigma)\n-\n\\nabla(\\mathrm{D}_{\\mu})\n+\n\\nabla(\\omega \\cdot \\tau)\n"
+      ],
+      "internal_date": "2025-12-05",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_definition_equation.md",
+      "sha256": "21d03a383943df7b6bdd47aee7f07b230362f4d330a94886a8461dfc1b5e3791"
+    },
+    {
+      "equations": [
+        "\n\\nabla⇴ \\rightarrow Σ\n",
+        "\n△✦τ \\gg \\nabla✦τ\n",
+        "\nμ' \\approx Σ\n",
+        "\n\\mathcal{S}_{\\text{int}}\n=\n\\frac{\n△✦τ\n-\n(\\nabla✦τ - Σ)\n}{\n|\\;Յ\\;|}\n",
+        "\nμ_{\\text{stable}} = μ \\;\\; \\text{such that} \\;\\; μ' = Σ\n",
+        "\n\\mathcal{K}_{\\text{int}}(x,t)\n=\n\\omega\n\\cdot\n\\frac{\n△✦τ\n-\n(\\nabla✦τ - Σ)\n}{\n|\\;Յ\\;|}\n",
+        "\n\\mathcal{K}_{\\text{int}} \\rightarrow \\text{constant}\n",
+        "\n\\nabla⇴ = Σ \n\\quad\\text{and}\\quad\n△✦τ \\gg \\nabla✦τ\n",
+        "\n\\nabla⇴ \\approx Σ\n\\quad\\text{and}\\quad\n△✦τ > \\nabla✦τ\n",
+        "\n\\frac{△✦τ}{\\nabla✦τ} \\rightarrow 1\n",
+        "\n△✦τ \\le \\nabla✦τ\n",
+        "\n\\partial⧖ =\n\\mathcal{K}_{\\text{int}}\n"
+      ],
+      "internal_date": "2025-12-05",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_stabilization_equation.md",
+      "sha256": "221b62fa466947f2d73d8d36587c543a6502e388250a35203573aa4519b83519"
+    },
+    {
+      "equations": [
+        "\n\\Theta_{\\text{int}}\n=\n\\triangle✦\\tau\n-\n\\big|\\nabla✦\\tau\\big|\n",
+        "\n\\Theta_{\\text{int}} > 0\n",
+        "\n\\triangle✦\\tau_{\\min}\n=\n\\big|\\nabla✦\\tau\\big|\n",
+        "\n\\Theta_{\\text{int}}^{(\\mu)}\n=\n\\triangle✦\\tau\n-\n\\big(\\,|\\nabla✦\\tau| - \\nabla⇴\\,\\big)\n",
+        "\n\\Theta_{\\text{int}}^{(\\text{constrained})}\n=\n\\frac{\n\\triangle✦\\tau\n-\n|\\nabla✦\\tau|\n}{\n|\\;Յ\\;|}\n",
+        "\n\\frac{d⧖}{d\\tau} > 0\n",
+        "\n\\Theta_{\\text{int}}^{(\\⧖)}\n=\n\\Theta_{\\text{int}}\n+\n\\frac{d⧖}{d\\tau}\n",
+        "\n\\boxed{\n\\Theta_{\\text{int}}^{\\star}\n=\n\\frac{\n\\triangle✦\\tau\n-\n|\\nabla✦\\tau|\n+\n\\nabla⇴\n+\n\\frac{d⧖}{d\\tau}\n}{\n|\\;Յ\\;|}\n}\n",
+        "\n\\Theta_{\\text{int}}^{\\star} > \\Theta_{\\text{LD}}\n"
+      ],
+      "internal_date": "2025-12-05",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_threshold_equation.md",
+      "sha256": "e75473a9008fc06f1eb6bfac385536bdab1226f85f4efc46853fd826e9d8b6d1"
+    },
+    {
+      "equations": [
+        "\n\\triangle✦\\tau\n\\;\\ge\\;\n|\\nabla✦\\tau|\n",
+        "\n\\triangle✦\\tau \\;>\\; |\\nabla✦\\tau|\n",
+        "\n\\triangle✦\\tau\n+\n\\nabla⇴\n\\;\\ge\\;\n|\\nabla✦\\tau|\n",
+        "\n\\triangle✦\\tau\n+\n\\nabla⇴\n+\n\\frac{d⧖}{d\\tau}\n\\;\\ge\\;\n|\\nabla✦\\tau|\n",
+        "\n\\triangle✦\\tau_{\\text{required}}\n=\n\\frac{|\\nabla✦\\tau|}\n{|\\;Յ\\;|}\n-\n\\nabla⇴\n-\n\\frac{d⧖}{d\\tau}\n",
+        "\n\\bigg[\n\\triangle✦\\tau\n+\n\\nabla⇴\n+\n\\frac{d⧖}{d\\tau}\n\\bigg]\n\\cdot\n\\frac{1}{|\\;Յ\\;|}\n\\;\\ge\\;\n|\\nabla✦\\tau|\n",
+        "\n\\left(\n\\triangle✦\\tau + \\nabla⇴ + \\frac{d⧖}{d\\tau}\n\\right)\n\\cdot\n\\frac{1}{|\\;Յ\\;|}\n>\n|\\nabla✦\\tau|\n",
+        "\n=\n|\\nabla✦\\tau|\n",
+        "\n<\n|\\nabla✦\\tau|\n",
+        "\n\\Sigma_{\\text{stable}}\n\\propto\n\\triangle✦\\tau\n",
+        "\n\\Sigma_{\\text{noisy}}\n\\propto\n\\nabla✦\\tau\n"
+      ],
+      "internal_date": "2025-12-05",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_collapse-prevention_limit_equation.md",
+      "sha256": "61d33e5c6e096b2be0684b4adc14cd6c531c340d6a17bdb1ae95a5e260b75e5a"
+    },
+    {
+      "equations": [
+        "\n\\mathcal{H}_{D}\n=\n△✦\\tau\n\\cdot\n\\frac{⇴}{|\\;Յ\\;| \\cdot ⋑}\n\\cdot\n\\frac{1}{\\omega}\n",
+        "\n\\mathcal{H}_{D}\n=\n\\left[\n△✦\\tau\n\\right]\n\\left[\n\\frac{⇴}{|\\;Յ\\;|}\n\\right]\n\\left[\n\\frac{1}{⋑}\n\\right]\n\\left[\n\\frac{1}{\\omega}\n\\right]\n",
+        "\n\\mathcal{V}_{D}\n=\n\\omega \\cdot \\frac{\\nabla \\mathcal{D}_{\\tau}}{|\\;Յ\\;| \\cdot ⋑}\n",
+        "\n\\mathcal{H}_{D}\n=\n△✦\\tau\n\\cdot\n\\frac{⇴}{|\\;Յ\\;| \\cdot ⋑}\n\\cdot\n\\frac{1}{\\omega}\n",
+        "\n\\mathcal{H}_{D}^{(⧖)}\n=\n\\mathcal{H}_{D}\n\\cdot\n\\frac{1}{\\nabla⧖}\n",
+        "\n△✦\\tau > \\nabla✦\\tau\n",
+        "\n△✦\\tau \\approx \\nabla✦\\tau\n",
+        "\n△✦\\tau < \\nabla✦\\tau\n"
+      ],
+      "internal_date": "2025-12-05",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞∇✦τ_distorted_curvature/∞∇✦τ_distorted_curvature_dissipation_equation.md",
+      "sha256": "88a3ad6122a74c4b26e1698ac97ba2944a4a04a3a7706eebbcdd31132d44fdc9"
+    },
+    {
+      "equations": [
+        "\n\\nabla \\mathcal{D}_{\\tau} \\neq 0\n",
+        "\n\\mathcal{D}_{\\tau} = \\nabla✦\\tau - △✦\\tau\n",
+        "\n\\mathcal{V}_{D}\n=\n\\omega\n\\cdot\n\\frac{\\nabla \\mathcal{D}_{\\tau}}{|\\;Յ\\;|}\n",
+        "\n\\mathcal{V}_{D}^{(\\mu)}\n=\n\\omega\n\\cdot\n\\frac{\n\\nabla\\mathcal{D}_{\\tau}\n-\n\\nabla(⇴)\n}{\n|\\;Յ\\;|}\n",
+        "\n\\mathcal{V}_{D}^{(⧖)}\n=\n\\mathcal{V}_{D}\n\\cdot\n\\frac{1}{⋑}\n",
+        "\n\\mathcal{V}_{D}(x,t)\n=\n\\omega\n\\cdot\n\\frac{\n\\nabla(\\nabla✦\\tau - △✦\\tau)\n-\n\\nabla(⇴)\n}{\n|\\;Յ\\;| \\cdot ⋑\n}\n",
+        "\n|\\;Յ\\;| \\to 0\n\\quad\\Rightarrow\\quad\n\\mathcal{V}_{D} \\to \\omega\\nabla\\mathcal{D}_{\\tau}\n",
+        "\n|\\;Յ\\;| \\to \\infty\n\\quad\\Rightarrow\\quad\n\\mathcal{V}_{D} \\to 0\n",
+        "\n\\nabla(⇴) > \\nabla\\mathcal{D}_{\\tau}\n"
+      ],
+      "internal_date": "2025-12-05",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞∇✦τ_distorted_curvature/∞∇✦τ_distorted_curvature_drift_equation.md",
+      "sha256": "6cbccb49972bcb44c66cb84b1876f53fb77fb6aa8081deba5cfa83da81543eb7"
+    },
+    {
+      "equations": [
+        "\n\\mathcal{A}_{DD}\n=\n\\big( \\nabla✦\\tau - \\triangle✦\\tau \\big)\n\\;\\cdot\\;\n\\omega✦\\tau\n\\;\\cdot\\;\n\\frac{1}{\\;|\\;Յ\\;|\\;}\n",
+        "\n⇴✦\\tau\n=\n\\mathcal{A}_{DD} \\cdot d\\tau\n=\n\\big( \\nabla✦\\tau - \\triangle✦\\tau \\big)\n\\cdot\n\\omega✦\\tau\n\\cdot\n\\frac{d\\tau}{|\\;Յ\\;|}\n",
+        "\n\\mathcal{A}_{DD}\n=\n\\big( \\nabla✦\\tau - \\triangle✦\\tau \\big)\n\\cdot\n\\omega✦\\tau\n\\cdot\n\\frac{1}{|\\;Յ\\;|}\n",
+        "\n⇴✦\\tau\n=\n\\mathcal{A}_{DD} \\cdot d\\tau\n"
+      ],
+      "internal_date": "2025-12-04",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_dark_delay_acceleration_equation.md",
+      "sha256": "144a3f7efcd1608d77f05dce1a977167130b1855fb01ff234906047e9f41e13d"
+    },
+    {
+      "equations": [
+        "\n\\Phi_{✦\\tau}\n=\n(\\nabla✦\\tau - \\triangle✦\\tau)\n\\cdot\nΣ^{✦}_{gal}\n\\cdot\n\\omega\n\\;+\\;\n\\frac{d\\mu_{gal}}{d\\tau}\n",
+        "\n\\triangle✦\\tau \\approx \\nabla✦\\tau\n\\Rightarrow\n\\Phi_{✦\\tau} \\approx Σ^{✦}_{core}\n",
+        "\n\\nabla✦\\tau > \\triangle✦\\tau\n\\Rightarrow\n\\Phi_{✦\\tau} > Σ^{✦}_{baryon}\n",
+        "\n\\Phi_{✦\\tau} \\cdot Σ^{✦}_{arm} \\;>\\; 0\n",
+        "\n\\frac{d\\mu_{gal}}{d\\tau}\n",
+        "\nω_{gal} = f(\\text{continuity density},\\; LD9\\text{ embedding})\n",
+        "\n\\mathcal{F}_{gal}\n=\n(\\nabla✦\\tau - \\triangle✦\\tau)\n\\cdot\nΣ^{✦}_{gal}\n\\cdot\n\\omega\n\\;+\\;\n\\frac{d\\mu_{gal}}{d\\tau}\n",
+        "\n\\Phi_{✦\\tau}\n=\n(\\nabla✦\\tau - \\triangle✦\\tau)\n\\cdot\nΣ^{✦}_{gal}\n\\cdot\n\\omega\n\\;+\\;\n\\frac{d\\mu_{gal}}{d\\tau}\n"
+      ],
+      "internal_date": "2025-12-04",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_galactic_delay-flux_equation.md",
+      "sha256": "bdcbfafce4566c62c29bd8da2f842b7af401ef9440be79759b70771ef0deec66"
+    },
+    {
+      "equations": [
+        "\n\\nabla_\\mu (E\\,\\tau\\,\\mu) = 0,\n",
+        "\n\\tau_g = \\frac{1}{c^2} \\int_0^t \\Phi_g(t')\\,dt',\n",
+        "\n\\mathbf{a} = -c^2\\,\\nabla\\tau_g.\n",
+        "\nR_{\\mu\\nu}(\\tau) - \\frac{1}{2}R(\\tau)\\,g_{\\mu\\nu} = \\frac{8\\pi G}{c^4}\\,T_{\\mu\\nu} + \\gamma\\,\\partial_t^2\\tau_g\\,g_{\\mu\\nu},\n",
+        "\n\\mathcal{T}_{\\mu\\nu} = (\\nabla_\\mu\\tau_g)(\\nabla_\\nu E) - g_{\\mu\\nu}\\,(\\nabla_\\alpha\\tau_g)(\\nabla^\\alpha E),\n",
+        "\n\\nabla^\\mu \\mathcal{T}_{\\mu\\nu} = 0.\n",
+        "\n\\Box\\tau_g = -\\frac{4\\pi G}{c^2}\\rho + \\frac{1}{c^2}\\partial_t^2\\tau_g,\n",
+        "\n(\\nabla^2 - c^{-2}\\partial_t^2)\\tau_g = -\\frac{4\\pi G}{c^2}\\rho.\n",
+        "\n\\tau_g \\leftrightarrow Σ \\leftrightarrow T_τ,\n",
+        "\n\\begin{aligned}\n\\nabla^2Σ &= (1/c^2)\\,\\partial_t^2\\tau_g, \\\\\n\\nabla^2T_τ &= -\\alpha_T\\,\\partial_t(E\\tau_gμ)/T.\n\\end{aligned}\n",
+        "\n|\\partial_t\\tau_g(O_1) - \\partial_t\\tau_g(O_2)| < \\epsilon_c,\n",
+        "\n\\int_\\Omega (\\partial_t\\tau_g)^2\\,dV \\leq \\Lambda_{\\text{Shepherd}}.\n"
+      ],
+      "internal_date": "2025-11-25",
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦Ωυ_bridges/∞✦Ωυ⊕τ_physics_dynamics/∞✦Ωυ⊕τ_Dynamic_Gravity_and_Temporal_Delay.md",
+      "sha256": "c72be533d968160a084aad81f5ed1b39d8deea898dafd9c071ae170a580570ec"
+    },
+    {
+      "equations": [
+        "\n\\boxed{\n∇^{2}τ - \\frac{1}{c^{2}}\\frac{∂^{2}τ}{∂t^{2}}\n= \\frac{4πG}{c^{2}}\\,μ\n}\n",
+        "\n\\boxed{\n\\frac{∂μ}{∂t}\n= -\\frac{μ - μ_{eq}}{τ_{r}} + D_μ∇^{2}μ + α\\,|∇τ|^{2}.\n}\n",
+        "\nE_{total} =\n\\int (ρ_b + ρ_m^{*})\\,c^{2}\\,dV\n=\n\\frac{c^{4}}{4πG}\\int ∇^{2}τ\\,dV .\n",
+        "\nS_{τ}=k_B\\!\\!\\int\\!\\!\\frac{|∇τ|^{2}}{σ^{2}}\\,dV,\n\\qquad\n\\frac{dS_{τ}}{dt}=-\\frac{1}{τ_{r}}(S_{τ}-S_{eq}) .\n",
+        "\nT(L)=τ_{0}\\!\\left(\\frac{L}{L_{0}}\\right)^{1/2}.\n",
+        "\nτ(r,t)=τ_{0}\\sin(k·r-ωt+φ),\n\\qquad\nω^{2}=c^{2}k^{2}+Ω^{2}(μ),\n",
+        "\n\\frac{ä}{a}= -\\frac{4πG}{3}\\!\\left(ρ_b+3\\frac{p_{τ}}{c^{2}}\\right),\n\\quad\np_{τ}=-\\frac{c^{4}}{8πG}∇^{2}τ .\n",
+        "\n∇^{2}τ_q=\\frac{4πħ}{c^{2}}ρ_{ψ}.\n"
+      ],
+      "internal_date": "2025-11-20",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⟁Յ_cosmology/∞∇²τΔ⟁Յ_cosmo_memory_and_delay_curvature_continuum.md",
+      "sha256": "10d878dccd48f2b2d699f4c69f2388afbe253759a6140433768c5ededf2e3b47"
+    },
+    {
+      "equations": [
+        "\nΦ_{eff}(x) = Φ_{GR}(x) + βτ(x)\n",
+        "\n∇²τ(x) = -αρ_{vis}(x)\n",
+        "\na(x) = -∇Φ_{eff}(x) = -∇Φ_{GR}(x) - β∇τ(x).\n",
+        "\nψ(θ) = \\frac{2}{c²}\\int Φ_{eff}(D_lθ,z)\\,\\frac{D_{ls}}{D_lD_s}\\,dz\n",
+        "\nα(θ) = ∇_θψ(θ), \\quad κ(θ) = \\frac{1}{2}∇_θ²ψ(θ).\n",
+        "\nκ(θ) = κ_{GR}(θ) + κ_τ(θ),\n\\quad κ_τ(θ) = \\frac{β}{c²}\\frac{D_lD_{ls}}{D_s}\\int ∇_⊥²τ\\,dz\n",
+        "\n∇_⊥²τ = -αΣ_{vis}δ(z) + LOS_{residuals}\n",
+        "\nα(θ) ≈ α_{GR}(θ) + β∂_θ\\bar{τ}(θ)\n",
+        "\nΣ_{eff}(θ) = Σ_{vis}(θ) + \\frac{β}{2πG}∇_⊥²τ_{proj}(θ)\n",
+        "\n⧖ = (A ∪ C)[τ + Σ + μ],\n\\quad lensing:\\ κ ⇐ ∇_⊥²(Φ_{GR} + βτ)\n"
+      ],
+      "internal_date": "2025-11-20",
+      "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Gravitational_Lensing_from_Tau.md",
+      "sha256": "975f6dd331c649c0a134b11b64158cf9001f90ec399c253223f5bab882d03cbb"
+    },
+    {
+      "equations": [
+        "\n\\nabla^{2}\\,τ = κρ_\\mathrm{eff} + \\frac{1}{c^{2}}\\frac{∂^{2}τ}{∂t^{2}}\n",
+        "\nΦ_τ = c^{2}τ.\n"
+      ],
+      "internal_date": "2025-11-20",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md",
+      "sha256": "547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7"
+    }
+  ],
+  "threshold_consistency": [
+    {
+      "Y": 0.5,
+      "agrees": false,
+      "criterion_at_printed_I": 4.0,
+      "derived_required_I": 0.4,
+      "printed_required_I": 1.9,
+      "target_D": 1.0
+    },
+    {
+      "Y": 1.0,
+      "agrees": true,
+      "criterion_at_printed_I": 1.0,
+      "derived_required_I": 0.9,
+      "printed_required_I": 0.9,
+      "target_D": 1.0
+    },
+    {
+      "Y": 2.0,
+      "agrees": false,
+      "criterion_at_printed_I": 0.25,
+      "derived_required_I": 1.9,
+      "printed_required_I": 0.4,
+      "target_D": 1.0
+    },
+    {
+      "Y": 4.0,
+      "agrees": false,
+      "criterion_at_printed_I": 0.0625,
+      "derived_required_I": 3.9,
+      "printed_required_I": 0.15,
+      "target_D": 1.0
+    }
+  ]
+}

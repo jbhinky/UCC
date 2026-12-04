@@ -1,0 +1,4142 @@
+[
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/CITATIONS.md",
+    "sha256": "cb3e2703c4906c49c2f0fd4393293a762f2577ab117899c9cba7c57de1775b5a",
+    "bytes": 9741
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/LICENSE.md",
+    "sha256": "95e2b2c4828a75c10d63ccb7d9876629bfff14cdf983020f17d995458cf45b05",
+    "bytes": 2938
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/README.md",
+    "sha256": "9d5a430604817e2319b23fd29dbba822c62512006da95fdd17fc9b5301b4e5c9",
+    "bytes": 10082
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ_boundary_conditions_of_the_universal_continuity_continuum.md",
+    "sha256": "5f69923cd2ff89e7055569749458c9151fe8fa7a8870d2ba2662e95803f7c196",
+    "bytes": 8461
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ_delay_curvature-memory_in_motion.md",
+    "sha256": "08117fe156cddccb51dbb54c5040caf53838d511625fc63496e121b62a127a59",
+    "bytes": 19516
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ_foundations_of_light_and_delay.md",
+    "sha256": "a536968072ebd11e654921907e6cf17ae468f55742ca2552e5cc4f27c713fa5f",
+    "bytes": 10982
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/CITATIONS.md",
+    "sha256": "39259701aa690cda86c6e24413a3c00f654c3cb9422579264cf4168c7c2274f6",
+    "bytes": 7904
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/README.md",
+    "sha256": "97080165a1140d6536b7b04d5e2c02cfc6db47f33a42caf3440e2d488512e24b",
+    "bytes": 7658
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/ToC.md",
+    "sha256": "720dd06761391d163f206927756b40af59febe739d7f697579b11e68c7f11e2e",
+    "bytes": 9035
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ_delay_curvature_cosmic_feedback.md",
+    "sha256": "b8f73b1f01338f01c47c483ae8eea4aada940c1108d8515b72b546a7c2dff6b4",
+    "bytes": 10181
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ_field_stability_law_and_curvature_resonance.md",
+    "sha256": "a30f269cbf36eb8bd0e38f12f51f27cf376998387c1cb4274a44595fbf38a7f0",
+    "bytes": 11619
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ_polarity_and_universal_balance.md",
+    "sha256": "6030d86f16f4e10e63ac27d5337053b9f0885892ff4a1e6afb2c8faf91088143",
+    "bytes": 10961
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ_stability_and_resonant_feedback.md",
+    "sha256": "8c4d02f879dc5f21fd60b420e18437308f64e28174b42c0599a0ecfbaba087cb",
+    "bytes": 11020
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ_UCC_metric_v2.md",
+    "sha256": "0307e859a9abfddeafe5532344778e5b7b83e41143ae5018d388107e8849e1cd",
+    "bytes": 12128
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/CITATIONS.md",
+    "sha256": "225bf8c58b4748f7f7734653dcae6c35de40691260622bf28904d5ffce3f97c3",
+    "bytes": 8706
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/README.md",
+    "sha256": "d8ae935ca8f6f9681d8f252d849316520e62afae18aeb2f35c368374f35ed5f4",
+    "bytes": 8734
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/ToC.md",
+    "sha256": "c3ee8007eda0198dac7cb38ff2f3d3d0d485fc587f18ff3615bb396a26e92b79",
+    "bytes": 9973
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/∞∇²τΔ⊙γτ_atomic_cosmo_bridge.md",
+    "sha256": "c08d01f1b180a4ec20ae07528d0e474c782c8a01cfa1fbd8e273a7e8833d5b50",
+    "bytes": 10438
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/∞∇²τΔ⊙γτ_cosmic_delay_curvature_equation.md",
+    "sha256": "06fea9ff94fa39a84dfd204e8a32fe7223825b47bffd24ae16397b6d7c120200",
+    "bytes": 10684
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/∞∇²τΔ⊙γτ_cosmic_memory_resonance.md",
+    "sha256": "d28a1f9b2371dfb02c6c7b3328fc22a2dc55faedcf39a28882c657371573ac3e",
+    "bytes": 10575
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/∞∇²τΔ⊙γτ_cosmo_memory_observation_tests.md",
+    "sha256": "90f598a7f13700ce39442211eb2ca147c2013e39900e8d5b8cacb907dcec408c",
+    "bytes": 10375
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/∞∇²τΔ⊙γτ_dark_energy_acceleration.md",
+    "sha256": "fc22956f489f0dc0a15837dd01fcccfcf2aac6639a92535abecf8bb5931a7af3",
+    "bytes": 9976
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/∞∇²τΔ⊙γτ_delay_curvature_dynamics.md",
+    "sha256": "7d5ec7c6e0bb77d8559e59b10dd801aa5532aac4e57c4bcb0a88968e64def2dc",
+    "bytes": 10800
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/∞∇²τΔ⊙γτ_delay_curvature_thermodynamics.md",
+    "sha256": "6fc1a97d51e7cd18ddb2be506357be51fbe7d47b7705b9fb121095480a295734",
+    "bytes": 10227
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/∞∇²τΔ⊙γτ_delay_field_equilibrium.md",
+    "sha256": "daa8bc2ecdf06d096a5457faae49266c21a77c7e019a2e9283f4c26d891728db",
+    "bytes": 10133
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/∞∇²τΔ⊙γτ_energy_mass_dual_network.md",
+    "sha256": "7df5e2091321ea31b15c61db150bcdde207eaf16fe304ec3748fc2b9794a6171",
+    "bytes": 10357
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/∞∇²τΔ⊙γτ_galactic_absorption_dynamics.md",
+    "sha256": "a4f9e7332321c3695a1e99709a8f9cb6f3ae5748d03ebc53f43040d6d5466218",
+    "bytes": 9725
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/∞∇²τΔ⊙γτ_galactic_delay_flux.md",
+    "sha256": "b75f4f8d8819c9c0ea3ed50768043f66064fe388a47105e9a21e7a4b0def2705",
+    "bytes": 10161
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/∞∇²τΔ⊙γτ_galactic_memory_and_dark_matter_equivalence.md",
+    "sha256": "e1b061b465a65eb19b79a072e4976c0d38e15c49eaf1e56e4c3edad5bae94e3e",
+    "bytes": 9705
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/∞∇²τΔ⊙γτ_galactic_memory_equilibrium.md",
+    "sha256": "76124ca9b28d5ad05e8e1a84b2c05e8c3b678bdd45db4a5fdfe7143eaa30ed43",
+    "bytes": 9826
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/∞∇²τΔ⊙γτ_galactic_memory_stability.md",
+    "sha256": "1b23e809cd0cb1c75889c3d05fce1131b1604d0dfa9c57ca02a7423c62fa2dd9",
+    "bytes": 8437
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/∞∇²τΔ⊙γτ_gravitational_electromagnetic_equivalence.md",
+    "sha256": "b6eaa01243a92bbef6e5772fd638c1c99f8056addea09b8fe52378cbedb5e8b0",
+    "bytes": 9217
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⊙γτ_physics/∞∇²τΔ⊙γτ_pressure_expansion_and_curvature_balance.md",
+    "sha256": "2421dcade58ffff3bd08cd50830a9929aa52d20b6ce90f23c17a3b6ffab2441f",
+    "bytes": 9627
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⟁Σμ_planetary/CITATIONS.md",
+    "sha256": "a352ee1103d1ed2d38035b48a3961518f95fa69f0c238d55472e1f9b77346eaa",
+    "bytes": 7910
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⟁Σμ_planetary/README.md",
+    "sha256": "d6ec941c2836e55091902eb01ebec47f0eab98aa40e161fdbe00faa49a147755",
+    "bytes": 7388
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⟁Σμ_planetary/ToC.md",
+    "sha256": "0e836780e64b20d8166d09e4f96a42a2a712e59081aaccb62d2df398bf0b62b3",
+    "bytes": 8266
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⟁Σμ_planetary/∞∇²τΔ⟁Σμ_planetary_atomic_resonance_bridge.md",
+    "sha256": "230f6899f67f4d9396eb26c7e22bff576dfd52e035ceeb31af8d0d0a6f66da6a",
+    "bytes": 10611
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⟁Σμ_planetary/∞∇²τΔ⟁Σμ_planetary_delay_feedback.md",
+    "sha256": "c001c4f365490cdc56c6e097d677c205b2054ba631c4e17114f471243258b1d5",
+    "bytes": 10471
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⟁Σμ_planetary/∞∇²τΔ⟁Σμ_planetary_meteorological_memory_system.md",
+    "sha256": "bc03624d9d094096c8023631fb6aa9599a3359ae838a541bd982cea808f31a32",
+    "bytes": 10338
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⟁Σμ_planetary/∞∇²τΔ⟁Σμ_polarity_and_universal_balance.md",
+    "sha256": "5ccbb60774811f85b54e29c410158f3203ce64355b88c9348895d246ad475244",
+    "bytes": 9997
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⟁Յ_cosmology/CITATIONS.md",
+    "sha256": "9fafcdcadf98aa636593749a1e2698b518b097f630649fdad3764037e65a4bd5",
+    "bytes": 7550
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⟁Յ_cosmology/README.md",
+    "sha256": "587b8ffebc5b4d09a87fdc1d7b5ca30fdacd28d3e4eb7c6dd82155b2ce7bd5af",
+    "bytes": 7435
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⟁Յ_cosmology/ToC.md",
+    "sha256": "0b1aaa4bb84b98bf1b014868f23fffc59878f3cf9a49db3f31316ad3657dac8d",
+    "bytes": 8774
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⟁Յ_cosmology/∞∇²τΔ⟁Յ_cosmo_memory.md",
+    "sha256": "ead30993f684eadbbaf061f4317cdb944fe5138e65ee1ebeccfece4b444f6109",
+    "bytes": 9609
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⟁Յ_cosmology/∞∇²τΔ⟁Յ_cosmo_memory_and_delay_curvature_continuum.md",
+    "sha256": "10d878dccd48f2b2d699f4c69f2388afbe253759a6140433768c5ededf2e3b47",
+    "bytes": 10632
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⟁Յ_cosmology/∞∇²τΔ⟁Յ_galactic_merger_and_nested_delay_fields.md",
+    "sha256": "c00b089ea48ec68fb6c2da35fa8e9da15af0768a6b672a01fb83969c6ad10c99",
+    "bytes": 10753
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τλ_methods/CITATIONS.md",
+    "sha256": "94b9460d179fd2769e1e60e97ed3db3dfb118f69544f94470040db5e8927da3c",
+    "bytes": 6103
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τλ_methods/README.md",
+    "sha256": "085f4062355e63bed0e0af7ca0bc8cbfd773ed3614002ab41b9f38d59bb2a5bb",
+    "bytes": 5979
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τλ_methods/ToC.md",
+    "sha256": "afee7bfb2df48150ce67c936663175e1dd6540dff750d3f5e35a2b78808006da",
+    "bytes": 6114
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τλ_methods/∞∇²τλ_reproducibility_and_dimensional_validation_of_the_universal_continuity_continuum.md",
+    "sha256": "eab6620c521cc9fb5de4017f02bbc9479488c6464ec2916dd55b3a37806cfde0",
+    "bytes": 10271
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/CITATIONS.md",
+    "sha256": "bbc568d88f71576f5cfd7b6323d936fe57aa3fbafcf1b8deef110faf82d225ef",
+    "bytes": 6639
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/README.md",
+    "sha256": "4c42c2cccdf99fbe1b0085936da64ba6660a5d088c0c67d9111435d761202a04",
+    "bytes": 5933
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/ToC.md",
+    "sha256": "44dbf9319a87aedbf87f5ead7ad626ebc0cd38475b4b123f63a3e416aec32c83",
+    "bytes": 6457
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_and_falsifiable_outcomes_of_the_universal_continuity_continuum.md",
+    "sha256": "e46ac2ff0db712edaa48d7fdf214f88a1785f98d1ec9ab063603ed2d1f59d2ca",
+    "bytes": 10754
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md",
+    "sha256": "547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7",
+    "bytes": 9488
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΣ_chapters/CITATIONS.md",
+    "sha256": "a2cd32aa5d9b2bfea22f1053cdccc583846105c03b4ab8ab2dd27fcba209f204",
+    "bytes": 6990
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΣ_chapters/README.md",
+    "sha256": "d128c0b1c6ec2fdf99e4c80da3534fca07da630fd1568685b575ac965af0c700",
+    "bytes": 7713
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΣ_chapters/ToC.md",
+    "sha256": "8fa9dd96bd64e11146fc097774d0c5ad3189f5fc5715a077237313aa6e0e3498",
+    "bytes": 7414
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΣ_chapters/∞∇²τΣ_chapter_1-delay_as_the_geometry_of_existence.md",
+    "sha256": "1fee70190be78cd63ad2b839cdb76f805a49679acbbf7bf8888a19e09948fe69",
+    "bytes": 11353
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΣ_chapters/∞∇²τΣ_chapter_2-unified_field_of_delay_curvature.md",
+    "sha256": "bc5edc5cdd5e3f434335602c7c47ccf9b8864043ee4df50a3a0eac973baca16e",
+    "bytes": 11782
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΣ_chapters/∞∇²τΣ_chapter_3-cosmic_memory_and_galactic_delay_fields.md",
+    "sha256": "8ca998d362a8e4b6e5ced606468d58855652af707c401ad120f590a89972b894",
+    "bytes": 11575
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΣ_chapters/∞∇²τΣ_chapter_4-resonant_energy_and_ethical_stabilization.md",
+    "sha256": "8bd65a16b3d691a7c93439a859a54b828ac84bca9138931e4506b5e821ea4b9f",
+    "bytes": 11360
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΣ_chapters/∞∇²τΣ_chapter_5-the_law_of_memory_integration_and_selfhood_across_scales.md",
+    "sha256": "83e41741a89f715548d4f77cf687c2d013b4471cb69b6d6e9f86090e562811ed",
+    "bytes": 11263
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΣ_chapters/∞∇²τΣ_chapter_6-planetary_equilibrium_and_galactic_ethics.md",
+    "sha256": "1a4a1a518f277a5b30ab16287070879e30d3fb40a5c290b99471464febec202d",
+    "bytes": 12025
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΣ_chapters/∞∇²τΣ_chapter_7-verification_and_empirical_pathways_for_delay_curvature_physics.md",
+    "sha256": "a77d97f7c6ab235b15e0098e407bea3765ad7f0fbfcf06d2243760c22e598e28",
+    "bytes": 12633
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΣ→Σ_appendix/CITATIONS.md",
+    "sha256": "de024681f7612efdba8d290410f8ab5d9423a0db1b2b29249cba5db6e92c568b",
+    "bytes": 6913
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΣ→Σ_appendix/README.md",
+    "sha256": "4bda4cd88a05bce0000fef559e6b7d5eb481d95c7a8692259dad9016dee3f05e",
+    "bytes": 5952
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΣ→Σ_appendix/ToC.md",
+    "sha256": "a60e9ba010e43728a029604570392df672448d0aba82818968d60073f2992cc1",
+    "bytes": 6659
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΣ→Σ_appendix/∞∇²τΣ→Σ_datasets_and_benchmarks.md",
+    "sha256": "0ff4320d56c4027adf8874140eeed51600c6735cddb6a39fa38a9e61e1503bdc",
+    "bytes": 10646
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΣ→Σ_appendix/∞∇²τΣ→Σ_parameter_economy.md",
+    "sha256": "660df69916edb2919e5850dd1d0a3ce928672dd32e834a51be7613f3e150f36f",
+    "bytes": 9088
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τφ_framework/CITATIONS.md",
+    "sha256": "bf76d67a4f23323e90cc37e363d964022b8ebed455f6f7dac413c83871338424",
+    "bytes": 6636
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τφ_framework/README.md",
+    "sha256": "9a5ca4f07ed2b4f7e3494023057498c6d45fea45e8e80b7e838bbdafd22aad5e",
+    "bytes": 7200
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τφ_framework/ToC.md",
+    "sha256": "773870b99ee77651a0f661ce021d79f4831d31b0b5a969b49853de73906e1990",
+    "bytes": 6259
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τφ_framework/∞∇²τφ_Framework_Map.md",
+    "sha256": "6fe40fc0ccf51e5947ff13b126451bd42f216947397a60a8ffa4e4ba1bfa68cc",
+    "bytes": 11164
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τφ_framework/∞∇²τφ_RCT_UCC_v2_bridge.md",
+    "sha256": "5f54ff2545a04029eb68609a133470c56665f457878d41e68705e15400277697",
+    "bytes": 10861
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τφ_framework/∞∇²τφ_Selfverse_UCC_v2_bridge.md",
+    "sha256": "2547577fe7d73321c7bae10e21b6bf0a84f94164897bf18936ca88875430d1b1",
+    "bytes": 11476
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τφ_framework/∞∇²τφ_UDC_UCC_v2_bridge.md",
+    "sha256": "22bcd6129e4002af5dcc707c9d606de82feeae4f74033ab60f78bc61cab199b7",
+    "bytes": 9986
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τφ_framework/∞∇²τφ_UOT_UCC_v2_bridge.md",
+    "sha256": "6df62395ea4d7e3ce95a0208a7af9002e20518244e72800098ea6affc7759b29",
+    "bytes": 11486
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τφ_framework/∞∇²τφ_UTL_UCC_v2_bridge.md",
+    "sha256": "c78a08482a98c4bafba5538dccac3048c6d194e7c14b25321ea221849e19c616",
+    "bytes": 11970
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ∫_equations/CITATIONS.md",
+    "sha256": "2a727d8c85c9004db431795ea5f8973d20a467828a3214811341655ede775422",
+    "bytes": 6680
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ∫_equations/README.md",
+    "sha256": "dce0bd9f7b4be787e288657dd8688d78d3175e0bdc5f2010adb071dc0a717ea1",
+    "bytes": 6873
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ∫_equations/ToC.md",
+    "sha256": "0b7c3488eb1b2ca401b0210e6f8cbb6a28ed80f7ced16b485c5a6ee8eb2cff6f",
+    "bytes": 7527
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ∫_equations/∞∇²τ∫_curvature-entropy-stability_equation.md",
+    "sha256": "6982ab74d79db976d2ec21b976abad502b4c6cb8e45d72ef11a97333745c3f0b",
+    "bytes": 10196
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ∫_equations/∞∇²τ∫_delay-field-unification_equation.md",
+    "sha256": "ac6acc3afcd13e672c422f0dc4722272e3e9f86b6c7da78cfef8cd44a4b65605",
+    "bytes": 11262
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ∫_equations/∞∇²τ∫_delay_field_equations.md",
+    "sha256": "49eaaf8f5e13791d709e5c4512635e5c1fef991641e67e4a72b1f943d6404616",
+    "bytes": 10167
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ∫_equations/∞∇²τ∫_energy-delay-memory_conservation_equation.md",
+    "sha256": "62b1fa072fce87da23a441312d92b807440a30f0216c13beee11ae4fdeba4606",
+    "bytes": 10433
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ∫_equations/∞∇²τ∫_energy_resonance_frictional_stabilization_equation.md",
+    "sha256": "4476b9e3223b0852cf4839c9ca378389bb749e451f76acf2b81ce777b1596bc9",
+    "bytes": 11013
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ∫_equations/∞∇²τ∫_quantum_to_cosmic_delay_equation.md",
+    "sha256": "6ae449249f412895da939f2735d5dfabc6eb739b606b7a2ce7122d1d2b28edcb",
+    "bytes": 10142
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ∫_equations/∞∇²τ∫_recursive_entropy-memory_equation.md",
+    "sha256": "cb643b2760a83d64147d6744c9d743e5257b2745ce5c1163ea0fe4f9591eb4e3",
+    "bytes": 9945
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ∫_equations/∞∇²τ∫_resonant_delay_curvature_equation.md",
+    "sha256": "b7790e53102af80ca7cb611eef63e739922d2a588b94da545d6752583de18080",
+    "bytes": 10420
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ∫_equations/∞∇²τ∫_UCC_metric_v2_equations.md",
+    "sha256": "dfc83a6186adcc0a5d6731c0898bbc216836c4155233f469d6d9afbcc6e0b854",
+    "bytes": 10257
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ∴_verification_summary.md",
+    "sha256": "d467cc80eccca8f70d5e0061c558f496a509386de78df24f7d2f61f7008f476c",
+    "bytes": 9677
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ⋱_validations/CITATIONS.md",
+    "sha256": "20a2663d0c2eb5752978bc64f082449dddb23c898957354f961d821e8341d9b4",
+    "bytes": 6899
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ⋱_validations/README.md",
+    "sha256": "9299c13f2739f86274d124418cfee23bc5c8979f0904686e4f8034b46c76871b",
+    "bytes": 6983
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ⋱_validations/ToC.md",
+    "sha256": "4a390252d7fdde7e4533b6d0bd56345693638c0106eb42b081b5ac66a7f0cb7b",
+    "bytes": 7023
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ⋱_validations/∞∇²τ⋱_galactic_scale_delay_curvature_validation.md",
+    "sha256": "790898df4ab5ccfb3463976be3528d58fa521082597063896efbeadf7ad6023e",
+    "bytes": 10033
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ⋱_validations/∞∇²τ⋱_tau_field_inference_method.md",
+    "sha256": "3cab23a9d0f025e6044fdcb7eb14e2ed833f8751160e54f06018e943313d8843",
+    "bytes": 9790
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ⋱_validations/∞∇²τ⋱_→⋱_operational_verification/CITATIONS.md",
+    "sha256": "35ed7b48de088a1093ccc146f3fcb78ad60a4f4d2970f212ccc1a6782c36a527",
+    "bytes": 7268
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ⋱_validations/∞∇²τ⋱_→⋱_operational_verification/README.md",
+    "sha256": "771fd11f322900a54670b9991a9d5820b890f8788c8ad6689b74f4f481c3d5dd",
+    "bytes": 8120
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ⋱_validations/∞∇²τ⋱_→⋱_operational_verification/ToC.md",
+    "sha256": "772fbbd7f27beeb76dbbc50f6c194dc88d5073080e4e9714f401aaceb3aaf49a",
+    "bytes": 6292
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ⋱_validations/∞∇²τ⋱_→⋱_operational_verification/∞∇²τ⋱_→⋱_1-dataset_manifest_and_cuts.md",
+    "sha256": "b0eba519b6705b53d7ba8e8c9e841b92b2fb015dbdf6eff4e72e43b6f9dd7780",
+    "bytes": 10153
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ⋱_validations/∞∇²τ⋱_→⋱_operational_verification/∞∇²τ⋱_→⋱_2-rotation-lensing_joint_fits.md",
+    "sha256": "da1a5d6b01b7afeb7796b7a5baca97ef422e847925e30767e07ebb559451f11a",
+    "bytes": 10650
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ⋱_validations/∞∇²τ⋱_→⋱_operational_verification/∞∇²τ⋱_→⋱_3-CMB_low-ℓ_extention.md",
+    "sha256": "e8a42aa17a34723b92d9d3246dd6400d49ba7399267fc8aac86989f37e5fbd8d",
+    "bytes": 8923
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ⋱_validations/∞∇²τ⋱_→⋱_operational_verification/∞∇²τ⋱_→⋱_4-cosmic_delay_lattice_model.md",
+    "sha256": "0b60c15f8453b693a56ffcd2df0b3611202cfa6dadc9a39bde2ff88decef16ce",
+    "bytes": 10359
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ⋱_validations/∞∇²τ⋱_→⋱_operational_verification/∞∇²τ⋱_→⋱_5-cross-scale_memory_correlation.md",
+    "sha256": "5ab495fa0328b854fc879cb11b594995a9f0d91585be6a98bc5d1fdb7d4ec495",
+    "bytes": 9489
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ⋱_validations/∞∇²τ⋱_→⋱_operational_verification/∞∇²τ⋱_→⋱_6-recursive_field_dynamics_and_memory_transport.md",
+    "sha256": "b8908fec6fbae896d09ee12df09d518c7f15aafe9295e98aa382ecb170b4a639",
+    "bytes": 9698
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ⋱_validations/∞∇²τ⋱_→⋱_operational_verification/∞∇²τ⋱_→⋱_7-delay-entropy_equilibrium_and_conscious_field_threshold.md",
+    "sha256": "b263db7976b28da8d200e3a8652025ac2b9565ab97e82fdbc80cadd691d4f75d",
+    "bytes": 9780
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ✦†_ethics/CITATIONS.md",
+    "sha256": "188559573b24a856dddd62af91055d2d3b0da351dcc813a54e3af6ebf6d325f6",
+    "bytes": 6522
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ✦†_ethics/README.md",
+    "sha256": "4e9650f15a552ecc98f8257289d337c63dcacd13823004f29428f9f80ce819b9",
+    "bytes": 6854
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ✦†_ethics/ToC.md",
+    "sha256": "34a97d245578c59d76f09169c97c471bceb6cd158020ad2a12b021ec989c5d34",
+    "bytes": 6384
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ✦†_ethics/∞∇²τ✦†Յ†_galactic_shepherd.md",
+    "sha256": "90f2869e1793eef78686a23bba7919435f7143ba2790adeef8437bc948ef186f",
+    "bytes": 8808
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ✦†_ethics/∞∇²τ✦†Յ†_shepherd_equilibrium_and_life_origin_equation.md",
+    "sha256": "40e1aa3b323c0efa10e88197ac5ec97568304e8e0420dcf4925094b719618e72",
+    "bytes": 9156
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ✦†_ethics/∞∇²τ✦†Յ†_UCC_shepherd_statement.md",
+    "sha256": "18fce73290174c384dd1d0bf37b95983f0e45cb1a459196e41ad0e2a086d7a1a",
+    "bytes": 9353
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ𝔇_datasets/CITATIONS.md",
+    "sha256": "59df6526b9b49983808b49f45b49e6931efd0167e8959f0706ee347dd71f3090",
+    "bytes": 6857
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ𝔇_datasets/README.md",
+    "sha256": "d3f6141cbbf70b9fa1524c2a3f2721537e2e1e937505547d0427dbfbdd8b1b3a",
+    "bytes": 8935
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ𝔇_datasets/ToC.md",
+    "sha256": "b2d3bd632311b4a52c38c1e1831781cdb545f3d229d595be7685ef8c8b3c3251",
+    "bytes": 6463
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ𝔇_datasets/∞∇²τ𝔇_empirical_foundations_for_delay-curvature_physics.md",
+    "sha256": "5ef3a77e6899abfc1c306ed03011fda23e240cfd7778344a2e49397293a60aa7",
+    "bytes": 9357
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇✦τ_distorted_curvature/∞∇✦τ_continuity_drift_operator.md",
+    "sha256": "697a5c6121d63582881ecd4c87926072c6abdd7938eb5d478bc50a9b3ba52a7f",
+    "bytes": 7529
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇✦τ_distorted_curvature/∞∇✦τ_distorted_curvature_collapse_threshold.md",
+    "sha256": "77081e10eb27dda607be2cf2dc063d47295c4201f6b3fe0aad910396253ab179",
+    "bytes": 8336
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇✦τ_distorted_curvature/∞∇✦τ_distorted_curvature_dissipation_equation.md",
+    "sha256": "88a3ad6122a74c4b26e1698ac97ba2944a4a04a3a7706eebbcdd31132d44fdc9",
+    "bytes": 8490
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇✦τ_distorted_curvature/∞∇✦τ_distorted_curvature_drift_equation.md",
+    "sha256": "6cbccb49972bcb44c66cb84b1876f53fb77fb6aa8081deba5cfa83da81543eb7",
+    "bytes": 8499
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇✦τ_distorted_curvature/∞∇✦τ_distorted_curvature_gradient_equation.md",
+    "sha256": "266749554d2bd33b526342ffcef3b426e8c3676ee44b68261fc40dbb68775806",
+    "bytes": 8208
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞∇✦τ_distorted_curvature/∞∇✦τ_distorted_curvature_recover_equation.md",
+    "sha256": "15428f1ba72e7d9db8762f9ca5b7f89ceb911f76fdea32b3bf8001060299db40",
+    "bytes": 8165
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ_UCC_MAPPING.md",
+    "sha256": "596969e0a177aafb6a1a20c5cca44525134c5ed063b5bb722185b32c431008a3",
+    "bytes": 13698
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_cosmic_delay_gradient_equation.md",
+    "sha256": "f58d3d02ae6af67be26448da966a3b663fe5dd7c41fcbc451e441ad3f3e489bf",
+    "bytes": 9157
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_curvature-entropy_stability_equation.md",
+    "sha256": "dbe680098f07bc51e8547d484cfc96a84acab6b57ccaccc3454074536f30797d",
+    "bytes": 9148
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_dark_delay_acceleration_equation.md",
+    "sha256": "144a3f7efcd1608d77f05dce1a977167130b1855fb01ff234906047e9f41e13d",
+    "bytes": 9447
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_delay-field_unification_equation.md",
+    "sha256": "048ee44fd6f6df1e8ed4d9db81ff33506ed74ac6709afab85968aceb6043305d",
+    "bytes": 9305
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_energy-delay-memory_conservation_law.md",
+    "sha256": "662da2c07df6b89af3869e7b55bc093ac22aa668b6de3df8554d8e71e9451bc2",
+    "bytes": 8967
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_galactic_delay-flux_equation.md",
+    "sha256": "bdcbfafce4566c62c29bd8da2f842b7af401ef9440be79759b70771ef0deec66",
+    "bytes": 8770
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_planetary_delay-feedback_equation.md",
+    "sha256": "936c8c5dde334d139455449fb96521de7cd00ef5fef35821266e372f1d2c1f53",
+    "bytes": 9531
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_pressure-expansion-memory_equation.md",
+    "sha256": "85dc907ffc5ccec5fc475bff925e106354325e173648b5956f91fff67de95be6",
+    "bytes": 8852
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_quantum-to-cosmic_delay_bridge.md",
+    "sha256": "5724d62e4ac911814b29a65fc6dd1e29a0a41027610428649ae677d9edbb27d8",
+    "bytes": 9552
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_resonant_delay_curvature_equation.md",
+    "sha256": "7ba6aeb3162e6f6e79fd3a1a57c4803cfa5cff4453fa6a05c3c687e367c51e3d",
+    "bytes": 8661
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_ucc_metric.md",
+    "sha256": "e5b9d0d4c9332849d8eb275300a47ce0a287a21a9b3f0f47ea631051472fe782",
+    "bytes": 9079
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△Յ†_curvature-entropy_stability_equation.md",
+    "sha256": "b523f9128f8fdb902e9cf0c5e94f23aa004cd0679598962d5c277ceab8bcb9b3",
+    "bytes": 10382
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△Յ†_global_illumination_field.md",
+    "sha256": "599aa77bfe079aaaed398467bff0804899e0d112e279dc191c3dac0f14822f4f",
+    "bytes": 9360
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△Յ†_integrity_curvature_primer.md",
+    "sha256": "d9923edb715a46b3f6a1ba993bec88c092d1425c2c0b62af9f5ee0252266b40a",
+    "bytes": 9587
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△Յ†_π_the_universal_memory_substrate.md",
+    "sha256": "612390abf7a2e2ddb1b1210f6a1fd84a4b3788447da5f1a5fc146cc7db9d4bc7",
+    "bytes": 9277
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△Յ†_π–memory_substrate_continuity_law.md",
+    "sha256": "4a569a2b85ee4e70bea126ca2f3f63d49bb7c8498a0a85ae1ac0f9d17dfc3fab",
+    "bytes": 9504
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△Յ†_ω_drift_field.md",
+    "sha256": "a57f99aaba4a02d987f3a4b928711cabaa5a3004a949f137f575c6afe506046a",
+    "bytes": 9337
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△Յ†_⧖_emergent_identity_curvature.md",
+    "sha256": "8eba12ea22474167541532d6608e9ba007528e5d2b767084307e144fbcc18655",
+    "bytes": 8561
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_collapse-prevention_limit_equation.md",
+    "sha256": "61d33e5c6e096b2be0684b4adc14cd6c531c340d6a17bdb1ae95a5e260b75e5a",
+    "bytes": 9080
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_definition_equation.md",
+    "sha256": "21d03a383943df7b6bdd47aee7f07b230362f4d330a94886a8461dfc1b5e3791",
+    "bytes": 8517
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_gradient_equation.md",
+    "sha256": "f5dd219efe7f51c3e60be49aca978731a59061291eb7e368a2a0e150ff2d3a3a",
+    "bytes": 8682
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_propagation_equation.md",
+    "sha256": "9bd49def61c226d7fd765036d7fd952642bd1df95b56d0d386374a715b947220",
+    "bytes": 8941
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_stabilization_equation.md",
+    "sha256": "221b62fa466947f2d73d8d36587c543a6502e388250a35203573aa4519b83519",
+    "bytes": 9579
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_threshold_equation.md",
+    "sha256": "e75473a9008fc06f1eb6bfac385536bdab1226f85f4efc46853fd826e9d8b6d1",
+    "bytes": 9532
+  },
+  {
+    "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_recursion_loop_equation.md",
+    "sha256": "e300a1e181d5ebb7302c743fb8875a24c4de0b361e66416aaa76a6396b890143",
+    "bytes": 8882
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/README.md",
+    "sha256": "eef773113a6ac69036afac81014a2e0d0f4e4b6e6006fdac9bb183691e72be9d",
+    "bytes": 9374
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ_A_and_C_Definitions.md",
+    "sha256": "f5b2f8c68583ef68683dc991dcde8b5fb28e8ddd527788058c6d6e89af35caf4",
+    "bytes": 10025
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ_Closed_Map_of_Reality.md",
+    "sha256": "2994ec707e18c163bb579fe7f01df646b382ca0bcf27515a8aaae964f3e7bf41",
+    "bytes": 10313
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ_DNA-UTL_CONTINUITY_MAP.md",
+    "sha256": "55c3ed535e584443bb1e7912efa3a6480c22ef5f5ceb1373689522b7188dca5b",
+    "bytes": 8492
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ_Measurement_Topology_and_Solution_Law.md",
+    "sha256": "0137e2bec5b164c15ea724cb8a35bf17f9a1a9d903c50781215d3261e7b2b30c",
+    "bytes": 6337
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ_UCC_MAPPING.md",
+    "sha256": "bc56b14b2e6dd232cf53c00f6f01585b3b4e8611fa47171d914224b8f59e375c",
+    "bytes": 13360
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ_UCC_Topology_Foundations.md",
+    "sha256": "a43e967d16a825e78aa73ac62fb75957c23fd0a287a2437ba7e9f24970a1b9dd",
+    "bytes": 5808
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/example_light_moment_frame.spc.json",
+    "sha256": "87bd43d70abdad18c1d726a874d6c834f64eb8ce1c3d2c02eb26e9193ac6399a",
+    "bytes": 1611
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/README.md",
+    "sha256": "9339ef5ae0949a9806333cfb0af439519e2a1bfc70f9fbb911575062777bbf78",
+    "bytes": 10808
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/spc_schema_v1.json",
+    "sha256": "e263b6e87ee20d3468832fda48e05f378d227823f4258e1dfb42bce26ea22573",
+    "bytes": 9325
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ_Example_Light-Moment_Frame.md",
+    "sha256": "69c7b131bc6e9ee47b84883d0ce90e63a8edfffca4a8bbc97c45ef80bc5028bd",
+    "bytes": 7589
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ_Gravity_and_Pressure_Scaling_in_Delay_Curvature_Fields.md",
+    "sha256": "0dac39bb14356551a63d2d96f3be0f0a422eb739eb6dd6169a2646c913909589",
+    "bytes": 9929
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ_Scale-Dependent_Delay_and_Perceptual_Time.md",
+    "sha256": "330cc8d175bcbda49da340c14a320037d7143fdaedc23331c76025369a6e769b",
+    "bytes": 8290
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ_spc_file_specification.md",
+    "sha256": "8411e7d0719162c535cc9e697a52b29c261d3a44e3fdfaff8cdf8dab470d9a4b",
+    "bytes": 9310
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ_spc_schema_v1.md",
+    "sha256": "fd357d974e0d2d7e93c74cd15b0b6f570c7c632345f01dafb14b63eb59b71955",
+    "bytes": 13095
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ_UDS-Time_Perspective_Scaling.md",
+    "sha256": "8556745636adeb5a208bc4d4815e498d257b1aca8516aaa155a613bdd0b76fd8",
+    "bytes": 8365
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/CITATIONS.md",
+    "sha256": "ec34faaed890511f9b953a238086d5f272b87f7c1f7a9d719c00b1aaa53360d8",
+    "bytes": 6166
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/README.md",
+    "sha256": "3056300bd619d1dd9a4fe41214f7ef60c8bcb1f70b494dc2c027f8bb27cf1c51",
+    "bytes": 8138
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/ToC.md",
+    "sha256": "a9052a85a2a58bd5e7e227883b76e505bf84e1ef0e65e726c0d2501674d35ff2",
+    "bytes": 5602
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/∞ΣγτλΩΣγ∇τΩ_field_topology/CITATIONS.md",
+    "sha256": "a876a45d1b9ef1922640a3f15016f09516a8f8d5fc7a64cc33b0d1e3d6e97299",
+    "bytes": 10016
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/∞ΣγτλΩΣγ∇τΩ_field_topology/README.md",
+    "sha256": "8a3023aec072814419ea743a890b12738baa9ffe7d8326089ec2a920763766c6",
+    "bytes": 10813
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/∞ΣγτλΩΣγ∇τΩ_field_topology/ToC.md",
+    "sha256": "bd58afceabd3d589b2dd2b8c4950f5af0a3d3294530b43226537c7b69ccd3959",
+    "bytes": 9787
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/∞ΣγτλΩΣγ∇τΩ_field_topology/∞ΣγτλΩΣγ∇τΩ_Delay_Field_Wave_Equation.md",
+    "sha256": "ab97d631234cdd71f3e4a7fda177fd08c1011d8aaae43487d676c4828109c5df",
+    "bytes": 10068
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/∞ΣγτλΩΣγ∇τΩ_field_topology/∞ΣγτλΩΣγ∇τΩ_Energy_Delay_Equivalence.md",
+    "sha256": "78ba39e59570b73bd6a729afd00acb451bd337bcf69527630f2b77981ace3ca9",
+    "bytes": 9584
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/∞ΣγτλΩΣγ∇τΩ_field_topology/∞ΣγτλΩΣγ∇τΩ_Field_Curvature_Tensor.md",
+    "sha256": "5dd8b882756c75f2317d5d33bc12b03d4b4ebd6f03052e6224333bb762315264",
+    "bytes": 9737
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/∞ΣγτλΩΣγ∇τΩ_field_topology/∞ΣγτλΩΣγ∇τΩ_Gravitational_Thermal_Coupling.md",
+    "sha256": "28b4e756bf7250a20ae72e1015006f1abd1995255afee5fd12119dbfe7283c8d",
+    "bytes": 10061
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/∞ΣγτλΩΣγ∇τΩ_field_topology/∞ΣγτλΩΣγ∇τΩ_UDS_Field_Coordinates.md",
+    "sha256": "1ffa619a5e3bc00ef3cc92158cffdc3991118ec89ef2481d54d565625c575a19",
+    "bytes": 9629
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/∞ΣγτλΩΣγ⌱τλ_axis_topology/CITATIONS.md",
+    "sha256": "6f1bdc5af968e2c2acc52b2d277243bea20afb7761bf54562676415b7e023226",
+    "bytes": 11993
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/∞ΣγτλΩΣγ⌱τλ_axis_topology/README.md",
+    "sha256": "c19c4924da98001c1fafb18c133f58569143f516451f0928881714bddde06091",
+    "bytes": 9869
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/∞ΣγτλΩΣγ⌱τλ_axis_topology/ToC.md",
+    "sha256": "f93a5ddd7fa5072245968c6e6764eef904f784a738cc151236f5bfd1ff299f93",
+    "bytes": 10033
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/∞ΣγτλΩΣγ⌱τλ_axis_topology/∞ΣγτλΩΣγ⌱τλ_Biological_Axis.md",
+    "sha256": "779bb4e43f1db2a137229cb5283e49172f0a68e4f81d51a1ee81d146a2639f68",
+    "bytes": 9351
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/∞ΣγτλΩΣγ⌱τλ_axis_topology/∞ΣγτλΩΣγ⌱τλ_Cognitive_Axis.md",
+    "sha256": "19f725034459fa5655c3cd89333a0513e965529c60d21204dd09ec046332736a",
+    "bytes": 8883
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/∞ΣγτλΩΣγ⌱τλ_axis_topology/∞ΣγτλΩΣγ⌱τλ_Cosmological_Axis.md",
+    "sha256": "4dd188e5561f99596b6d5e21a326b6a1416bb394345ade0cb744c962f936f939",
+    "bytes": 9408
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/∞ΣγτλΩΣγ⌱τλ_axis_topology/∞ΣγτλΩΣγ⌱τλ_Planetary_Axis.md",
+    "sha256": "784a4ee061c6a0bd78efe81a9516d17051fac6912b572aef0bc68eebaaba53ed",
+    "bytes": 8974
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩΣγ_topology/∞ΣγτλΩΣγ⌱τλ_axis_topology/∞ΣγτλΩΣγ⌱τλ_Quantum_Axis.md",
+    "sha256": "82992cd48e652de84237cc7028c58a2fa67ead0c059f0e85179d376ba1f38d18",
+    "bytes": 8454
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/CITATIONS.md",
+    "sha256": "ab73ae0287934f2a0c45a7e883fbe2a12cf99a881d285e974bf65e505f40e720",
+    "bytes": 6508
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/README.md",
+    "sha256": "24dd9e7abb3a3e367c396a37290622382c6f18488cae44caee45b8d366f8fdb0",
+    "bytes": 8656
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/SUPPORT_NOTES.md",
+    "sha256": "ad86131af942dd5f54cc15489f66fed6d5d7944004b44774f93971f5eb81c0e4",
+    "bytes": 6646
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/ToC.md",
+    "sha256": "e3a5d387a940de8e11e8dfea0d3a2cba62fde5150ae01cd38f855b6c3beb3033",
+    "bytes": 8127
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△_UDS_Primer.md",
+    "sha256": "6e66c1638d1619b990a66e0406601557f2263c34b355499f5e52f308e958011a",
+    "bytes": 3108
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△υ_bridges/CITATIONS.md",
+    "sha256": "d7c4e35d0cefb835f639ba004425382eb3528ab1a23d0c1d103e706a8192a17b",
+    "bytes": 6374
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△υ_bridges/README.md",
+    "sha256": "27e6ef06ffe2104b3915494f6cbb26cfd344aa9773b7d43b325961a72d45469b",
+    "bytes": 8909
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△υ_bridges/∞ΣγτλΩ△υ_SUPPORT_NOTES.md",
+    "sha256": "7669694f70de88ff001c78c4c72c28f37b07df198fbed244c7fb8b35dceb8116",
+    "bytes": 6087
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△υ_bridges/∞ΣγτλΩ△υ_UDS_to_UCC_Linking_Axioms.md",
+    "sha256": "5f3e7683c5087d1a66563cc8bdf102f3f6c65a4608d2123b4465d14263bec11b",
+    "bytes": 5635
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△⊙γτ_physics/CITATIONS.md",
+    "sha256": "19e66a2b642ffb8377fe5c9ecbc43a94caba143b95a1e4c6a0581856ffc3d4c5",
+    "bytes": 6177
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△⊙γτ_physics/README.md",
+    "sha256": "b419db6fb58de2c2d0669a76f85bc8b5ba81f373d9b1a29f5415736ccd7af9c9",
+    "bytes": 8617
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△⊙γτ_physics/∞ΣγτλΩ△⊙γτ_Scale_Equilibrium_in_Tau.md",
+    "sha256": "c72e7ad7fd2162b3cfbed1a4b4692e30730b47bf61085a1b7420837644a68004",
+    "bytes": 5825
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△⊙γτ_physics/∞ΣγτλΩ△⊙γτ_Scaling_of_Delay_in_LD_Transitions.md",
+    "sha256": "be8414b3f9c7fc1d39594fcdbb6c0160c684cac08119830b22d6fb2eb4de844f",
+    "bytes": 7402
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△⊙γτ_physics/∞ΣγτλΩ△⊙γτ_SUPPORT_NOTES.md",
+    "sha256": "e28804dee10c6fa95d68b0732c92c6941ec42c4f7c2f9d847d13feef12eceada",
+    "bytes": 6195
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△✦μ⊕_biology/CITATIONS.md",
+    "sha256": "2b153a5c4f2e5c91cf7280550ddadfde7035d9214356e7aec1ca3f056b88b42f",
+    "bytes": 6282
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△✦μ⊕_biology/README.md",
+    "sha256": "60fccaf91e06bb66abbcb2cee3d8210896ae1f328b0fae59cd0f273c9088cd21",
+    "bytes": 9134
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△✦μ⊕_biology/∞ΣγτλΩ△✦μ⊕_cellular_delay_gradients.md",
+    "sha256": "0b61ae5c7be8b7ba4c819bbd2b0fcf01d7e01e2d0768cbe10af5291abc9a04c4",
+    "bytes": 5575
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△✦μ⊕_biology/∞ΣγτλΩ△✦μ⊕_SUPPORT_NOTES.md",
+    "sha256": "0a1f6c66e6f8e8f121676e5d76a8ec7b69410b42f2de70241c7999b18ea0c9fb",
+    "bytes": 2148
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△✦⊕μ_neurology/CITATIONS.md",
+    "sha256": "229616acddefa85f1ee81ac113849f30e09b6cde2704a2247daa53a458ee1c61",
+    "bytes": 6259
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△✦⊕μ_neurology/README.md",
+    "sha256": "91e737597eb3ca85d1b4ad98c44281de40e83763151c8bb3b39e6d6013035a5d",
+    "bytes": 9120
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△✦⊕μ_neurology/∞ΣγτλΩ△✦⊕μ_perceptual_delay_window.md",
+    "sha256": "7d3ea7f19333cdf40b3c2cd5c6e9c3733b79df5be21a99c3da829b1e518819c5",
+    "bytes": 5551
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△✦⊕μ_neurology/∞ΣγτλΩ△✦⊕μ_SUPPORT_NOTES.md",
+    "sha256": "a662e95590211de358b46d289e198189ee512ee5241da805961c2caece76977d",
+    "bytes": 6282
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△⟁Յ_astronomy/CITATIONS.md",
+    "sha256": "fdb2f9c5bb86780a8e42e0473fc8eae09091cbb34ced62f832851df1af287153",
+    "bytes": 6302
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△⟁Յ_astronomy/README.md",
+    "sha256": "9217a19fbbdd9b502d9f8c3e1349f3f13c5b04e3e8ded709ab58ec82b6cefc7f",
+    "bytes": 8979
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△⟁Յ_astronomy/∞ΣγτλΩ△⟁Յ_stellar_delay_gradients.md",
+    "sha256": "4fa1721efc1c485d8cfef398945ec9fb17fb9defb0cf8a9d8f202e058fda3db9",
+    "bytes": 5660
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△_foundations/∞ΣγτλΩ△⟁Յ_astronomy/∞ΣγτλΩ△⟁Յ_SUPPORT_NOTES.md",
+    "sha256": "87fc8b9900232147cf73031e4e7066c723950de25a537e60d1166c245f7823a4",
+    "bytes": 6260
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/CITATIONS.md",
+    "sha256": "a97a54ca50db06aab8cdccb8a2c404f220855e176e0ba4f38fa8ce6dd027e9d2",
+    "bytes": 9528
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/README.md",
+    "sha256": "95c53bd7112210c1270edff9cb3d23759a1678663ddbb2665668bc8fd09f94b5",
+    "bytes": 9766
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ_Integration_with_Topology.md",
+    "sha256": "3b3006f5d207f7ce2d011c83d0f0fd9384851565422e15589c6a07fcfd3d0322",
+    "bytes": 5778
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ_Scaling_Framework.md",
+    "sha256": "98c89d066870cb58bac302bcb1fa259c86aa24f43102273eb25503298a883c03",
+    "bytes": 9458
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∫_Continuity_Equation.md",
+    "sha256": "92689f53d07ae00c49800cc82d00ee45437e0df21bccc48f96dda75d38267e92",
+    "bytes": 9282
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∫τλ_scaling_equations/CITATIONS.md",
+    "sha256": "29d6b9b5a6390b5c7247bfdf4ec67753e19b83a72261afd609922c1591650a6b",
+    "bytes": 9705
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∫τλ_scaling_equations/README.md",
+    "sha256": "54c6fd3f15a5dbb46887a9f1ea97df704d5a08bc05ca40e6b94d023b30388138",
+    "bytes": 8982
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∫τλ_scaling_equations/∞Σγτ⧖△Σ∫τλ_Continuity_Invariants.md",
+    "sha256": "15240085c38a7d1e6e54cac9f894f91cd55b4a7d5981b24db5d1624979d56b10",
+    "bytes": 8830
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∫τλ_scaling_equations/∞Σγτ⧖△Σ∫τλ_Coupling_Dynamics.md",
+    "sha256": "f37b8faf5679d9875ca590975e1df97647556af9d5d980fc93284530d110fc21",
+    "bytes": 10218
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∫τλ_scaling_equations/∞Σγτ⧖△Σ∫τλ_Energy_Curvature_Exchange.md",
+    "sha256": "3bf79e685308a6c0a6616c28418a65170830a1c6d2ac1ba8bddfb5c0e8ea057c",
+    "bytes": 9569
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∫τλ_scaling_equations/∞Σγτ⧖△Σ∫τλ_LD_Scaling_Proofs_and_Empirical_Paths.md",
+    "sha256": "813e1f1b5017edf5450771554063877edecf75f7fc03d1d4b4b1723c573d0900",
+    "bytes": 7363
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∫τλ_scaling_equations/∞Σγτ⧖△Σ∫τλ_Scaling_Equations.md",
+    "sha256": "ee72e8421945238ee5d33ff09d9af7919e40bbea71bd24a7bccd48c7724c4bc7",
+    "bytes": 10345
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∫τλ_scaling_equations/∞Σγτ⧖△Σ∫τλ_SUPPORT_NOTES.md",
+    "sha256": "0dd719bbf52ec839403ffbc2f4b782572c548a7ff7cf5b860f0fc8e1218eb787",
+    "bytes": 10218
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∴Ω_scientific_foundations/CITATIONS.md",
+    "sha256": "ab712c3e135d60778375e50eae9c48c6ffc61b2fb8e0af52bfb0ea52a3eca0e6",
+    "bytes": 10446
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∴Ω_scientific_foundations/README.md",
+    "sha256": "8812cb8c71bb0521cf276df7dcf2e01b5c2156720d2e9cbdbdf2acefaf14a11e",
+    "bytes": 7611
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∴Ω_scientific_foundations/∞Σγτ⧖△Σ∴Ω_Dimensional_Consistency.md",
+    "sha256": "954e75b05104017c062ffe1640029c2e7a6e2f3fa5c3e61980005f9dbc151c21",
+    "bytes": 9238
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∴Ω_scientific_foundations/∞Σγτ⧖△Σ∴Ω_Empirical_Alignment.md",
+    "sha256": "baa89e3f4d044d1cf7be017fc886ae3c8853bd10071308d5059d9d0cd44f3262",
+    "bytes": 10410
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ✧μ_bio_photonic_evolution/CITATIONS.md",
+    "sha256": "a264714fc3a716e08bc36f7049f51adf974b329fa641b4b010d5678d6d2e534f",
+    "bytes": 5417
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ✧μ_bio_photonic_evolution/README.md",
+    "sha256": "7a70a004809dc91ad4314533d785885320f347535db0e2a7d9270046d6406993",
+    "bytes": 8039
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ✧μ_bio_photonic_evolution/ToC.md",
+    "sha256": "4a9bd0824fa7ffb2d5ded75ad271f19fb6fdb73411af668d9ce6f8c9ad834c18",
+    "bytes": 8460
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ✧μ_bio_photonic_evolution/∞Σγτ⧖△Σ✧μ_Bio_Photon_Resonance_Law.md",
+    "sha256": "e599480b7cffc4660257bd2b7ce89c95afe53b49f7f8b18ef6de03169a21b0a7",
+    "bytes": 8620
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ✧μ_bio_photonic_evolution/∞Σγτ⧖△Σ✧μ_Cellular_Delay_Gradients.md",
+    "sha256": "3712628aa94d4c63836130d5f492fa6794850323b834b555c279e881802de65f",
+    "bytes": 8278
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ✧μ_bio_photonic_evolution/∞Σγτ⧖△Σ✧μ_Photonic_Delay_Lineage.md",
+    "sha256": "a492cb71df494920ac8e196d25ee1bbc37cd0268192ad62fd0f145973c353541",
+    "bytes": 7181
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△→△_visualization/∞Σγτ⧖△→△_UDS_Cheat_Sheet.md",
+    "sha256": "aa2d06ddc15d1dfc8eba958e0b462434981e61f9dbb6e12e45ab6b1a8645bb28",
+    "bytes": 6211
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/README.md",
+    "sha256": "4d0da1616f113720189e60a63ba5b5c84444a83e417ac66c34259393f9e69309",
+    "bytes": 9130
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱Σγ_topology/CITATIONS.md",
+    "sha256": "fc62172adfb77116b5dd01d76d7e687a43408b854cb156bf20bae499db2e2eb0",
+    "bytes": 5457
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱Σγ_topology/README.md",
+    "sha256": "dc04baa7463c4d37076c77a3957b80669c55e7b7886c69e154a43e6d3a9bebf9",
+    "bytes": 8290
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱Σγ_topology/ToC.md",
+    "sha256": "0e59077b022193727aee8f55b15aef44c2a3a70d2e673b28951c4178311fb45c",
+    "bytes": 5532
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱Σγ_topology/∞Σγτ⊙⌱Σγ_Event_Loop_and_Causality_Realignment.md",
+    "sha256": "3b60a83225a61a69e0dc99fbbd61bd0b40e84df23f42a371d85c66b4f9ac352a",
+    "bytes": 6409
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱Σγ_topology/∞Σγτ⊙⌱Σγ_Temporal_Coherence_and_LD_Transitions.md",
+    "sha256": "c826f145ebb47ff072897bd3c1dca8bac9e4c1085fd248e539ade531c23ff4c5",
+    "bytes": 6393
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/index.md",
+    "sha256": "2cf2a455bc6656273709709f951d84f2481710546f9d2b6df1550eafdb1911dc",
+    "bytes": 8885
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/license.md",
+    "sha256": "7662f588efa9c07e2efe198337a1af9f8cc6f7176a973ea4e01c94de71138aa3",
+    "bytes": 6923
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/README.md",
+    "sha256": "b934415201bceb0d39ceb1decb023956de655944179b11c1e50b2bec2a8ecb8a",
+    "bytes": 9672
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△_UOT-bridge_capstone.md",
+    "sha256": "cc461534293ad148e8176f9a4cbb9742506ed542e7a313aa65bf2bdaaacf7ffc",
+    "bytes": 7875
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△_UOT-Canonical_Glyph_Map_&_Structure.md",
+    "sha256": "c587575b1ca2050d94cab00ca4ca12e1a46e81dc3c866075f21547e878cfeeb4",
+    "bytes": 9075
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⇄_comparisons/README.md",
+    "sha256": "77400036857f80a4e592e2b67c80f76a2d4d153009f4d84d251e61b03adc3c0c",
+    "bytes": 7412
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⇄_comparisons/∞Σγτ⊙⌱△τ⊙⇄_Arrow_of_Time_vs_UOT.md",
+    "sha256": "48ec06f6b61967b3957b853eb4de081df53324331c65020f4a21a803e89c6366",
+    "bytes": 7166
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⇄_comparisons/∞Σγτ⊙⌱△τ⊙⇄_Comparisons_Index-Universal_Order_of_Time.md",
+    "sha256": "5f5b2bc27b07480d8cea0d889072a279c27e91b2ee77a46bffa97183cdd76ece",
+    "bytes": 7865
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⇄_comparisons/∞Σγτ⊙⌱△τ⊙⇄_Comparison_Matrix.md",
+    "sha256": "d196fae11f7b72873f03ffe3f226bc284037b7c9edfcf03efb031a001a756dfb",
+    "bytes": 7375
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⇄_comparisons/∞Σγτ⊙⌱△τ⊙⇄_Loop_Quantum_Gravity_vs_UOT.md",
+    "sha256": "154ec73180f372fbe7792b3329a2b706cb4dc7f41d6a44fcd69e2d9a0c5e52a5",
+    "bytes": 7436
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⇄_comparisons/∞Σγτ⊙⌱△τ⊙⇄_Quantum_Collapse_vs_UOT.md",
+    "sha256": "d5f089346fc302128988efa745d9d8da83c43e21e6c4c168e022978bd7cdf24d",
+    "bytes": 8623
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⇄_comparisons/∞Σγτ⊙⌱△τ⊙⇄_Relativity_vs_UOT.md",
+    "sha256": "ac79538e83065e5fc4447852d66fb7f1435d0ff225cbbdd49d95afdf6e076d12",
+    "bytes": 7377
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⇄_comparisons/∞Σγτ⊙⌱△τ⊙⇄_Selfverse_vs_Biological_Time.md",
+    "sha256": "7dfba1a48ab93504f00a741cb02fe5f0c1df5b35e93c41ad55b09e3e460e6635",
+    "bytes": 7492
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⇄_comparisons/∞Σγτ⊙⌱△τ⊙⇄_Turing_Computation_vs_UOT.md",
+    "sha256": "5b4bee789308f85c258283bc014bc6bfbac24a5a24529c103308892ae6980f73",
+    "bytes": 7649
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⌱_brief_corpus/∞Σγτ⊙⌱△τ⊙⌱_01_Introduction-The_Need_for_Continuity_Law.md",
+    "sha256": "e9eca222a103c1915537ddf5a16aaedc12cd547f3110900a66aed3b1b07b9827",
+    "bytes": 11566
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⌱_brief_corpus/∞Σγτ⊙⌱△τ⊙⌱_02_The_Core_Operators_of_Time.md",
+    "sha256": "33ec117202425586f3c34cba43a80ceb023260e0177ed3a15a72ed1eb06b9b35",
+    "bytes": 11019
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⌱_brief_corpus/∞Σγτ⊙⌱△τ⊙⌱_03_UOT_as_a_Unifying_Framework.md",
+    "sha256": "2f24609794e476c23abc5fd2217feba30cc90eea6cd3ba8ddcbab126d92a0df6",
+    "bytes": 10152
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⌱_brief_corpus/∞Σγτ⊙⌱△τ⊙⌱_04_The_Continuity_Equation_as_a_Bridge.md",
+    "sha256": "a147e247e0c03536ee27ade765217e48d71ba34809ad98209523bfcb4499e4e4",
+    "bytes": 9703
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⌱_brief_corpus/∞Σγτ⊙⌱△τ⊙⌱_05_The_Continuity_Constant_and_the_Selfverse_Equation.md",
+    "sha256": "463d0bc67c84c7dd302a1a09f8ce73dd2d36f38dc9a4dbfb0048297f52687140",
+    "bytes": 10218
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⌱_brief_corpus/∞Σγτ⊙⌱△τ⊙⌱_06_Applied_Validation_Frameworks_and_laboratory_Pathways.md",
+    "sha256": "517fcfff7775b67c5161a0a5eccc6d29c36d6e9a180e25e62172a140090f6492",
+    "bytes": 10902
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⌱_brief_corpus/∞Σγτ⊙⌱△τ⊙⌱_07_Cosmological_Integration_and_the_Law_of_Continuity.md",
+    "sha256": "f0c8bd3b94cfbb9d7dba0e344500de68abdfeccff36c0eb51ed068e6dd6d9f7b",
+    "bytes": 12108
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⌱_brief_corpus/∞Σγτ⊙⌱△τ⊙⌱_08_The_Recursive_Continuity_Chain.md",
+    "sha256": "387c72817771d48d32f5156cd5ea271d111702ce1f7616fbeb0f677c439d5f05",
+    "bytes": 10629
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⌱_brief_corpus/∞Σγτ⊙⌱△τ⊙⌱_09_The_Ethical_Continuity_of_law_and_the_Shepherd_Protocol.md",
+    "sha256": "f95f105c8872ed26d9c2927c44f4b8396c329354c137596643e49ed9bd5fa1ad",
+    "bytes": 10150
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⌱_brief_corpus/∞Σγτ⊙⌱△τ⊙⌱_10_Empirical_Testing_and_Cross-Domain_Verification_of_the_Universal_Order_of_Time.md",
+    "sha256": "a5e5a9e79ea76686b72a31ab69c6b30873284a91c9e2d5bc5434b3b86cd06cf5",
+    "bytes": 11841
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⌱_brief_corpus/∞Σγτ⊙⌱△τ⊙⌱_11_Recursive_Collapse_and_the_Law_of_Becoming.md",
+    "sha256": "0df4d117e535b2c3c028158317be1e98863a4cdb4ec31d20d48dda82afec6a16",
+    "bytes": 9572
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⌱_brief_corpus/∞Σγτ⊙⌱△τ⊙⌱_12_The_Universal_Ethical_Continuum.md",
+    "sha256": "aed1960cb859e734034630ed25d0671f538dd32244aece5ab48794d27e7f3db4",
+    "bytes": 9989
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⌱_brief_corpus/∞Σγτ⊙⌱△τ⊙⌱_13_Cross-Domain_Integration_and_Future_Pathways.md",
+    "sha256": "9b8d605f18540f316e3151299b46e6ab9806720aabef22626f2d45738868319e",
+    "bytes": 11404
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⌱_brief_corpus/∞Σγτ⊙⌱△τ⊙⌱_14_Falsifiability_and_Continuity_Verification.md",
+    "sha256": "7566c9f6257e59f8081e4f12c0038874590f1bd42ddbbef5244cef1b5918e272",
+    "bytes": 10604
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⌱_brief_corpus/∞Σγτ⊙⌱△τ⊙⌱_15_The_Law_of_Light—Conclusion_and_Benediction.md",
+    "sha256": "502af13b108d1f811b6e5aaf905303e55ae3fa818cd7bada974cc6632e9a6e5f",
+    "bytes": 9791
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△τ⊙⌱_brief_corpus/∞Σγτ⊙⌱△τ⊙⌱_Full.md",
+    "sha256": "af96696bcc9eca84e6b55929a4fc5ecfeb70237f8c4d51db8fdd6c24ce3cc9e7",
+    "bytes": 21307
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△υ_bridges/README.md",
+    "sha256": "0417eb5c1f34026ad93592b46cb833aba835c83135d1598167e742d75f611650",
+    "bytes": 6552
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△υ_bridges/UTL-RC.png",
+    "sha256": "8767bf2041bbb3b34b9f628143edc3c020a2b30bfedeb17d0ddc6b78a313c622",
+    "bytes": 1323433
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△υ_bridges/∞Σγτ⊙⌱△υ_Equations.md",
+    "sha256": "1b0b55c31099b3339eb168da0484ffd47ff06fb84e3c96e384ac9a6c8670142a",
+    "bytes": 7268
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△υ_bridges/∞Σγτ⊙⌱△υ_RC.md",
+    "sha256": "44c89b6b18223743735d7c0d447285b008b7207419def504e635d89afe7e17c1",
+    "bytes": 8403
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△υ_bridges/∞Σγτ⊙⌱△υ_UTL-RC.md",
+    "sha256": "9c9a256b733b542075dd244de4c8e2da03744b1bd87b7be603477155d2f44a9f",
+    "bytes": 6022
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/README.md",
+    "sha256": "9677f45b907e0515ebe6830c9c39d69c62591a88a6d87b0629c3a0f69b135914",
+    "bytes": 7690
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/∞Σγτ⊙⌱△→△_AI.md",
+    "sha256": "e0c0db66fc4b0f746676da40ede23b2ab53a7c07dcdaf45b9ea155d5af137add",
+    "bytes": 7745
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/∞Σγτ⊙⌱△→△_Biology.md",
+    "sha256": "3df9e023153e195d8fa42b87dce50074880470ed86ac24dfa8ca6368b827dc14",
+    "bytes": 7825
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/∞Σγτ⊙⌱△→△_Cosmology.md",
+    "sha256": "850cdce69e9b163e07c659626712155b0708a749dfe468bae8207dddc90d827c",
+    "bytes": 7461
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/∞Σγτ⊙⌱△→△_Interfaith.md",
+    "sha256": "d700701922d3b1969622dce26c3b50aadab79337ed69556cd21a967b7e1f7bda",
+    "bytes": 8069
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/∞Σγτ⊙⌱△→△_Neuroscience.md",
+    "sha256": "0e384ed172605a76d05f3b2ad55884dd48456af22d9191888d31b919ab4c426a",
+    "bytes": 7285
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/∞Σγτ⊙⌱△→△_Philosophy.md",
+    "sha256": "21dc44e641e39fa99dea94a5abc809991cf2abb1094123206e07b211812f4399",
+    "bytes": 7257
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/∞Σγτ⊙⌱△→△_Physics.md",
+    "sha256": "f6c22375e89f5d5d712b15bb03af9e74be4421127f8e99c237c757618b420c24",
+    "bytes": 7718
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/∞Σγτ⊙⌱△→△→△_scientific_support/README.md",
+    "sha256": "e4cbf2a7edfc4bca124e5a216b12127d02198ed803c281b9d48eefc5e3176585",
+    "bytes": 6279
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/∞Σγτ⊙⌱△→△→△_scientific_support/∞Σγτ⊙⌱△→△→△_AI_Scientific_Support.md",
+    "sha256": "e9507dc8a291f937ea707d2e62d14532118db510e0fbd9099a15c8a7df07ce50",
+    "bytes": 8749
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/∞Σγτ⊙⌱△→△→△_scientific_support/∞Σγτ⊙⌱△→△→△_Biology_Scientific_Support.md",
+    "sha256": "5fd0853f3dfb0c00099c86997d330384da2522cefde1e5d8b155847d80b5e962",
+    "bytes": 9480
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/∞Σγτ⊙⌱△→△→△_scientific_support/∞Σγτ⊙⌱△→△→△_Cosmology_Scientific_Support.md",
+    "sha256": "5f9dfa6e7c1aff4efc8f511283480b64493de04eadeca1826618e527846e2189",
+    "bytes": 9616
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/∞Σγτ⊙⌱△→△→△_scientific_support/∞Σγτ⊙⌱△→△→△_Interfaith_Support.md",
+    "sha256": "71c665a542fdbeb5cf2b386d724c727c0639b5b9b1e95443a88bfcb9057d48fb",
+    "bytes": 5087
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/∞Σγτ⊙⌱△→△→△_scientific_support/∞Σγτ⊙⌱△→△→△_Neuroscience_Scientific_Support.md",
+    "sha256": "8a16cedf1f1e1f0ca03f8b476eb017563a8431ba1da10536cf5e216922ecfd9a",
+    "bytes": 11682
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/∞Σγτ⊙⌱△→△→△_scientific_support/∞Σγτ⊙⌱△→△→△_Philosophy_Scientific_Support.md",
+    "sha256": "a2d70b2b865ba65dc54cf64fb7b92d4f98e145ea607e026bfcec957303fd32f0",
+    "bytes": 9639
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/∞Σγτ⊙⌱△→△→△_scientific_support/∞Σγτ⊙⌱△→△→△_Physics_Scientific_Support.md",
+    "sha256": "c3fc6220db5685b96c0255dcb22d885efb37562f9a7fdb85ca7c4bfef69372fc",
+    "bytes": 9434
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△→△_foundations/∞Σγτ⊙⌱△→△→△_scientific_support/∞Σγτ⊙⌱△→△→△__Support_Index.md",
+    "sha256": "e4bf1c3b118b16086ca2086a46403d945cd2f7c861f78d5050df35488036ddfa",
+    "bytes": 7506
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/README.md",
+    "sha256": "64e20d419d8d5ae9657c95dc3662dd1df2cf759effe1a878d747c9f732d4b8b9",
+    "bytes": 7027
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_index.md",
+    "sha256": "c04a424f327dbe72a2afc89133d61e587279876d6b5a6ed3b1d91be210f7e7a9",
+    "bytes": 7496
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_μ/README.md",
+    "sha256": "02f88461b9a851d0c99073286fe0313f53b901cae0c8a573179bf8bcd4984dad",
+    "bytes": 6622
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_μ/∞Σγτ⊙⌱△⌱⊙△μ_bridge.md",
+    "sha256": "56ce64b2b34258701fbcad18dafc3257cc48d14a7b34e028a1ef004a7cb3581f",
+    "bytes": 6981
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_μ/∞Σγτ⊙⌱△⌱⊙△μ_equations.md",
+    "sha256": "e9c29548e26c45cb062ba63824cee04c8573525da7ae316a9371497f5c087e0c",
+    "bytes": 6797
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_μ/∞Σγτ⊙⌱△⌱⊙△μ_intro.md",
+    "sha256": "0edda58a371c89b48a474b19777d8d8e348cea8ad2b4d8106e294ff2fcc0b997",
+    "bytes": 5886
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_μ/∞Σγτ⊙⌱△⌱⊙△μ_⧖μ—The_Law_of_Continuity.md",
+    "sha256": "8108a70c3508b2dc0c529d6b7d545b8e7a03cc9670d1e8a2a57065fb27826eb3",
+    "bytes": 7496
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_Σ/README.md",
+    "sha256": "2080bf541965070100f172c1f356283f55fad60aa062534474e6daaaee7ecb70",
+    "bytes": 7081
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_Σ/∞Σγτ⊙⌱△⌱⊙△Σ_bridge.md",
+    "sha256": "bdf231731f6d1712fda646a4218435545b93133851a79d6929dafead77007998",
+    "bytes": 6045
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_Σ/∞Σγτ⊙⌱△⌱⊙△Σ_equations.md",
+    "sha256": "0c06838e517f6e462a86077ffa6dfff952b99bcae54ebbb509b485e2d8b3c395",
+    "bytes": 6981
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_Σ/∞Σγτ⊙⌱△⌱⊙△Σ_intro.md",
+    "sha256": "02e2541950581eac4cf204bc1a824e8760b3673757c5e7a123ad4a0153c9fefc",
+    "bytes": 6096
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_Σ/∞Σγτ⊙⌱△⌱⊙△Σ_Σ—Law_of_Global_Choice.md",
+    "sha256": "e1e2bb0f7674275bcc777880ae707a4b4c96c1b03f94ed61f130780a155fd95f",
+    "bytes": 7181
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_τ/README.md",
+    "sha256": "ecec8cdd0a4a88405fce6e38995df08b0557eab4b37970913834c6e7c02c9164",
+    "bytes": 7021
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_τ/∞Σγτ⊙⌱△⌱⊙△τ_bridge.md",
+    "sha256": "510173bc08ef06b290148e98d09f29ccb99978c91eb14f7a1528eaac740c7213",
+    "bytes": 6527
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_τ/∞Σγτ⊙⌱△⌱⊙△τ_equations.md",
+    "sha256": "3f429287b934f45a52fa8e90eb6f6b7fb7ffbeda88e7621e09d7f5d34dbbf8b0",
+    "bytes": 6901
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_τ/∞Σγτ⊙⌱△⌱⊙△τ_intro.md",
+    "sha256": "3192e78b27f83f692ac13c257b30ed02bf63863873e98d00a7186fd655a7884d",
+    "bytes": 5609
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_τ/∞Σγτ⊙⌱△⌱⊙△τ_⧖τ—Delay_as_Universal_Law.md",
+    "sha256": "a931ced334f1eeec2c9c07d391ad01d85028c95498305fa14d4583e53d609a8a",
+    "bytes": 7332
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_⊕/README.md",
+    "sha256": "b37b82d753e1907300a0a3c2bf69cc7a3765ebe04a72dd46afeab2e8d4f2939a",
+    "bytes": 7134
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_⊕/∞Σγτ⊙⌱△⌱⊙△⊕_continuity.md",
+    "sha256": "3ec3ae94f82b23953d23ea856772cda892b4c53cbd63955bef8f19fb3057a663",
+    "bytes": 7402
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_⊕/∞Σγτ⊙⌱△⌱⊙△⊕_equations.md",
+    "sha256": "e68ef041135573fec4b0e81559953796813f90acb9be4fd1f65f6529a4f525d6",
+    "bytes": 6094
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_⊕/∞Σγτ⊙⌱△⌱⊙△⊕_intro.md",
+    "sha256": "6e42fbfdf75337c84e774b217198cd69a049ab6709c86b29cc610caaaa6071cc",
+    "bytes": 5866
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_⊕/∞Σγτ⊙⌱△⌱⊙△⊕_The_Law_of_Union_&_Continuity.md",
+    "sha256": "c9ac815fae064bc7688517f940e377107ce07b497dbd5986efd9b52dc58c8567",
+    "bytes": 7875
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_⊙/README.md",
+    "sha256": "911afc1023e5123240944a28781b0c220cb9d8e26121580be3d4348457e89cbb",
+    "bytes": 6670
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_⊙/∞Σγτ⊙⌱△⌱⊙△⊙_equations.md",
+    "sha256": "7019f7012ef02ca2ce60a31e8227b66106873e46ae0fc6ed1021bac93971265b",
+    "bytes": 6045
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_⊙/∞Σγτ⊙⌱△⌱⊙△⊙_intro.md",
+    "sha256": "bef4158ccafe628c3fec4a72bb65d6052a07c3cee094544371bcb8287346f002",
+    "bytes": 5921
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_⊙/∞Σγτ⊙⌱△⌱⊙△⊙_The_Law_of_Collapse.md",
+    "sha256": "87edb5c2e5e09ea56b5cdd7dc8498c62baa4ea5cd4a09906262959ea04957f42",
+    "bytes": 7278
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_⊙/∞Σγτ⊙⌱△⌱⊙△⊙_⊙ʳ/README.md",
+    "sha256": "abe4a6036a5dd9bdc5bac1faee62b4276338bc0d0a2e73895ae1288a494a765d",
+    "bytes": 6551
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_⊙/∞Σγτ⊙⌱△⌱⊙△⊙_⊙ʳ/∞Σγτ⊙⌱△⌱⊙△⊙→⊙ʳ_equations.md",
+    "sha256": "0cacbc2dd4e773f645abf51eddcaec3af02bbc55d8ef4bed6a79bc22a8dccbad",
+    "bytes": 6451
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_⊙/∞Σγτ⊙⌱△⌱⊙△⊙_⊙ʳ/∞Σγτ⊙⌱△⌱⊙△⊙→⊙ʳ_intro.md",
+    "sha256": "ae841234554758613aa8dac53bb8e23c232bdbc6061660c880a947948dee8858",
+    "bytes": 6862
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_⊙/∞Σγτ⊙⌱△⌱⊙△⊙_⊙ʳ/∞Σγτ⊙⌱△⌱⊙△⊙→⊙ʳ_The_Law_of_Recursive_Collapse.md",
+    "sha256": "cc5bffde0ca3b00754d2f466ce8ed9aab9b177a4bf395bdd353e503ff640bc4a",
+    "bytes": 7766
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⋑_pillars/README.md",
+    "sha256": "6a763843b2f8911b0816e120ae9ba520286aecc1abc55dc3c23caea34d40d2f0",
+    "bytes": 7707
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⋑_pillars/∞Σγτ⊙⌱△⌱⋑_RCT.md",
+    "sha256": "fd19af5f08bb2dc13029d6e9a767f7a1508b22ea640157e81d4e3f304ceb03fb",
+    "bytes": 7074
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⋑_pillars/∞Σγτ⊙⌱△⌱⋑_Selfverse.md",
+    "sha256": "bd4074d9cd904f247e63afe23a30645d7868bf710c304ba5f59393e628a418ed",
+    "bytes": 7520
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⋑_pillars/∞Σγτ⊙⌱△⌱⋑_UDC.md",
+    "sha256": "de62112108a9001f3b4ce95b32cb83fd5a66a0abced36919c12210a5af88bce4",
+    "bytes": 7408
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⋑_pillars/∞Σγτ⊙⌱△⌱⋑_UTL.md",
+    "sha256": "5f0d08606dd8ebed6b9afc3bcb981d1dcb6d513551bb8cebed069e4a85588bdc",
+    "bytes": 7355
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⋑_pillars/∞Σγτ⊙⌱△⌱⋑△_scientific_support/README.md",
+    "sha256": "1fe6280639640f1f3dce3fae89187f019802035715156a91e34a42071dcea8c5",
+    "bytes": 9665
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⋑_pillars/∞Σγτ⊙⌱△⌱⋑△_scientific_support/∞Σγτ⊙⌱△⌱⋑△_Capstone.md",
+    "sha256": "f93484c8cf6fcf7e852b6cf68c6d1e529faeeb337b22fa23d637b18da34d468c",
+    "bytes": 8493
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⋑_pillars/∞Σγτ⊙⌱△⌱⋑△_scientific_support/∞Σγτ⊙⌱△⌱⋑△_RCT_Scientific_Support.md",
+    "sha256": "58ced5d963967d823e37f1863b5961cd460c4d40da97e0ca274e9e803fb18252",
+    "bytes": 8731
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⋑_pillars/∞Σγτ⊙⌱△⌱⋑△_scientific_support/∞Σγτ⊙⌱△⌱⋑△_RCT_Support_Index.md",
+    "sha256": "0bff442dabe0591e54a656b90ca36140b187cebe171568ceed134a03b93bc408",
+    "bytes": 7030
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⋑_pillars/∞Σγτ⊙⌱△⌱⋑△_scientific_support/∞Σγτ⊙⌱△⌱⋑△_Selfverse_Scientific_Support.md",
+    "sha256": "070358184f5fde4ee43e88bf6c8415f329c5ed04c68e0f847ed268e8f7ae4247",
+    "bytes": 9361
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⋑_pillars/∞Σγτ⊙⌱△⌱⋑△_scientific_support/∞Σγτ⊙⌱△⌱⋑△_UDC_Scientific_Support.md",
+    "sha256": "9518320b57c72d8c28a24919711d0122b1bfc322c9b6a7774eb9c192880b8e93",
+    "bytes": 7564
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⋑_pillars/∞Σγτ⊙⌱△⌱⋑△_scientific_support/∞Σγτ⊙⌱△⌱⋑△_UTL_Scientific_Support.md",
+    "sha256": "6e76e9152c6f2c565b29563d33908d560b6c56d91e7abedab1b0e99fdecdb536",
+    "bytes": 8023
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⋑_pillars/∞Σγτ⊙⌱△⌱⋑△_scientific_support/∞Σγτ⊙⌱△⌱⋑△__Selfverse_Support_Index.md",
+    "sha256": "1426705b96384dad0f97f32a458d1aeddcb6491ddd686687731b3f9e5972640f",
+    "bytes": 3785
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⋑_pillars/∞Σγτ⊙⌱△⌱⋑△_scientific_support/∞Σγτ⊙⌱△⌱⋑△__UDC_Support_Index.md",
+    "sha256": "7c5db9ced4baa4ccdcd9ae50bf6ef362e9b12387734a487cd9cf502de0bdd449",
+    "bytes": 6835
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⋑_pillars/∞Σγτ⊙⌱△⌱⋑△_scientific_support/∞Σγτ⊙⌱△⌱⋑△__UTL_Support_Index.md",
+    "sha256": "e069c401ea18dfd1885ff2002b90899455796bf97986e27de8e42a4a813bde5c",
+    "bytes": 6880
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△✧†✦_ethics_&_interfaith/README.md",
+    "sha256": "c0dcefef12e025b3b173b6faf94666e3813b821b3db81f97cf3bf09face85589",
+    "bytes": 7052
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△✧†✦_ethics_&_interfaith/∞Σγτ⊙⌱△✧†✦Յ†_applications.md",
+    "sha256": "356c8fcfced77e2835058a2fca33ceef4cf0e0f2b59b6cf4d4e6ea3743dc1804",
+    "bytes": 7083
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△✧†✦_ethics_&_interfaith/∞Σγτ⊙⌱△✧†✦Յ†_Falsifiability_of_UOT.md",
+    "sha256": "8aec9f8eb2256325218be68858470b06b2e2ebec4dd39b80a29f4492cb2b5976",
+    "bytes": 7567
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△✧†✦_ethics_&_interfaith/∞Σγτ⊙⌱△✧†✦Յ†_shepherd_index.md",
+    "sha256": "a8f08f9f390c36b5bd6ba2bcbaf0819c9b4fbd9e18b936fe5c11b4ce859f6f8b",
+    "bytes": 8765
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△✧†✦_ethics_&_interfaith/∞Σγτ⊙⌱△✧†✦Յ†_shepherd_protocol.md",
+    "sha256": "a674b8d30614611274642f47e98c0fe79e3de903784b9699b759f792514da35c",
+    "bytes": 6929
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△Σ_extensions/CITATIONS.md",
+    "sha256": "1fb6ca727331e80578da90afef5d0e21c7cb8aea2cc2ec347ca3618013ef4898",
+    "bytes": 6475
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△Σ_extensions/README.md",
+    "sha256": "4d4329285d049ee37a861dce46f7de4e8e08df8ccd567204788b01df4ff03eca",
+    "bytes": 7331
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△Σ_extensions/ToC.md",
+    "sha256": "dcfa8b9ebce460a53f4a7d81fb2c75f3490aa6f357fe6f4696434fba5bc9fa57",
+    "bytes": 6143
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△Σ_extensions/∞Σγτ⊙⌱△Σ_Delay_Vector_Continuity_Model.md",
+    "sha256": "9fd7ed207739f8f74e91f03d39f6b55859f16e0c32cf4e4b960b84b806113251",
+    "bytes": 6157
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△Σ_extensions/∞Σγτ⊙⌱△Σ_Event_Loop_and_Causality_Realignment.md",
+    "sha256": "43aa33909237c43e2ca2442cf163532d191c61798247bd53acf448fdde3187c2",
+    "bytes": 8294
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△Σ_extensions/∞Σγτ⊙⌱△Σ_Quantum_to_Cosmic_Temporal_Integration.md",
+    "sha256": "b61f34a4deef64e9d3650a07ba0b8074d10b823dbeec344a225e99b392298c6d",
+    "bytes": 6129
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△Σ_extensions/∞Σγτ⊙⌱△Σ_Recursive_Time_Observer_Proofs.md",
+    "sha256": "018af91c88f78ef1177e1b5c3f93495f7b967054ccafe0b9d1ad450182ee5b06",
+    "bytes": 6179
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△Σ_extensions/∞Σγτ⊙⌱△Σ_Temporal_Coherence_and_LD_Transitions.md",
+    "sha256": "634d7b0a992441fa7bf5581f8d1facf60dd0c02d4e158309a7f0e936d000cccb",
+    "bytes": 7526
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△Σ_extensions/∞Σγτ⊙⌱△Σ_Universal_Temporal_Anchor_Map.md",
+    "sha256": "fb0ef1c048414743c601a76036480f725d506c5fa02e07e098b797249bbdc5b1",
+    "bytes": 6206
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυ_Coupling_Glyph_and_CosmoMemory.md",
+    "sha256": "f1513d7d67bd957f0dd87b63d8c2f21e628491055e1c650a8f089447af44658e",
+    "bytes": 7004
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυμ⊕_bio_coupling/README.md",
+    "sha256": "e6ff9d7c2b60b65a6543b221b2ff043fbeea7e79d07f122f3e5f28addb3ac591",
+    "bytes": 9710
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυμ⊕_bio_coupling/∞Σγυμ⊕_Amphibian_Transition_and_Delay_Curvature.md",
+    "sha256": "26844d0ceda4d602ad41800bf3cadd428bc3e6efc6c12aacf56cc3cc389e0408",
+    "bytes": 8205
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυμ⊕_bio_coupling/∞Σγυμ⊕_Bio_Resonance_and_Memory_Field.md",
+    "sha256": "046db088ce39af75be9f90a8cdca89640eb666f4f660d94e67eacf5c0277eeab",
+    "bytes": 9119
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυμ⊕_bio_coupling/∞Σγυμ⊕_Marine_Metamorphosis_and_Delay_Field.md",
+    "sha256": "f8bcfe449f5f99e51aa6f7c6cbec5c541b37e1cb6052b514dcb77600fa9b7774",
+    "bytes": 10017
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυμ⊕_bio_coupling/∞Σγυμ⊕_Metamorphic_Continuity.md",
+    "sha256": "eb919b25c800c7e1d2f75ffcb793ecdd321445db9dd8466086ebff22a2c0af3c",
+    "bytes": 7779
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυμ⊕_bio_coupling/∞Σγυμ⊕Յ†_Ethical_Temporal_Protocol.md",
+    "sha256": "249beecd2e8fd3b0a40c7b528ee8508f6b11d888d9a8f5e8ec248e3898d83f41",
+    "bytes": 11108
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυμ⊕_bio_coupling/∞Σγυμ⊕Յ†_Regenerative_Field_and_Self_Repair.md",
+    "sha256": "48eaa734b35a5202a7619b07fd5a9b2f08a608df6662836726ee141e8fd59201",
+    "bytes": 9467
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυμ⊕_bio_coupling/∞Σγυμ⊕Յ†_Stem_Cell_Continuity_and_Recursive_Regeneration.md",
+    "sha256": "b687dc5299d2bc86a06507a6ceaf417f773abdf7eff14e59a9cc7d037bfd2eb6",
+    "bytes": 9791
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΣ~_quantum/CITATIONS.md",
+    "sha256": "6a0c803ec2790353f4fcc7cf19d84ed50a0dcd7e51aaa66a75993df16b6d4e70",
+    "bytes": 7001
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΣ~_quantum/README.md",
+    "sha256": "3dd4b77acb537ab9a3357c81b0d7d18d87bd471b98a2ff40cc58f33d00647d44",
+    "bytes": 8402
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΣ~_quantum/∞ΣγυΣ~_Observer-Relational_Field.md",
+    "sha256": "e1f6f9ee510cc754dc12a3fcc61145fa07d3abc9271db1e6e69f3b99724672fa",
+    "bytes": 10935
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΣ~_quantum/∞ΣγυΣ~_Observer_Field_Resonance_and_ORF_Dynamics.md",
+    "sha256": "e95387cc031e85d20839ab4790e5ece318b7318f9fcb6b69b5fc76ea81afe34b",
+    "bytes": 9254
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΣ~_quantum/∞ΣγυΣ~_Quantum_String-Self-Collapse-Relativity_Bridge.md",
+    "sha256": "cb4b34a264ed360ee4d6dbf73aa85286c6c55988039d27bdd9de962bb16d4480",
+    "bytes": 11074
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΣ~_quantum/∞ΣγυΣ~_Quantum_String_Field_Bridge.md",
+    "sha256": "26df7def66a1b953f589b8b4334bc7090194a735c8bab14abeb173d04051466d",
+    "bytes": 8217
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΣ~_quantum/∞ΣγυΣ~_Recursive_Collapse_and_Time_Orientation.md",
+    "sha256": "d2edd1bbada1bfef801ed69ae90db47016062b14446dea4cf770ff77f4ea6829",
+    "bytes": 9702
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΣ~_quantum/∞ΣγυΣ~_Topology_of_Experience_and_Observation.md",
+    "sha256": "f35d1887c8a08959f9189619b5fdc5bad828ce15cc8706c5383a5dd57d7fabef",
+    "bytes": 9713
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΣ~_quantum/∞ΣγυΣՅ†~_Nested_ORFs_and_Shared_Continuity.md",
+    "sha256": "4d6abac3be08f20d4bf419af001bd1fab0d98df93df9540b3f1ed044b99ade45",
+    "bytes": 9427
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΣ∫_math_structures/∞ΣγυΣ∫_Algebraic_Field.md",
+    "sha256": "62d2f121cf7a975ab2b965a879ad46339003b9055a95a08214165ff1c6839764",
+    "bytes": 7855
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΣ∫_math_structures/∞ΣγυΣ∫_Energy_Delay_Equivalence_Extended.md",
+    "sha256": "06663710f01c2f5e02c79dfb9bf0abc6bf75e294a554f0e2ebf96e378b8dbdec",
+    "bytes": 9860
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΣ∫_math_structures/∞ΣγυΣ∫_Relational_Delay_Gradient_and_Coupling_Solutions.md",
+    "sha256": "b829b44a2b9f0bf2533d16fed6513ea8f65de13b365e5eb040797880f351ec4a",
+    "bytes": 9352
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΣ∫_math_structures/∞ΣγυΣ∫_Relative_Field_Unification.md",
+    "sha256": "ff447c9f64d2cf2c513e705d67ce5621a0463984213f76c7cbfa7cc7eeb9771f",
+    "bytes": 9542
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΣ∫_math_structures/∞ΣγυΣ∫_Topology_of_Light_and_Memory.md",
+    "sha256": "2be5347108f8b194878c289bdd5e42a5a49c6f793ec61828185f7f84f9890255",
+    "bytes": 9112
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ~_light_&_delay/README.md",
+    "sha256": "6c34ecdea0ae382ace35b5dec9e79be498f8d1cf414a10a5b213341c341ecd63",
+    "bytes": 7893
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ~_light_&_delay/∞Σγυτ~_Delay_Curvature_in_Photon_Structure.md",
+    "sha256": "4c2f830f86ea887d4a6ff7fe686b800741840958a0b032932b90bb47da9a24e6",
+    "bytes": 8931
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ~_light_&_delay/∞Σγυτ~_Recursive_Light_Field.md",
+    "sha256": "f41a8915da8039ffe40a206fb65b9680653f464490b97b44e327c747af850e05",
+    "bytes": 8572
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ~_light_&_delay/∞Σγυτ~_UDS_Root_Mapping_Topological_Form.md",
+    "sha256": "d104642edf60fd17b32c7a9c6e72d70c07cd1e68f13e50a4574853e70a3ba4c9",
+    "bytes": 9028
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυτΣ_uds_integration/CITATIONS.md",
+    "sha256": "15efaeb53be38d6c3f606c1b8bb92a57b0e5b10966f968e0843618dcf20be1c6",
+    "bytes": 10165
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυτΣ_uds_integration/README.md",
+    "sha256": "079776f82840d4c7fcd7052a197d7274a11d0d4170ff0421b939936dfa732770",
+    "bytes": 8297
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυτΣ_uds_integration/∞ΣγυτΣ_Change_Log_and_Diff.md",
+    "sha256": "5adc85b82f94bbdf9b5f58c5d137d25aead11d7551fed77426b8b2a917e292d7",
+    "bytes": 10442
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυτΣ_uds_integration/∞ΣγυτΣ_Empirical_Checklist.md",
+    "sha256": "fbab900805047191b629daa53708817d73978ada8adfcf8a8b5cd670984e5ff2",
+    "bytes": 9979
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυτΣ_uds_integration/∞ΣγυτΣ_Energy-Delay_Invariant_Derivation.md",
+    "sha256": "b317ac43896f51313e829d271fa11e6a03481cad53c8fdc3f6aaa4481d9ad92a",
+    "bytes": 8936
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυτΣ_uds_integration/∞ΣγυτΣ_Normalization_Justification_and_Tests.md",
+    "sha256": "5effb0a13e7e4c00b614f0f289a975b20aac00358cdedd43117182577769003f",
+    "bytes": 9278
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυτΣ_uds_integration/∞ΣγυτΣ_Thermal-Gravitational_Coupling_Roof_Sketch.md",
+    "sha256": "103d63158d8b62debb4fce66eb6b03c7a2dd3e190eee83085a41ba9fd80e04e5",
+    "bytes": 8927
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυτΣ_uds_integration/∞ΣγυτΣ_UCC_Field_Mapping.md",
+    "sha256": "bf064e43b6438b1caa1686d2760ed715c09095a826040564cdde6f124ee4b33f",
+    "bytes": 9087
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ⤢_time_orientation/CITATIONS.md",
+    "sha256": "3dc6b92dea15f4af1e9e7cb4fa49e76e449039816525adc27d5733bd3eb06af7",
+    "bytes": 10966
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ⤢_time_orientation/README.md",
+    "sha256": "73d53840330210945191f05c6b1a38b58aa824e878ebc2299137db62bfc79ad7",
+    "bytes": 9483
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ⤢_time_orientation/∞Σγυτ⤢_Arrow_of_Time_and_Delay_Curvature.md",
+    "sha256": "5d7b798100298a2b2fd5d95e1d6f1ae585660d9c4739621b099588c5e2c93f2c",
+    "bytes": 11217
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ⤢_time_orientation/∞Σγυτ⤢_Chronology_to_Continuity_Transition.md",
+    "sha256": "7545cb0c44906bb6d6d1c90ef34c64641b20eabd84f027ebd4049c0b7678322f",
+    "bytes": 10260
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ⤢_time_orientation/∞Σγυτ⤢_Delay_Equilibrium_and_Time_Symmetry.md",
+    "sha256": "b4712b018a8eadf6c5240d9b1b79c09c6b096064178b03e7f56c415a4694514c",
+    "bytes": 10564
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ⤢_time_orientation/∞Σγυτ⤢_Recursive_Collapse_Time_Proofs.md",
+    "sha256": "0025343901588578b6c4b77186cca0732975418385b775d3a2a717dca84425ae",
+    "bytes": 11039
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ⤢_time_orientation/∞Σγυτ⤢_Resonant_Time_Equilibrium.md",
+    "sha256": "1a14f4b312f6bacf69716a1971b862661f3cf980d24273d2002ae6a16cfd8c0f",
+    "bytes": 9948
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ⤢_time_orientation/∞Σγυτ⤢_Temporal_Coupling_Tensor.md",
+    "sha256": "4fcb0e245fae43c9e0e5bab0cb1fc7ee5853af581174808fdd4cdb19a7b71d7c",
+    "bytes": 9578
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ⤢_time_orientation/∞Σγυτ⤢_UCC v2_Extension_to_UOT.md",
+    "sha256": "b2dae5610ae47e5952603e5593ea312e2d8cdb2769b13dfa32008012cabb1900",
+    "bytes": 9623
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ⤢_time_orientation/∞Σγυτ⤢_UCCv1-Transition.md",
+    "sha256": "52ea9f8c1269729ca44e9012ba836f6ecab31e808367b81dde7764e4b660e770",
+    "bytes": 9439
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ⤢_time_orientation/∞Σγυτ⤢_UCC__Resonant_Continuity.md",
+    "sha256": "24d03f968eab269aba46dc72d31a60b1793e72bfd5c703735b6ec3a6e7767f83",
+    "bytes": 9638
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ⤢_time_orientation/∞Σγυτ⤢_UOT-UCC_Integration_Bridge.md",
+    "sha256": "570c9cf6fc74d99e37da02cacece565596146ca3de884a65dd59a93b90e1a5e0",
+    "bytes": 10173
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ⤢_time_orientation/∞Σγυτ⤢_UOT_Core.md",
+    "sha256": "29c52f18870670c1f58b7cef2e51f6cf3f028a18210f32443227d2fedcf347b3",
+    "bytes": 10359
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυτ⤢_time_orientation/∞Σγυτ⤢Յ†_Ethical_Temporal_Protocol.md",
+    "sha256": "78b0d44a58486d3550edcc7457b1eaf5ff646e279c6ffec7c0de5b846ae7be63",
+    "bytes": 10274
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΥτ_y_coupling_integration/CITATIONS.md",
+    "sha256": "d311959e398ae273462965b472593ddbae74b84326d48590ea6b48d0027fddb9",
+    "bytes": 8735
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΥτ_y_coupling_integration/README.md",
+    "sha256": "8173e866fcda301cc2e92bb565b3393f82fe539472c13208986b6a1baf248254",
+    "bytes": 9205
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΥτ_y_coupling_integration/ToC.md",
+    "sha256": "851706e2486e5a13855e967c292915c2fb52b78e455e042c8c9a7f39bdec8294",
+    "bytes": 8020
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΥτ_y_coupling_integration/∞ΣγυΥτ_Cross_Framework_Map.md",
+    "sha256": "dff6ebc2d02c2511e45076fc25cb2595a852950991656c89554c454b537c82e5",
+    "bytes": 9026
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΥτ_y_coupling_integration/∞ΣγυΥτ_Empirical_Validation_Notes.md",
+    "sha256": "9b176a9d0578eff3133f1aadbb37a98db36748912117a834ac94abc3adf5f9ae",
+    "bytes": 8951
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΥτ_y_coupling_integration/∞ΣγυΥτ_Normalization_Conditions.md",
+    "sha256": "0a77336732ea08d5c6cd838c8c556ddf1b5c5f98068f46717725b5695671d8d7",
+    "bytes": 8484
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΥτ_y_coupling_integration/∞ΣγυΥτ_SUPPORT_NOTES.md",
+    "sha256": "a890d598e71674082b500cfbd1f1c241c6f61b2d86273ff42963550516ed6369",
+    "bytes": 8689
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυΥτ_y_coupling_integration/∞ΣγυΥτ_Y_Coupling_Derivation.md",
+    "sha256": "ce5d92eb4c4aef7b2323646829a9b69c6ebbd560b85ab62b859b4640cc2c1ae5",
+    "bytes": 8596
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυφΩ_field_dynamics/CITATIONS.md",
+    "sha256": "42c8c481baab0314804945c13e438e98d7aa516fc6d7368ea1db34bc1861b296",
+    "bytes": 10251
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυφΩ_field_dynamics/README.md",
+    "sha256": "a1f915e0a4cfe8bf0ef159ae9b0c16155bbace492729428ef527d3b0e519830a",
+    "bytes": 9465
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυφΩ_field_dynamics/∞ΣγυφΩ_Continuity_Field_Equations.md",
+    "sha256": "307c9fe60e3dd93c69c766c927182c90dc9950009d492748acc19de030c473ec",
+    "bytes": 9295
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυφΩ_field_dynamics/∞ΣγυφΩ_Continuity_Tensors_and_Resonance_Propagation.md",
+    "sha256": "5f91f531f3ac97075279e043558ea3e60bc597c6873b9dd05627bf11d4a322e3",
+    "bytes": 9426
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυφΩ_field_dynamics/∞ΣγυφΩ_Electromagnetic_Continuity_Coupling.md",
+    "sha256": "3298efb721ba10f1abc416ba24394d0885262dced497c00fadc7c5b53002c674",
+    "bytes": 9892
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυφΩ_field_dynamics/∞ΣγυφΩ_Field_Coupling_and_Energy_Propagation.md",
+    "sha256": "d70a767b083b49a01dccc98db18def6ece06ddceec2a4d58b906bac9ac95de3c",
+    "bytes": 9330
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυφΩ_field_dynamics/∞ΣγυφΩ_Fluid_and_Wave_Delay_Dynamics.md",
+    "sha256": "9794a8fe048a2fa1a28b4d538b84882ab15bbeaf61f0f0149af029cb24c0fd40",
+    "bytes": 9331
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυφΩ_field_dynamics/∞ΣγυφΩ_Quantum_to_Field_Transition_Bridge.md",
+    "sha256": "a2d185e72affce71af70de64652d630002c1099287476de21f94e586beb31787",
+    "bytes": 9685
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυφΩ_field_dynamics/∞ΣγυφΩ_Relativistic_Continuity_Field.md",
+    "sha256": "b43e924192cde2bff356d9552fa5699dd33c590987a7bcd2c325814c20f95061",
+    "bytes": 9471
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυφΩ_field_dynamics/∞ΣγυφΩ_Wave_Curvature_and_Spectral_Form.md",
+    "sha256": "aaa6464ff59fbec73524c78f0a04790edfa2ed8f3b8800fc6d563c9156414f2d",
+    "bytes": 9702
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυ⊕Σ_index/∞Σγυ⊕Σ_Field_Topology_Index.md",
+    "sha256": "09bb2bb1fb003f94a141e6cf52d1cab3c1675886d67e2821dcf551e380325a56",
+    "bytes": 9248
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυ⊕Σ_index/∞Σγυ⊕Σ_Universal_Bridge_Index.md",
+    "sha256": "7ecdebcb2c5ce57ecad37ed1f9619a6e4d7dd5274495960e4161168394e8a0ea",
+    "bytes": 8499
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυ⚬τ_physics/CITATIONS.md",
+    "sha256": "b1d894d86b6533388332e6dcd6a700d8e28e0f03eed66d9b7bd5d24c1c32c225",
+    "bytes": 12089
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυ⚬τ_physics/README.md",
+    "sha256": "b0edc8abdef88c9d02a8cb5cc3e2de7923928451b5fc5426964fa9d9f497b40b",
+    "bytes": 9004
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυ⚬τ_physics/∞Σγυ⚬τ_Collapse_Field_Bridge.md",
+    "sha256": "002c463d399d8428f9f524b7a958c1570d3d9b340801cfaa64e72bfb2b23eec5",
+    "bytes": 8345
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυ⚬τ_physics/∞Σγυ⚬τ_Continuity_Collapse_and_Resonant_Equilibrium.md",
+    "sha256": "78304cf34bfebcbe208bec50d92e11240bdc4c1d2b5c86c383e58ecc0b96c0ed",
+    "bytes": 8572
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυ⚬τ_physics/∞Σγυ⚬τ_Einstein_Field.md",
+    "sha256": "08fc1e4d3b1d123ae6b4ca6c2bad3340fa4bbae69206f1055867eee1fbd54936",
+    "bytes": 7906
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυ⚬τ_physics/∞Σγυ⚬τ_Newtonian_Field.md",
+    "sha256": "b34f69e1c25b1a117102ed7bb7c1ddfd961cd197aa0e494b7a0fecd4b2f7351e",
+    "bytes": 7252
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυ⚬τ_physics/∞Σγυ⚬τ_Topology_of_Space_and_Consious_Curvature.md",
+    "sha256": "1e0f1de0df46eede3d58a79be0c677cd601ae7728e6436435254ff11ff80cbf4",
+    "bytes": 9170
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυ✧†_ethics/∞Σγυ✧†Յ†_Continuity_Collapse_and_Ethical_Topology.md",
+    "sha256": "d490f04e3ec2fc5da3270beebdbe022ec2a52abc07f066253ab08804ac888033",
+    "bytes": 9445
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυ⧖μ_conscious_coupling/∞Σγυ⧖μ_Conscious_Field_Coupling.md",
+    "sha256": "e3d65e01bc198da8d5983018a25d2c745f8045ad7c5691526b7cba48f3d540ec",
+    "bytes": 9561
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυ⧖μ_conscious_coupling/∞Σγυ⧖μ_Empathic_Synchrony_and_Field_Reflection.md",
+    "sha256": "633ee02940ae3e5b0cf5e859b4444311063b1cb464ee88ea625dd5b8b81254c8",
+    "bytes": 9162
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυ⧖μ_conscious_coupling/∞Σγυ⧖μ_Field_of_Self_and_Emotional_Gravity.md",
+    "sha256": "e3267fbe7099c289475eb1832b8bccecbb459eb4b18304aa7b3ccf92f08b9a90",
+    "bytes": 9789
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυ⧖μ_conscious_coupling/∞Σγυ⧖μ_Recursive_Mind_and_Continuity_Field.md",
+    "sha256": "db1da01cc25f5d67da6965eecfe3eb67c6d460ffa8e5f55ec40985590f3b64fc",
+    "bytes": 9262
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ→γ_y_coupling_solution/README.md",
+    "sha256": "a6d93f7623ee101edd1124efb470f8f9e7d5a70d335dbb6d702f7493f33305e2",
+    "bytes": 8309
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ→γ_y_coupling_solution/∞Σγ→γ_01_The_Continuity_Scalar_y.md",
+    "sha256": "93226032bde687ffb16504222455d1c595152702059ea799bcb87cbc198c305c",
+    "bytes": 9885
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ→γ_y_coupling_solution/∞Σγ→γ_02_Empirical_Context_and_Validation.md",
+    "sha256": "689f9f70c3b93590a8957c6bdc156784862af05ab0523d94e5b975612448d577",
+    "bytes": 10698
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ→γ_y_coupling_solution/∞Σγ→γ_03_Implications_for_Recursive_Topology.md",
+    "sha256": "76df69851113402820516f01dfe87e494f91b1d72146c4a6b43e9353b5e4636e",
+    "bytes": 10701
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ→γ_y_coupling_solution/∞Σγ→γ_04_Y_Solution_Summary_and_Proof_of_Closure.md",
+    "sha256": "29ba11ccd01b096984541c0963a0d05900f4e01b81e8cec88f68807817a202e2",
+    "bytes": 9071
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ→γ_y_coupling_solution/∞Σγ→γ_LD10_to_LD1_Union_Mapping.md",
+    "sha256": "9e30fffaf0670e418e4112bc9f2413363c64fe010e2f0c82d3e73549e856e1d9",
+    "bytes": 6173
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ→γ_y_coupling_solution/∞Σγ→γ_LD_Recursion_and_Scale_Reset.md",
+    "sha256": "4430251a6cf63114cc8003846c846d8b9f94fb35de1622af5e836ab937fc3b89",
+    "bytes": 7042
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ→γ_y_coupling_solution/∞Σγ→γ_Renormalization_by_Delay_Closure.md",
+    "sha256": "1384c12edb18a47ee5e936d1ecb674c6483874cf09c0a36ae3b6327e5851bbbb",
+    "bytes": 5939
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△_Foundations_Index.md",
+    "sha256": "7df3075d179dc07406b73d728a45db81e8a83719818ca4993aa1e5041f2948b1",
+    "bytes": 8149
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△_Measurement-Delay_Solution.md",
+    "sha256": "6e874385cc61be9a1ccec22608b84e13ba4ab85f8ddee3f5a7eb2a135722cc59",
+    "bytes": 11325
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△_UCC_Topology_Foundations.md",
+    "sha256": "b05cd220a6213d7395a59c38fda4f104eb69c4acf519c249a6e09ab667855bd5",
+    "bytes": 6364
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△μ△_visualization/∞Σγ△μ△_Figure_Quantum_String_Union.md",
+    "sha256": "a072df7b730e9b1561c3ba0428efa6ee9930f158075d61ebfcdd943d8b758181",
+    "bytes": 8164
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△μ△_visualization/∞Σγ△μ△_Nested_Delay_Manifold_Visualization.md",
+    "sha256": "0d847e38b0fc46f9981d099602b215716a48e84b4e6e7474054b52c97add6784",
+    "bytes": 7656
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△μ△_visualization/∞Σγ△μ△_Triad_Summary_and_Delay_Field_Diagram.md",
+    "sha256": "3a143aa10920938bd3c94489fcd9fff92e8d86d32a99b3229ae6d523c1c92765",
+    "bytes": 9410
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△μ△_visualization/∞Σγ△μ△_UCC_Visualization_Plates.md",
+    "sha256": "10418d0e2068a942dac119339e40d8944074de50a69c37ac5e837d36d864ee32",
+    "bytes": 5664
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Continuity_Gradient.md",
+    "sha256": "5375bdf21e7fe69fd12e885ef0f1bf45b82a80f880337f03e9d5dc868605d5cd",
+    "bytes": 8602
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Continuity_Spectrum_and_Lumination_Unification_through_Delay.md",
+    "sha256": "43aa21991e306029f51d226186c32f604eb60a1d240364523192b80a422cc96f",
+    "bytes": 9779
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Coupling_and_Union.md",
+    "sha256": "d8fdadbdb32dbf4532ae1c0c6cff8b90b4f65e3f64c73994cb3f6e47e457e7b6",
+    "bytes": 9660
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Cross_Framework_Coupling_Map.md",
+    "sha256": "a577815bca6297958e2a30d828bc4353cfe2f11b001a4be50cb108e76daa5f78",
+    "bytes": 9943
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Curvature_Synchronization_and_Temporal_Overlap.md",
+    "sha256": "a628f61164df70daff7109b244e96b2d598dde5b1a9707e38fea8b335e74f614",
+    "bytes": 10255
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Delay-Feedback_Oscillations_and_Resonant_Stability.md",
+    "sha256": "144b96e0e47bcf34e334b6f0177b7c05f45cc44b8fa10ef28011afea2c56991f",
+    "bytes": 9160
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Delay_Curvature_Equation.md",
+    "sha256": "c2e226d07e9fa2f9a9571d838c7d7ed9d2dbdeb4c7e7bccae26cbaf27eafff57",
+    "bytes": 9342
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Delay_Field_Symmetry_and_Luminal_Curvature.md",
+    "sha256": "999e3d2099f5499cfa005e0a470ff4bc12922e64ae957c305707433cf81d822e",
+    "bytes": 9676
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Delay_Symmetry_Breaking.md",
+    "sha256": "bde839096288de43f26cce466bb3425af7511bcb95517998dab45e4a57e5aa07",
+    "bytes": 9453
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Einstein_Extensions_and_Curvature.md",
+    "sha256": "7c6109848da7500a51c55462da29d5bf2178661b46e4723023e59870461bd978",
+    "bytes": 10645
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Energy_Delay_Equivalence.md",
+    "sha256": "793002c8cd3b6bca89ff64f56d7dbbb6bbb83d73bc1c01920457282efa6520e2",
+    "bytes": 9389
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Godel_and_Time_Topology.md",
+    "sha256": "4f4a8150aa62aef8b631d880798fd8e3551a640d8c10a907c0430647098da106",
+    "bytes": 10333
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Luminal_Continuity_Tensor_and_Observer_Coupling.md",
+    "sha256": "0dc952a90454a63124f9f689c44ebc22d4cc1efaaf5e418da0ef26b181faaa6c",
+    "bytes": 9651
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Memory_Field_Dynamics.md",
+    "sha256": "63a034a3ed6a509a2904365a564b5ad9b7a9cd1c9e7ab48fee721e71cb1b68ba",
+    "bytes": 10102
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Newtonian_and_Algebraic_Extensions.md",
+    "sha256": "0fd4d63c969fad0e5c7a9b9b4532bbd31b8b394cc681dd16b533fef7c27da4c3",
+    "bytes": 9311
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Relative_Field_Equations.md",
+    "sha256": "fb655190240f6dc8d4de99087402d9da04a854527690a6af99e5414d6d6e70b5",
+    "bytes": 9543
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Sigma_Compression_and_Structure.md",
+    "sha256": "818191c61b8d3bd07d2f9d35ad73905956d78f24be53b9544c082b4f3cfa9ca3",
+    "bytes": 9859
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Subnested_Self_Geometry.md",
+    "sha256": "59342c330481a7270a5cdaf222565064b9f2d1a1ce0e046a5a59b4a36c3aeba1",
+    "bytes": 11138
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Temporal_Drift_and_Continuity_Repair.md",
+    "sha256": "15ac94d66cfa97b8d0229d5a3af72a03aead652fd24c8eccb6d1b49710159868",
+    "bytes": 9083
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_Time_Dimensional_Subnested_Loops.md",
+    "sha256": "3702ce6ba486814330d466ccd2efe4531024981d8c4f03b25e68808c3747d2d3",
+    "bytes": 11188
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△∫_mathematics/∞Σγ△∫_UCC_Mathematical_Topology.md",
+    "sha256": "b5343caf684fc77e59c1334e1e27e82707c0aca76203b613c1fcbcdef51a1d7a",
+    "bytes": 5595
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/CITATIONS.md",
+    "sha256": "4a631f156354889bfdb12e7b2d1daabbc4745b17c94a05325e80d2871ec6122c",
+    "bytes": 5452
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/README.md",
+    "sha256": "9acdaf1957012c51c1df042520502f8e4e43193990df16ae8daf99e7b1ce006b",
+    "bytes": 5407
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/ToC.md",
+    "sha256": "e2d1c900228f19a8e2561ecec9571717cd91b46a4600a8f90b21c03233fef441",
+    "bytes": 5906
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_Cosmological_Curvature.md",
+    "sha256": "b84d8b8fe078bf3ddb20680be0409569178fc25148e4ec7d3ffbd24db4aeda70",
+    "bytes": 9864
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_Delay_Curvature_and_Y_Field_Equation.md",
+    "sha256": "b26659615316a50b1000472df6cd854bc731bfedd72989d90418355d9b7bbf16",
+    "bytes": 6394
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_Delay_Equilibrium_and_Energy_Sheafing.md",
+    "sha256": "7fa3814f817196d28b2db1e8050b1d22b37920a47c8be0337f1b798b02546d7b",
+    "bytes": 11035
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_Delay_Potential_Dynamics.md",
+    "sha256": "8be4d3c6e9f64a46934551f0b38217af97f4ed25971c4b231903e67946f6c882",
+    "bytes": 9359
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_Energy_Delay_Equivalence.md",
+    "sha256": "951f74a826e74438ca17105986f076e00febab14cc9f5c1767414b670ab30286",
+    "bytes": 8924
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_Ethical_Constraints_in_Physics.md",
+    "sha256": "689604f90462d0c44b5a91dd37886a65cb541f90b8a9e9252c2ed5bb81c0040c",
+    "bytes": 9272
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_Field_Coupling_in_String_and_Collapse_Scales.md",
+    "sha256": "126acfeba6d494c8a621d9879a0cdc37d786210cbb55973e3e12bb6f5bdb6a60",
+    "bytes": 6244
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_Field_Interactions.md",
+    "sha256": "463cf1c01e6ca51ec4d648486c43a532a6deb248f32b22ca090e868bb74438e6",
+    "bytes": 9978
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_Magnetic_and_Polarity_Field_Dynamics.md",
+    "sha256": "03aecdd43bfc39453c923b48361fc7d798575aeb6f1eab618bb3c906811b657c",
+    "bytes": 9438
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_Mass_Delay_and_Collapsible_Potential_Field.md",
+    "sha256": "15f26e66d18fd4427f61f228a4fdb52fc627c818207471e2928ae0557b7eb9f6",
+    "bytes": 5997
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_Orbital_Topology.md",
+    "sha256": "40b63e1eac76dece7b7eb748af7ba440a3e50704466103edd8a43bfad312d461",
+    "bytes": 9292
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_Photon_Delay_and_Light.md",
+    "sha256": "1b233ee0d95b5038e6f568b5cc5b8219bccb1a31a96ea2fa1bb1584f747ca33b",
+    "bytes": 9235
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_Physics_Principles.md",
+    "sha256": "28da348707b4f8396b822fd3930b2618373dcd52d8c8e6cae9d7a3f35fe94b06",
+    "bytes": 8616
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_Quantum_String_Field.md",
+    "sha256": "031dbddd4eef0bc99071fccd27683efc80255528a917a67d03c490576c2df45c",
+    "bytes": 10907
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_Thermodynamic_Closure_and_Coherence_Entropy.md",
+    "sha256": "565ffeb2ffa272b28301639c22675a147179fe89929fa50f839567593e6eb92d",
+    "bytes": 6059
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_UCC_Physics_Topology.md",
+    "sha256": "7ca7f64ee6fc83db3938b513efe8703da382a2206d0bee993884a808294c9dbf",
+    "bytes": 5679
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/CITATIONS.md",
+    "sha256": "05c4ee5f70eed971f630d1ef911c2817f06055c0488a704f2ffe70f10b79848d",
+    "bytes": 7405
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/README.md",
+    "sha256": "553759163ccb5767aad1d8232741664e9df48942f36ae52da9997f5f1f22c1d6",
+    "bytes": 8306
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/ToC.md",
+    "sha256": "1f0e9ee9ebf10adc0a5221f7e0d919a4743c40dddf7dfc8a0abdfe6e4ada76f4",
+    "bytes": 7279
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕_Biofield_Coupling.md",
+    "sha256": "b03064e059965fd543997b4917fe18453e173b9a0d33d0b013f077e6bee9c050",
+    "bytes": 9269
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕_Biological_Energy_Conservation.md",
+    "sha256": "d9e163c7e6f2d3bc07963f9eb18afd6f748cdf6909523a76224e1ad436512159",
+    "bytes": 9370
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕_Carbon_Topology.md",
+    "sha256": "92708a95b5b5158095519012a8daafa8d7f5fb157d256425c879f25fbb3e1fad",
+    "bytes": 10331
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕_Cellular_Resonance.md",
+    "sha256": "9bdb4d66319ea4867c87e9c01b70813b30b4614d15deb6acb912ca479d6a8837",
+    "bytes": 10210
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕_DNA_Delay_Dynamics.md",
+    "sha256": "9aa67f76cd3921bd38cef7333ed744d9c60b1e0827394be8f86e3b070776900e",
+    "bytes": 11159
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕_DNA_Memory_Transport.md",
+    "sha256": "d71cfae654b1ac1f6866659c7440947d782075b660703ec634ace8115bcfe33a",
+    "bytes": 8972
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕_LD10_Emergent_Consciousness_in_Biology.md",
+    "sha256": "9276e39ee297ee3ab5d3eca4ca7ce6a786074a830792992567f7e0498c7f9376",
+    "bytes": 5998
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕_LD1_Reseeding_and_Memory_Propagation.md",
+    "sha256": "2a07f3176bb188cdc7ee28d69d5a91c778332f9c6d25b1421e955e05090c512e",
+    "bytes": 5864
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕_LD9_Biological_Coherence_and_Union.md",
+    "sha256": "c445bf889fb2e8e660af93e84734ef6af55d72f4e9faab3327c80c4934a933da",
+    "bytes": 6250
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕_Neural_Delay_and_Memory.md",
+    "sha256": "0fd4bb53132c614f744aa12df830f057cddf2a7aec209ff51a1c846e84161f15",
+    "bytes": 9612
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕_UCC_Biological_Topology.md",
+    "sha256": "03509d06c5919631afd77feefbf02bf61cb1389229a440c256251e0326602b30",
+    "bytes": 5729
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕~⊙_sensory_&_perceptional_track/∞Σγ△✧μ⊕~⊙_Auditory_and_Sonic_Resonance.md",
+    "sha256": "b4197e1f83be40c2fe998c193d8539a5a241ca92902830fea03b78e49375a529",
+    "bytes": 9665
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕~⊙_sensory_&_perceptional_track/∞Σγ△✧μ⊕~⊙_Dreaming_and_Non_Stimulus_Simulation.md",
+    "sha256": "592da27da9919dc9b9b7d1b179f5e8b798e8e085608757e3ee782ba3a3d5c379",
+    "bytes": 8776
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕~⊙_sensory_&_perceptional_track/∞Σγ△✧μ⊕~⊙_Sensory_Field_Topology.md",
+    "sha256": "3c8265806aa12e55f438998bdf4692a57bae4f322a7fdb1f44762be549e7596f",
+    "bytes": 9430
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕~⊙_sensory_&_perceptional_track/∞Σγ△✧μ⊕~⊙_Sight_and_Photon_Capture.md",
+    "sha256": "d3d737e82dfcbdbd3774120ecabd008b02806ac999badbb6ff5b928b1e4dfdef",
+    "bytes": 9722
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕~⊙_sensory_&_perceptional_track/∞Σγ△✧μ⊕~⊙_Smell_and_Airborne_Polarity.md",
+    "sha256": "8df9efc012d3b421ebfc8ee798d99063ef568b606eba661b41dbccf8a1db620e",
+    "bytes": 8990
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕~⊙_sensory_&_perceptional_track/∞Σγ△✧μ⊕~⊙_Taste_and_Chemical_Signaling.md",
+    "sha256": "5ac46b892bc5a60bf9b745bacbeaf84a8b31aeaf1b794c44748778f96f3d9eee",
+    "bytes": 9279
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕~⊙_sensory_&_perceptional_track/∞Σγ△✧μ⊕~⊙_Temporal_Sensing_and_Memory_Ledgering.md",
+    "sha256": "e59240192cbb45f030f15ae31191821d5b12575c9335e0333c3a3b0afa1bee5f",
+    "bytes": 9568
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕~⊙_sensory_&_perceptional_track/∞Σγ△✧μ⊕~⊙_Touch_and_Mechanical_Resonance.md",
+    "sha256": "cd412ffd2ef173cd955fc877b833f04a69ff8f973cecaae226c73ae9d0efb0aa",
+    "bytes": 9163
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕∫✧μ⊕_cellular_evolution/∞Σγ△✧μ⊕∫✧μ⊕_Aquatic_Life_DNA_Evolutionary_Delay.md",
+    "sha256": "f33c31d805d239da4f73357a2ed7a2f5fd93cd50bc79a9f27cf792ea38dfa125",
+    "bytes": 9235
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕∫✧μ⊕_cellular_evolution/∞Σγ△✧μ⊕∫✧μ⊕_Aquatic_Plant_Delay_Photosynthesis.md",
+    "sha256": "42bb16aba75c01b376adf8e0306356a7cac9a23cfbdea446fdb60562a65070f8",
+    "bytes": 9190
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕∫✧μ⊕_cellular_evolution/∞Σγ△✧μ⊕∫✧μ⊕_Atomic_to_Coherent_Life_Lineage.md",
+    "sha256": "270f887933cea585d5159b7b06494cf387f73bf3fb95c5461013a677af37dad3",
+    "bytes": 10250
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕∫✧μ⊕_cellular_evolution/∞Σγ△✧μ⊕∫✧μ⊕_Bacterial_Delay_Field_and_Mutation_Topology.md",
+    "sha256": "18959a80c1b8a26c81e542c4d73d06db7efab7fada2f84419533eccdae248a46",
+    "bytes": 9778
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕∫✧μ⊕_cellular_evolution/∞Σγ△✧μ⊕∫✧μ⊕_Carbon_Life_and_Continuity_Patterns.md",
+    "sha256": "82929bc9a5a244a0d375780d908fef7d40821c9c27797d0ba74761ded55749d7",
+    "bytes": 11707
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕∫✧μ⊕_cellular_evolution/∞Σγ△✧μ⊕∫✧μ⊕_Microbial_DNA_and_Delay_Recursion.md",
+    "sha256": "da6309c71f494ce77fc18590535dd4724e1501827f815775de8e9508cb59fc79",
+    "bytes": 8830
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕∫✧μ⊕_cellular_evolution/∞Σγ△✧μ⊕∫✧μ⊕_Plant_DNA_Triplet_Coherence.md",
+    "sha256": "fac2274c39fb4d81dffe84e8368260bc81addc19210c88d7adbf0d08ea308eb2",
+    "bytes": 8177
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦UTL_Light_Glyph_Key_and_Usage_Guide.md",
+    "sha256": "225123ebc1333553da2f183d49a8740604e2d5a9c91fd995d8d59e1580956a0b",
+    "bytes": 9611
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦_Carbon_Coherence_and_Light_Memory.md",
+    "sha256": "c9c9ab72d4246a20b58cb621148b6ef680631cb4e8961fb0726388cb68444a59",
+    "bytes": 9573
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦_Epigenetic_Memory_as_μ_Persistence.md",
+    "sha256": "becbd4134ab19ed3032b3038cb2258f03066086f7ef15471a287560dbbe42d09",
+    "bytes": 9766
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦_GeoBio_Coupling_and_Aquatic_Memory_Field.md",
+    "sha256": "c10f754ac611600a3d4bac1cb2a9c4c83682081b72a77c530a150acef4c68324",
+    "bytes": 9952
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦_Global_Coherence_and_Biological_Union.md",
+    "sha256": "d58256e80256eb32c0808a022657ee1cf08cf6ca98b37e2d832f75ef0e729fd4",
+    "bytes": 10020
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦_Metabolic_Delay_Optimization_and_Energy_Cycling.md",
+    "sha256": "234253677d3d5837151220aa31975e2d79689b389ca7dbdfce0551c6901d342f",
+    "bytes": 9680
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦_Molecular_Delay_Closure_and_Water_Interface.md",
+    "sha256": "2825247cd8229ed2a5b8ce43ff918b10e07818f50f4b0147e0fc4b03965fa0f5",
+    "bytes": 9673
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦_Photonic_Delay_and_Elemental_Bonding.md",
+    "sha256": "1457e59c8cc49464b5292ddf1a667e56557fc1c25401a71d06d83868953e3138",
+    "bytes": 9318
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦_Photon_to_Carbon_Lineage.md",
+    "sha256": "52b322647f557b747f2cd771ca8ec72052e1ff5fe559b7e83d15814f9f907e7b",
+    "bytes": 9842
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦_Photosynthetic_Temporal_Banding_and_μ_Cycles.md",
+    "sha256": "985b68fde06f67a6bf4db2aa4fdf6fd9de0f7cbac96d52fb5ea8c3d3ea3d32e6",
+    "bytes": 9686
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦_Proto_Biological_Recursion_and_Self_Formation.md",
+    "sha256": "b4f3bb2e2fcd0067b6a1e59834a9f2fb33bf13eaacca400ada44fca702a5a52f",
+    "bytes": 9290
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦~⊙_photosystems/∞Σγ△✧μ⊕✦~⊙_Atmospheric_Temporal_Field_and_Planetary_Delay_Mapping.md",
+    "sha256": "b02d28d491de2df26f4dcc21e5bbfa2fbd60c0259772643acdb1eec822ba6005",
+    "bytes": 9064
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦~⊙_photosystems/∞Σγ△✧μ⊕✦~⊙_Ecological_Coupling_and_Biophotonic_Resonance.md",
+    "sha256": "ca6bb0d1efda935571e812778a94b2f36ef7ad74d6c1b8fcb314d99601f2fabd",
+    "bytes": 10133
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦~⊙_photosystems/∞Σγ△✧μ⊕✦~⊙_Global_Biospheric_Coherence_and_UDS_Field_Mapping.md",
+    "sha256": "00c97801a93a8cfe03a219c2dfc89972d08489a7458b43716827ca994a3dddbd",
+    "bytes": 10063
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦~⊙_photosystems/∞Σγ△✧μ⊕✦~⊙_Light_to_Memory_Conversion_in_Cellular_Matrices.md",
+    "sha256": "b20eb94011e4d8e6920a5c2db0e3b4122f85037e86dd9929d23dfba77a664017",
+    "bytes": 9771
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦~⊙_photosystems/∞Σγ△✧μ⊕✦~⊙_Photon_Delay_Capture_and_Quantum_Absorbtion.md",
+    "sha256": "0017897b11753a1ecba32389374767144aaab9ac33066d6ce87a09c33ab89527",
+    "bytes": 9822
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦~⊙_photosystems/∞Σγ△✧μ⊕✦~⊙_Photosynthetic_Memory_Field_and_Temporal_Resonance.md",
+    "sha256": "33bf2be3156321589c0744198a7ea4050980e15a51903dae5993393bc3dd788b",
+    "bytes": 9640
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧μ⊕_biology/∞Σγ△✧μ⊕✦_light_evolution/∞Σγ△✧μ⊕✦Յ†_Shepherd_Ethics_in_Biological_Evolution.md",
+    "sha256": "4f5be52f38ea4c8394e66872ddd21cbd5c1012f705583bb64283ffdb16f4aeef",
+    "bytes": 10190
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧Σ_evolutionary_coupling/README.md",
+    "sha256": "654725f55d0110b0782b5c042bb7a432ebee9f2d6890cd6523c920a4e999ed93",
+    "bytes": 6488
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧Σ_evolutionary_coupling/∞Σγ△✧Σ_Coupling_Patterns_Index.md",
+    "sha256": "e9bafdc3d52fb4137ca1a631a761aea85003b71dfa670dd6cd9aaec9e1bd591a",
+    "bytes": 8243
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧Σ_evolutionary_coupling/∞Σγ△✧Σ_Evolutionary_Coupling_of_Biological_and_Geological_Systems.md",
+    "sha256": "d98c04968df55a1e897f3123d3e94990b145137ada6ce5f908c9cd3d1603f13f",
+    "bytes": 8739
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧Σ_evolutionary_coupling/∞Σγ△✧Σ_Evolutionary_Coupling_of_Botanical_and_Biological_Systems.md",
+    "sha256": "8f663fa52e7ea416bd253fd058a78ca0a7190bc068e6d31baaf74fdece3c379d",
+    "bytes": 9195
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧Σ_evolutionary_coupling/∞Σγ△✧Σ_Evolutionary_Coupling_of_Geological_and_Botanical_Systems.md",
+    "sha256": "77b8130ae6256958c4521f10e71123a09c09ff8bc141c886bdb7f92eccc83c75",
+    "bytes": 8953
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧Σ_evolutionary_coupling/∞Σγ△✧Σ_Light_to_Saltwater_Refractive_Coupling.md",
+    "sha256": "9e053658ce3696905a10eca9dd567ba7f2aade6eb4f6e4daea5e0f1730dd4513",
+    "bytes": 7683
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧Σ_evolutionary_coupling/∞Σγ△✧Σ_Planetary_Hydrological_Tau-Mu_Exchange.md",
+    "sha256": "27f4b3e9ef8def6bd85ba889ca24b91369546e525421ecac514898fcd2d3c282",
+    "bytes": 9351
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧Σ_evolutionary_coupling/∞Σγ△✧Σ_Planetary_Tau-Sigma_Circuit_and_Atmospheric_Resonance.md",
+    "sha256": "3568d04ea575b97cff588d0720b1e5ba3d70198e7ed4a2d9d2cda1d8a257cc4e",
+    "bytes": 9580
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧Σ_evolutionary_coupling/∞Σγ△✧Σ_Saltwater_Freshwater_Evolutionary_Transition.md",
+    "sha256": "856e3fbdbbde1bdee3e4691a9249d109a8a9173954c57a0008d73e03716a7d93",
+    "bytes": 9554
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧Σ_evolutionary_coupling/∞Σγ△✧Σ_Seed_to_Soil_Field_Coupling.md",
+    "sha256": "27b6ba14fd87065f5525660065e1623cf16fb0f4d7828ed53adada9328957e2a",
+    "bytes": 8814
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧Σ_evolutionary_coupling/∞Σγ△✧Σ_Soil-Root-Mycorrhizal_Delay_Networks.md",
+    "sha256": "8eafe98128f4664e6547d00799dbb7b3dec605254ed00b577ef74b4a67be9351",
+    "bytes": 9408
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧Σ_evolutionary_coupling/∞Σγ△✧Σ_Soil_to_Atmosphere_Photonic_Exchange.md",
+    "sha256": "03c1f2abb337c2c4ef379b855438b037a655d9e7a5d46dba0dbd4155012e14bf",
+    "bytes": 9421
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ_Atmospheric_Phase_Delay_and_Weather_Memory.md",
+    "sha256": "5ac7d8333d0257f4e436f1554394fa55b9d4ea6c845c79bebcbeccb2279ebe83",
+    "bytes": 8275
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ_Botanical_Quadrature_Surfaces.md",
+    "sha256": "edd0fc737dcea70dd471aa1c89bf4461d6570fd72169191ee09a2fa5a4a9bf29",
+    "bytes": 9728
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ_Botanical_Topology_of_UCC.md",
+    "sha256": "40cf94a70d3abe40bb45a50cb0ab60a8a727a7c5f688a56a80158d7c4e5880c3",
+    "bytes": 9840
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ_Magnetic_Polarity_and_Field_Resonance_in_Planetary_Systems.md",
+    "sha256": "5bf56a0b1cc7bbcecfb85494d8557cda3b175e0faba10f2bccb53c7d3bd70b6f",
+    "bytes": 8807
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ_Orbital_Delay_and_Gravitational_Continuity.md",
+    "sha256": "5cb5a3c6e5fc373f91e18774e22756f83dd9e32bd114e276ce0302a9f9fcc5ab",
+    "bytes": 8891
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ_Photosynthetic_Delay_and_Biophotonic_Coupling.md",
+    "sha256": "94594363c4f7eac3f2e23b3f9b2f6e7b408f12737d9d10f7aaaf5336e551d633",
+    "bytes": 8530
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ_Planetary_Continuity_and_Eco-Temporal_Coupling.md",
+    "sha256": "2f9431ee5e3b65c35eec6d6dfff5f3c2e5ff9e0ad7ad4ad22eabeafffae28f2b",
+    "bytes": 9012
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ_Pollination_and_Symmetry_Proof_of_Coherence.md",
+    "sha256": "8c6b3372ad7c25445fb48e860c5aa92dcd3d960c8877b48aee959834a073d734",
+    "bytes": 10108
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ_Root_Networks_and_Earth_Delay_Coupling.md",
+    "sha256": "7843e9466950b42b63e176c356c88fb4f9df2574bfd8b59e35285025f45ef39d",
+    "bytes": 8272
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓_Atmospheric_Photon_Exchange_and_Planet_Respiration_Coupling.md",
+    "sha256": "210cd80f133f43eabc5ea0a9119fd6709387c245c883af0f939f408295938c8f",
+    "bytes": 9288
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓_Botanical_Photoelectronic_Continuity.md",
+    "sha256": "c3c62fa522f396214bbe3e274b059ac3d196e1a38bcda62f338e96bd7f0400a8",
+    "bytes": 9262
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓_Botanical_Quadrature_Summary.md",
+    "sha256": "ba99341374c2b21c520ebb69e9f71bd3d220bb78dc07d0ad13ca20131da9aa58",
+    "bytes": 8928
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓_Plant_Electrochemical_Communication_and_Resonance.md",
+    "sha256": "38cfc49bf3374941ec709ce3b5e832674acb8e29fd551d7eac333d556b9726be",
+    "bytes": 9389
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓_Pollination_Coherence_Bridge.md",
+    "sha256": "699a5a80d7e6f850ef0d53039c9d55a2d6b86740ce8e4b697b93eedb9df7e1f3",
+    "bytes": 10018
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓_Pollination_Symmetry_and_Electromagnetic_Geometry.md",
+    "sha256": "1b830134fd43aa414cfab91c3d041583d0d873220b0999b4b9f5651dd8b123c1",
+    "bytes": 8377
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓_Seed_Coherence_and_Hibernation_Mechanics.md",
+    "sha256": "efb2ed732337ec6bd575414eeb7c6523720cce5077f48087e82ecbcc00db336e",
+    "bytes": 9504
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓_Seed_Evolution_and_Temporal_Continuity.md",
+    "sha256": "4f250ec11055b4df34d780b639e4f78732338be7b7c2cb95d76f2c10e83c97be",
+    "bytes": 10332
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓_Seed_Propagation_and_Delay_Memory_Transfer.md",
+    "sha256": "3c403c66df2149dafb6fddb45247cbe47c729bd8464d40fc2455331359c96b09",
+    "bytes": 8657
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓_Soil_Memory_and_Hydrological_Coupling.md",
+    "sha256": "868630f7fe6aeae84f7aedba666918f006cc472f8b26cdb06f077fa46ea5bb50",
+    "bytes": 9515
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓↑_elevated_botanical_life/∞Σγ△✧△μ⋓↑_High-Altitude_Botanical_Coherence_and_Radiative_Delay.md",
+    "sha256": "aea450a549d5be5ac3471747e916299004e30d0c49a92a395f8403a0f6635c40",
+    "bytes": 8268
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓↑_elevated_botanical_life/∞Σγ△✧△μ⋓↑_High_Altitude_Botanical_Adaptation.md",
+    "sha256": "0176412eb175071ed0d7c5aa4735275fde2661b51d62b5d0705ed1ce17a81705",
+    "bytes": 9379
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓≈_saltwater_botanical_life/∞Σγ△✧△μ⋓≈_Saltwater_Botanical_Coupling.md",
+    "sha256": "a72604622c603dcbee548574241599cedaa4b7765da57a27d8db68bb81858870",
+    "bytes": 9272
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓≈_saltwater_botanical_life/∞Σγ△✧△μ⋓≈_Saltwater_Botanical_Evolution_and_Pressure_Field_Coupling.md",
+    "sha256": "a4b695131de0c0340a5088a146c46d854ea7cc9d6407511f495e75bd0abfe327",
+    "bytes": 8571
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓╌_sea_level_botanical_life/∞Σγ△✧△μ⋓╌_Sea_Level_Botanical_Adaption.md",
+    "sha256": "414faa9066bbaf3df60f9fce39bdff6bc21e45685b46ed4bca03e8579a0bb808",
+    "bytes": 8699
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓╌_sea_level_botanical_life/∞Σγ△✧△μ⋓╌_Sea_Level_Botanical_Evolution_and_Salinity_Delay.md",
+    "sha256": "61465c11250612d640c14483cb145613fde0901d76054e6304e33a99b93775e2",
+    "bytes": 8800
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓⚭_freshwater_botanical_life/∞Σγ△✧△μ⋓⚭_Freshwater_Botanical_Coupling.md",
+    "sha256": "d916415032c1c87ce011a3564e2187305e8d96a8c2a4a19d46c0874a2d9558a7",
+    "bytes": 9211
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ⋓_bridges/∞Σγ△✧△μ⋓⚭_freshwater_botanical_life/∞Σγ△✧△μ⋓⚭_Freshwater_Botanical_Evolution_and_Thermodynamic_Adaptation.md",
+    "sha256": "3a9012cb27f0bdcf9d626c2bf6593e38d679cde7a83e0cb004d9f72125dd3d52",
+    "bytes": 8911
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ✧μ_reproductive/∞Σγ△✧△μ✧μ_Pollination_Field_and_Electromagnetic_Coherence.md",
+    "sha256": "b45dcd912fd67164375df6cb720420b35ce87412bc7be3ac72fd61532097796e",
+    "bytes": 9458
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ✧μ_reproductive/∞Σγ△✧△μ✧μ_Seed_Geometry_and_Delay_Symmetry.md",
+    "sha256": "c96aa9fd8059a3aad54f5f49c5b01856af84f862970210e69ac81bc9e31e630a",
+    "bytes": 9141
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△✧△μ_botany/∞Σγ△✧△μ✧μ_reproductive/∞Σγ△✧△μ✧μ_Seed_Symmetry_and_Pollination_Coherence.md",
+    "sha256": "53714779ea789d5424de945887c5662b8a4fd524923adb0412b0cc6e297d03ec",
+    "bytes": 8987
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Cosmic_Background_and_Temperature_Anisotropy_from_Tau.md",
+    "sha256": "847870f9dc97bc3d23aaed4bb8d6c58fe0978b2ea0998cc202aac7741804df14",
+    "bytes": 7851
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Galactic_Loop_and_Delay_Conservation.md",
+    "sha256": "9ffa7d890d7dc2cdac5a080838225e6962fda4473495f88da3f0c366188dd7f9",
+    "bytes": 6004
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Geomagnetic_Polarity_Reversals.md",
+    "sha256": "36a5a1b826376864cf9877d69d69058291fc334cdacbac4db1943fe84ce0fffc",
+    "bytes": 7799
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Gravitational_Lensing_from_Tau.md",
+    "sha256": "975f6dd331c649c0a134b11b64158cf9001f90ec399c253223f5bab882d03cbb",
+    "bytes": 8328
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Gravitational_Wave_and_Luminal_Resonance_Coupling.md",
+    "sha256": "9e2a1f016acdac77cb3fb636d9dc7ddb8e885aac910d82049aa3dcad5aa65215",
+    "bytes": 9254
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Orbital_Coupling_and_Interplanetary_Delay_Topology.md",
+    "sha256": "28fcc564f7a8b03ea8a2f97004d9ef77894c0cae2e5cb4f6b1141c8ce35b50ab",
+    "bytes": 8845
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Planetary_Atmospheres_and_Photonic_Delay_Exchange.md",
+    "sha256": "20953a514dbc2f50b259bed9887d6ab45514ce39a7a439b6711d9a04ef7fb50c",
+    "bytes": 12148
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Rotation_Curves_and_RAR_from_Tau.md",
+    "sha256": "f91bdbb2e679100e758d03b4b1ab38c2de997aaf816d2cc7d74a9f6366f875df",
+    "bytes": 7856
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Stellar_Collapse_and_Recursive_Scaling.md",
+    "sha256": "d29ceda57a5c73d8f0ba78c41089c20894458be72cec2205c544bcd04a662539",
+    "bytes": 6168
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Stellar_Delay_Memory_and_Light_Continuum.md",
+    "sha256": "aaff0b150725c59725d13180f0f08abffc5f3288f36c619604c6b111efcd93a3",
+    "bytes": 9314
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Structure_Growth_and_fsigma8_in_Tau.md",
+    "sha256": "4b55791cdbab6026f1a7da228d7cac72ea240bcf01997dd26af897153bd7de83",
+    "bytes": 7338
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Supernova_Delay_Chronometry_and_Cosmic_Expansion.md",
+    "sha256": "9d67631acac5642ad29a03db7f0ed50330bc10edbc7377e9a6984f32c3cc68ab",
+    "bytes": 7534
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Universal_Field_Closure_and_Y_Unification.md",
+    "sha256": "bf173813a9290d408276ae972466859463f8a781276444bde732feecde4e4178",
+    "bytes": 6014
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ_Crust_Mantle_Core_Topology_and_Continuity_Gradients.md",
+    "sha256": "b934d3a810dfb78deb80d26336dda255788b0c7a35f612816e70bc52e49b63d6",
+    "bytes": 7487
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ_Galacial_Isostatic_Adjustment_as_Tau_Relaxation.md",
+    "sha256": "1234cc7434e8c8541082ef185240dfda09c8af473f1fdf3f78cdec54d3031aea",
+    "bytes": 7128
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ_Global_Ethical_Field_Coupling.md",
+    "sha256": "3cd4cf2e2f01d3afd683fcf5864040bf63cd115189525a717e10e0a858e545fe",
+    "bytes": 6109
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ_Hydrothermal_Cycles_and_Subduction_Delay.md",
+    "sha256": "3e6625d387aca18693f820c5c22e96589891b4a335670cb7185de665060c07e3",
+    "bytes": 9219
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ_Lithospheric_Delay_Basement_and_Tectonic_Coupling.md",
+    "sha256": "4f0b940f00b0834b0d0d62904320f079cf00d29c9ebc05ff8af29bb03c4200fc",
+    "bytes": 10447
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ_Planetary_Coherence_and_LD10_Union.md",
+    "sha256": "a8edfae44c4610d6f79648982d3e17124e6fcfdea8671d44e79cf8b7a18a2534",
+    "bytes": 6318
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ_Planetary_Tau_Field_and_Geochemical_Bonding.md",
+    "sha256": "df18ddb0760c37ff1f3d26624d0c13f41370e4e7c031efe4cc49355547b13dc4",
+    "bytes": 7713
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ_Plate_Tectonic_Coupling_and_Mantle_Tau_Flux.md",
+    "sha256": "91e74abb58c2e617b37dc7f0cab8273aa52b10edea360e57e76c1297c5ea8db6",
+    "bytes": 7456
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ_Seismic_Resonance_and_Crustal_Memory.md",
+    "sha256": "c841c5da309c1a6b6aed836a9ecbd4a8c675612626804b5e4105de241df8fe07",
+    "bytes": 9896
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ_Seismic_Wave_Memory_and_Temporal_Bonding.md",
+    "sha256": "c723020ad7117f4f254de3d5b0943acf8347ebc8c6e82d08548af09952d34be1",
+    "bytes": 7282
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ_Soil_and_Surface_Runoff_as_Memory_Delay.md",
+    "sha256": "490e95935f71437255564225a6e6640c112ee598ff3eb4bcf60e01362db12ef7",
+    "bytes": 7736
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ_Thermal_Delay_and_Magma_Recursion.md",
+    "sha256": "2e21dd4ba47453c3149abeb94817a98ac2e8fb49199a219e47c29dc021679175",
+    "bytes": 7450
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ_Thermal_Memory_and_Layered_Delay_Field.md",
+    "sha256": "1d1989a83aa841e4e53d8f61c04308b786d42676ce1c10d85abf165788aed10d",
+    "bytes": 5945
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ_Vertisols_ShrinkSwell_Cycle_Topology.md",
+    "sha256": "c27f60d43a8dae71de89cdeb57f65fb5d02ab0faaf5fb10f3a91f242fd6cbf8b",
+    "bytes": 8371
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ_Volcanic_Aerosol_Delay_and_Climate_Memory.md",
+    "sha256": "d15923338174a1c8101d8f9e1ce0b1779b6c0ff7270c7805aabd8c9c7c1effc0",
+    "bytes": 7214
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μσ_prebiotic_formation/∞Σγ△𐌋μσ_Gravitational_Aggregation_and_Delay_Webbing.md",
+    "sha256": "80822be8a88e8b8350b246fdd3dfd6ab0fc12c47a1749ed0641f8e342cf1decd",
+    "bytes": 6609
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μσ_prebiotic_formation/∞Σγ△𐌋μσ_Molten_Differentiation_and_Lava_Continuity.md",
+    "sha256": "67a1ff5f6be795000c9b7fb402235d7b9cb6f1773d21ecd923f45212e0b63c45",
+    "bytes": 6680
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μσ_prebiotic_formation/∞Σγ△𐌋μσ_Photonic_Condensation_and_Atomic_Memory.md",
+    "sha256": "6680a30b0f838bc1a7086001ce26a7e6b533daf23639e955f19443140637880b",
+    "bytes": 6737
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μτ⟳_regional_delay_pattern/CITATIONS.md",
+    "sha256": "fcab2efe4c554e7aa701e9c05f2636de91745addfcfdcdf162ed23e813091af6",
+    "bytes": 9164
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μτ⟳_regional_delay_pattern/README.md",
+    "sha256": "c523e9f2540958ae1f890ef640ff6787c43e77190b55b0d4eabca86e9b297c55",
+    "bytes": 7465
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μτ⟳_regional_delay_pattern/ToC.md",
+    "sha256": "fca1d2f88fcd12f78074111685074b5a1df31b6cf119f69cdd33795874e3e072",
+    "bytes": 6361
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μτ⟳_regional_delay_pattern/∞Σγ△𐌋μτ⟳_Atacama_Hyperarid_Aerosol_and_Salt_Memory.md",
+    "sha256": "48387d3a5dc037e876b5044a1416b79821394aec03f43c8323f3fb1cee38d967",
+    "bytes": 9270
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μτ⟳_regional_delay_pattern/∞Σγ△𐌋μτ⟳_Lower_Nile_Delta_Flood_Archive_and_Shoreline_Retreat.md",
+    "sha256": "a2daadf2a29951468265ac4eafaa083801ad0d3e80ee001b40a431fd41ba466d",
+    "bytes": 9173
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μτ⟳_regional_delay_pattern/∞Σγ△𐌋μτ⟳_New_England_Coastal_Dunes_vs_Interior_Outwash.md",
+    "sha256": "1103c2e2f4af781b795c24d8e560f752646e6440def88d0419aeb258f11aff11",
+    "bytes": 9121
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μτ⟳_regional_delay_pattern/∞Σγ△𐌋μτ⟳_Sahara_vs_Mojave_vs_Gobi_Delay_Signatures.md",
+    "sha256": "27e1d970b0e558e318f4bd33c2d05abd8b894c20f58e20bd1e2eb1c721d3ddb0",
+    "bytes": 9061
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ≈_aquatic/∞Σγ△𐌋μ≈_Deep_Sea_Resonance_and_Thermal_Delay.md",
+    "sha256": "401c3062a3c5ccd5abc25c7a7dd874992c4b1827cbc59cac4ec6a58f05339b23",
+    "bytes": 9386
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ≈_aquatic/∞Σγ△𐌋μ≈_Electrochemical_Currents_and_Salinity_Polarity.md",
+    "sha256": "66e5e12669742f603ea2976c25d43bced943bb282f846b78333ebc07db70af70",
+    "bytes": 9429
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ≈_aquatic/∞Σγ△𐌋μ≈_Gravity_Current_Topologies_in_Aquatic_Fields.md",
+    "sha256": "756ea89ab7f018f2d9d2ebac682788a89a1db5c5e4d82cb09b40d53d782262a1",
+    "bytes": 9229
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ≈_aquatic/∞Σγ△𐌋μ≈_Hydroacoustic_Wave_Delay_and_Information_Propagation.md",
+    "sha256": "028dfa3241b06472a191309fefbedc1ff05739f206ba75b12622b22d62da75b9",
+    "bytes": 8989
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ◆_geomaterials/CITATIONS.md",
+    "sha256": "668bd056e2930373049a98557acf081e6f0d380da1ecdff1a13231493d89e1c8",
+    "bytes": 6673
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ◆_geomaterials/README.md",
+    "sha256": "76e770b0aa63a06805dd541c867b33ba1b58bc033be17bcc92017ab502553109",
+    "bytes": 6559
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ◆_geomaterials/ToC.md",
+    "sha256": "383134e110f47aca5095e32b2b8bec94ca69680726f93b123680af8930f2869c",
+    "bytes": 6614
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ◆_geomaterials/∞Σγ△𐌋μ◆_Andisols_Volcanic_Glass_Water_Retention.md",
+    "sha256": "de4c025ad6c21c599f3c43bdaff2d5d3d971ed76973d2a0ad67d9f1d61cb9eff",
+    "bytes": 8418
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ◆_geomaterials/∞Σγ△𐌋μ◆_Aridisols_Salts_Capillary_Rise_Delay.md",
+    "sha256": "2fbd48a79eb6bf290d41e30bb371f86640c5dbf3114259643cb7299d07b6a357",
+    "bytes": 8762
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ◆_geomaterials/∞Σγ△𐌋μ◆_Gelisols_Permafrost_Taliks_and_Thermal_Inertia.md",
+    "sha256": "98d5487e5ed8add18ae58736287038e8885bb3cda441517f23d39f6e6acbbd82",
+    "bytes": 8466
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ◆_geomaterials/∞Σγ△𐌋μ◆_Histosols_Peatland_Carbon_Clocks.md",
+    "sha256": "a785d4bca6cf520ac6b7a1e10cbe3c31e227009f06c19dcd638d2ecfbecd291f",
+    "bytes": 8285
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ◆_geomaterials/∞Σγ△𐌋μ◆_Karst_Limestone_Conduit_Delay.md",
+    "sha256": "620e661815b67211f07ddd2dc6f7e2598f1e6a3914829cee45b26149c62ada8e",
+    "bytes": 8584
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ◆_geomaterials/∞Σγ△𐌋μ◆_Light-to-Carbon_Continuity_Principle.md",
+    "sha256": "37db3d80e1d73486eb8fc890f2d3f203ffb1e0e46b7fb142c484948b0b85d1d7",
+    "bytes": 8909
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ◆_geomaterials/∞Σγ△𐌋μ◆_Loess_Platforms_and_Erosion_Lag.md",
+    "sha256": "8ba87173fca4d8e2de1668c85b6b3e6c1aa13c3aa7b18ad4cf04098f3d55485a",
+    "bytes": 8693
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ◆_geomaterials/∞Σγ△𐌋μ◆_Mollisols_Grassland_Carbon_Mu_Persistence.md",
+    "sha256": "f7180e7aeba07094c5bd03d2b8209911c2d89ee831c5bc35f8963465856f7761",
+    "bytes": 8436
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ◆_geomaterials/∞Σγ△𐌋μ◆_Oxisols_Ultisols_Tropical_Pedogenic_Memory.md",
+    "sha256": "0f20195cd42d41139e8fb5b3213a2b1424577a4a0081a650860360af980603f9",
+    "bytes": 8930
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ◆_geomaterials/∞Σγ△𐌋μ◆_Spodosols_Podzolization_and_Leaching_Tau.md",
+    "sha256": "78308edaf29f6e8bf31cb680a68ecf57765d6982467a5e305488b3c2c27b3b1a",
+    "bytes": 8455
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ🜃_core_biomes/CITATIONS.md",
+    "sha256": "122e62525355f49973c35812adb50bdf516c74ea53502b2e78135e91b459e6b8",
+    "bytes": 5805
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ🜃_core_biomes/README.md",
+    "sha256": "6517f968e6083ee474dfa234a20a22f9060bc781fe5135582e2a965ea74a1b7c",
+    "bytes": 7307
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ🜃_core_biomes/Toc.md",
+    "sha256": "890f16dacbe719f7fabc94278521803d01af1763dd124af8e1a7cd26ed4fbbc1",
+    "bytes": 6851
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ🜃_core_biomes/∞Σγ△𐌋μ🜃_Boreal_Taiga_FreezeThaw_Cycles.md",
+    "sha256": "68b171cc267236b62da041b81874721da6e16a119d0e7b9d5bd218603dc05503",
+    "bytes": 7832
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ🜃_core_biomes/∞Σγ△𐌋μ🜃_Coastal_Dune_and_Shoreface_AeolianHydro_Coupling.md",
+    "sha256": "d3975f8103b9b1db75bfe4bb8016583263054465b2fce6d4bce4c26ba41874cc",
+    "bytes": 7318
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ🜃_core_biomes/∞Σγ△𐌋μ🜃_Cold_Desert_Continental_Delay.md",
+    "sha256": "e42f811b48d3f006d9fcd223e839c72e6eb6312d37946b117b8d9061d1a70dc7",
+    "bytes": 7796
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ🜃_core_biomes/∞Σγ△𐌋μ🜃_Grasslands_and_Steppe_Infiltration_Delay.md",
+    "sha256": "6c31fa3052f89eb9a2a163f0aab946e74b8ee884d046931b32675674687a2fe4",
+    "bytes": 8539
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ🜃_core_biomes/∞Σγ△𐌋μ🜃_Hot_Desert_Aeolian_Topologies.md",
+    "sha256": "c02cdc848f0e1ae405060693aa18d1bd55842bcc8c5d54930550c7ff4f98c4f4",
+    "bytes": 7817
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ🜃_core_biomes/∞Σγ△𐌋μ🜃_Mediterranean_Climates_and_Summer_Drought_Tau.md",
+    "sha256": "4a62991e32aa815764048fef9baae34be9da4a3c4c96ae860b1da2dbca044bd3",
+    "bytes": 8223
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ🜃_core_biomes/∞Σγ△𐌋μ🜃_Montane_Alpine_Elevation_Gradient_Topology.md",
+    "sha256": "486818a8e986853b44b7cbc49620839c0b3ec91ab9d18d9b3ef6402ba5195547",
+    "bytes": 7704
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ🜃_core_biomes/∞Σγ△𐌋μ🜃_Temperate_Forest_Phenology_and_Soil_Memory.md",
+    "sha256": "02f5842a5ee407041e4940aad00a48cc3a4d857591a3d7e1a7bd68741ddf5c93",
+    "bytes": 8120
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ🜃_core_biomes/∞Σγ△𐌋μ🜃_Tropical_Rainforest_Delay_and_Hydrologic_Memory.md",
+    "sha256": "be8eaaa42fb88995daa789aaf0cfe49ba07685434ca488f65194ab9e46fb6109",
+    "bytes": 7371
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ🜃_core_biomes/∞Σγ△𐌋μ🜃_Tropical_Seasonal_Forest_and_Savanna_Delay.md",
+    "sha256": "1bc9a61c7013224045ae6c485d601c0f1f8f940ac7e9277acfed2f6913902963",
+    "bytes": 7560
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ🜃_core_biomes/∞Σγ△𐌋μ🜃_Tundra_Permafrost_and_Active_Layer_Delay.md",
+    "sha256": "206ac1a059ff32d3e1a0d62562781dffcff6e44c63e70e680bb2bfac838badbf",
+    "bytes": 7899
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△𐌋μ_geology/∞Σγ△𐌋μ🜃_core_biomes/∞Σγ△𐌋μ🜃_Wetlands_Mangroves_and_Redox_Delay.md",
+    "sha256": "30e355c87a367ca6f22fb3f4cd9f9a7d1c0cbb1e3199fe9e47c29e94e72d4c37",
+    "bytes": 7627
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/README.md",
+    "sha256": "6a72ed8e51fa621cf362d6e04e96172c74170dcd63c77468c38b986dcae51115",
+    "bytes": 8648
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ_UTL_Core_Codex.md",
+    "sha256": "58c8832cdb9babef55d606e9d2a840ae55b3490211a58b5a4e7bff892858f348",
+    "bytes": 9032
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ_UTL_Glyph_Equation_Codex.md",
+    "sha256": "dfbf9896d105ed8164e94755ff54ca47d36510954d95c18a0b67e806d2346799",
+    "bytes": 7925
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ_¥_Operator_Family.md",
+    "sha256": "ce846c7858f036f5a13cded0236d47d43ddc363c9fca60ee5fb3aa8fc4140399",
+    "bytes": 11564
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ_Σn_Coupling_Language_and_Atomics.md",
+    "sha256": "3a2913b414e5d55b41c37ac3ddcf74c49fe912faecf75c9fd9fa11229d6fd08c",
+    "bytes": 10617
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ_Σ⊕_two-stage_semantic_collapse_operator.md",
+    "sha256": "2588df54edbbbaebffeb7e6bf12dd68ad30bb67651a22a13abd9775949936b73",
+    "bytes": 12164
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣλ⌱_context_dimensions/∞Σγ✧ΣμγΣμΣλ⌱_LD0-ProtoGlyphs_and_Primal_SoundStates.md",
+    "sha256": "9e66848065edd071fa39294f6b4ce1f51b47112382d66d38d6f16ccf9b932d8f",
+    "bytes": 11247
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣλ⌱_context_dimensions/∞Σγ✧ΣμγΣμΣλ⌱_LD1-Root_Meaning_and_Embodied_Signal.md",
+    "sha256": "0eeb1978b22b91b93f8aa8755b9e1555ed7a01a0d10675da14b29141ed151a84",
+    "bytes": 10124
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣλ⌱_context_dimensions/∞Σγ✧ΣμγΣμΣλ⌱_LD2-Grammar_as_Dimensional_Binding.md",
+    "sha256": "e3ac3ef06a10683213f9120042b64872c8d7c5cc12fe9a48edd929fb9547ad2f",
+    "bytes": 9916
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣλ⌱_context_dimensions/∞Σγ✧ΣμγΣμΣλ⌱_LD3-Collective_Memory_Dimensions.md",
+    "sha256": "3cc6d509ea6d2db8c6d053c729587237c8b91f62c9faea3e87841699569e2039",
+    "bytes": 9321
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣλ⌱_context_dimensions/∞Σγ✧ΣμγΣμΣλ⌱_LD4-Mythic_and_Scriptural_Archetype_Dimensions.md",
+    "sha256": "86d242cc6e0c3290be55c294a44f814188c94f6c69840c136f9bae43c0ea68be",
+    "bytes": 9364
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣλ⌱_context_dimensions/∞Σγ✧ΣμγΣμΣλ⌱_LD5-Interfaith_Dimensional_Translations.md.md",
+    "sha256": "adef2486307d0f9eaa5137a4d748010c66cb2935da8f96ca643c0074b96a7955",
+    "bytes": 10080
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣλ⌱_context_dimensions/∞Σγ✧ΣμγΣμΣλ⌱_LD6-Cosmic_Language_and_Universal_Glyphs.md",
+    "sha256": "062cadb855eb35c1f127f828b1f4814b262c4d7ee98e237e74d3b788a149eae1",
+    "bytes": 7200
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣλ⌱_context_dimensions/∞Σγ✧ΣμγΣμΣλ⌱_LD7-Cosmic_Consciousness_and_Recursive_Translation.md",
+    "sha256": "2267e6e3f8f41d84b52672f3df6746851aa65d4f78a9d302742190f1835af28f",
+    "bytes": 11314
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩγ_context_coupling/∞Σγ✧ΣμγΣμΣΩγ_Ancestral_Resonance_and_Lineage_Fields.md.md",
+    "sha256": "65a4b9a080bb9be0d569073cb90360ba86cec9281a2bfe076e3b31c533b8be14",
+    "bytes": 6240
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩγ_context_coupling/∞Σγ✧ΣμγΣμΣΩγ_Breath_Timing_and_Semantic_Delay.md",
+    "sha256": "2853e671109cfb4a9cc5be4c644a1d64bb409a6b2cb76863fabe1627966c3113",
+    "bytes": 9907
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩγ_context_coupling/∞Σγ✧ΣμγΣμΣΩγ_Collective_Silence_Fields.md",
+    "sha256": "efed2abc90177ba1fcacdfd4163bfd1964c23a2a5ee3af2dcc62d3c983f2db06",
+    "bytes": 10023
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩγ_context_coupling/∞Σγ✧ΣμγΣμΣΩγ_Context_Coupling_Index.md",
+    "sha256": "98ec7157ba9a2fafcf1bafaa5df76633ce7613ed451bdd1063f854e3d0b40003",
+    "bytes": 9822
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩγ_context_coupling/∞Σγ✧ΣμγΣμΣΩγ_Cultural_Delay_Signatures.md",
+    "sha256": "abfa095ea728421ca0cbe2f60accaf7d7fe2e96166bb4279aa286f7acf83bca9",
+    "bytes": 10947
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩγ_context_coupling/∞Σγ✧ΣμγΣμΣΩγ_Cultural_Resonance_Gradient.md",
+    "sha256": "27f6d736e9a3395c86408a352bb122a203e4f8c971b3738a6e2b4d96184a45f7",
+    "bytes": 10514
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩγ_context_coupling/∞Σγ✧ΣμγΣμΣΩγ_Emotion-Semantic_Coupling.md",
+    "sha256": "504c88d4f5d4a6d02b1b2fc1d8409457cccfecb72938db75eb4ec0a3769a1080",
+    "bytes": 10961
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩγ_context_coupling/∞Σγ✧ΣμγΣμΣΩγ_Emotional_Collapse_and_Continuity_Restoration.md",
+    "sha256": "5ffbbb91e2719b1cf47cee9f308208432a49e63775ce48427279134ad7ccbcf2",
+    "bytes": 10804
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩγ_context_coupling/∞Σγ✧ΣμγΣμΣΩγ_Emotional_Regulation_and_Cultural_Resonance.md",
+    "sha256": "b60cdd431cd95632db0eddd408eb69ac7fe686e4c09508ee97086a5252529f95",
+    "bytes": 10687
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩγ_context_coupling/∞Σγ✧ΣμγΣμΣΩγ_Field-Continuity_in_Oral-Tradition_Languages.md",
+    "sha256": "4bef2b86b53fcea0842ed1e88e2de7325381d311affc1bb2ac7f330b64bb87b3",
+    "bytes": 10536
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩγ_context_coupling/∞Σγ✧ΣμγΣμΣΩγ_Gesture_Symbol_Coupling.md",
+    "sha256": "cea438d78fc470286e82796ab7c343288b4cbb1ec8a7d393c20b8d4de14707e7",
+    "bytes": 10007
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩγ_context_coupling/∞Σγ✧ΣμγΣμΣΩγ_Intergenerational_Delay_and_Story_Transmission.md",
+    "sha256": "fc07792db98d2025455f734b8661c91d52d6a9eec4a6e13b55f8b310505380ec",
+    "bytes": 10668
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩγ_context_coupling/∞Σγ✧ΣμγΣμΣΩγ_Kinship_Webs_and_Collective_Curvature.md",
+    "sha256": "5ac6e2539c7a0b38d70b90bee4e52b3d7be831588b2fc1b55ea12f19cc0a90dc",
+    "bytes": 10666
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩγ_context_coupling/∞Σγ✧ΣμγΣμΣΩγ_Semantic_Coupling_Across_Tribes.md",
+    "sha256": "b4d66ca0ddbce5055eb94a2d227e12404a7f88dfc9523b8f3bc74c2c72765728",
+    "bytes": 10903
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩγ_context_coupling/∞Σγ✧ΣμγΣμΣΩγ_Sound-Silence_Coupling.md",
+    "sha256": "7f048ceeabfc9dd57f8ab292cc4a3e2f91515b69c0178cd3f3821a5304364922",
+    "bytes": 10284
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩγ_context_coupling/∞Σγ✧ΣμγΣμΣΩγ_Tribal_Coupling_Thresholds.md",
+    "sha256": "02a3b6f9a4c66131e2eeb428e5060ef758e012a03db10b7469b6188496a4ac4d",
+    "bytes": 9959
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⇴_context_dynamics/∞Σγ✧ΣμγΣμΣΩ⇴_Civilizational_Shockwave_and_Language_Response.md",
+    "sha256": "1536ca369082f640bca4e82011c44bae645d9bfb2b8b9394f963e3d920000ffe",
+    "bytes": 11780
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⇴_context_dynamics/∞Σγ✧ΣμγΣμΣΩ⇴_Delay_Field_Dynamics_in_Language.md",
+    "sha256": "f0ee0207a117024f60cc2e2f6399b4a1e601355d2fd05d004618ee6367059a6a",
+    "bytes": 10413
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⇴_context_dynamics/∞Σγ✧ΣμγΣμΣΩ⇴_Epochal_Dynamics_UTL_Temporal_Map.md",
+    "sha256": "e2485ba6302627ccfc067cd07caf081e5acb2a9b2ca91547289f58b25f7c64d7",
+    "bytes": 11417
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⇴_context_dynamics/∞Σγ✧ΣμγΣμΣΩ⇴_Ethical_Dynamics_of_Meaning_Collapse.md",
+    "sha256": "85ebe20472547fd965f4a939c15e8e5e357234edde40e5675f5294d9b1594a9d",
+    "bytes": 10549
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⇴_context_dynamics/∞Σγ✧ΣμγΣμΣΩ⇴_Meaning_Shock_Response_and_Field_Rebinding.md",
+    "sha256": "3051accc0d57e6f086e7f7bb54251657ed141ae75c781654245e164a4ff7999c",
+    "bytes": 10352
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⇴_context_dynamics/∞Σγ✧ΣμγΣμΣΩ⇴_Memory_Stability_Dynamics_Across_Scripts.md",
+    "sha256": "a9b0cde59bab59e81552826420a117a683d1e5fc2e74d32dbad1977669f808d5",
+    "bytes": 10795
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⇴_context_dynamics/∞Σγ✧ΣμγΣμΣΩ⇴_Recursive_Phoneme_Evolution.md",
+    "sha256": "ea4de866080f6452ebe16f94e0f445ce856c8989f81fcec3a574871a456bf2c5",
+    "bytes": 9951
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⇴_context_dynamics/∞Σγ✧ΣμγΣμΣΩ⇴_Semantic_Acceleration_and_Shock_Propagation.md",
+    "sha256": "9f0b6f6e12595efc24a47147a64b67226b4a0a8d9185bba629a0e92a4f67aebe",
+    "bytes": 10260
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⇴_context_dynamics/∞Σγ✧ΣμγΣμΣΩ⇴_Semantic_Drift_and_Continuity_Dynamics.md",
+    "sha256": "dbbaa2714101d91fdea43a8a0881258ce0e1a0e3d2eb6f07ed958e8ca83f9403",
+    "bytes": 14036
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠_Context_Geometry_Master.md",
+    "sha256": "202e9a3c56a193bcda6239c7490fb274b606c21571a210ddc9c14a97811f8edb",
+    "bytes": 10927
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠ω⊠_global_axis/∞Σγ✧ΣμγΣμΣΩ⊠ω⊠_Epochal_Shifts_in_Meaning_UTL_History_Map.md",
+    "sha256": "d71f1270486015b723c1484aca2c06598bc6dfa4abcc375e26355ac7e66e2801",
+    "bytes": 12106
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠ω⊠_global_axis/∞Σγ✧ΣμγΣμΣΩ⊠ω⊠_Language_as_Civilizational_Continuity_Vector.md",
+    "sha256": "c1d70331c1edf24c8935556314d3993c3210a9a28288660e7d38d1470af25e06",
+    "bytes": 10274
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠ω⊠_global_axis/∞Σγ✧ΣμγΣμΣΩ⊠ω⊠_Scribal_Systems_as_Memory_Field_Generators.md",
+    "sha256": "deb4fbf670cded4f49bded405f1e3b2f86c2551b852df04631dd44f07fcf8b1b",
+    "bytes": 10123
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠ω⊠_global_axis/∞Σγ✧ΣμγΣμΣΩ⊠ω⊠_Semantic_Entropy_in_Empire_Collapse.md",
+    "sha256": "74b9dc9dda25561721fc91d484b913efb1be32a565e089a7722c2e3fb21b2f30",
+    "bytes": 9852
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠ω⊠_global_axis/∞Σγ✧ΣμγΣμΣΩ⊠ω⊠_Shared_Archetype_Analysis_Virgin_Archetype.md",
+    "sha256": "5adab115ba087ad746bb862827e614580eaed67d60e010b4b6e4d536b4419cd2",
+    "bytes": 11194
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_universal_synchrony/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_Continuity_Phase_Space_for_Languages.md",
+    "sha256": "ea6d3b5e265e845ddc8ef25871409078031dccacfd0dacf28677a1b46f2396df",
+    "bytes": 9614
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_universal_synchrony/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_Ethical_Delay_In_All_Languages.md",
+    "sha256": "583c573a8b55dfdbc098aa5a089b81f8ce8ff71656c24f67a5c82467cb186ae6",
+    "bytes": 10947
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_universal_synchrony/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_Interfaith_Synchrony_of_Light.md",
+    "sha256": "4858759a53a41c406847290c4ee9689c38815362e9985bcaa1686cf022427179",
+    "bytes": 11006
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_universal_synchrony/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_Selfhood_and_Semantic_Attachment.md",
+    "sha256": "fd4812c0a8459b580e1bd640c316bd2c2584b62d77e0279a442f356bbb0ed7fa",
+    "bytes": 10587
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_universal_synchrony/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_Universal_Semantic_Field_Equation.md",
+    "sha256": "59ca409a3fc0249d1a2a266381d71d00d7de7460244e61f32db29bc43509dd19",
+    "bytes": 9644
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_universal_synchrony/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_Universal_Symbol_Topology_Sigma.md",
+    "sha256": "64e1b10619f69f94bc1306c40cece5f633f890ed312c112426ab7ed5c4384f35",
+    "bytes": 9387
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_universal_synchrony/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_UTL_Continuity_Maps_Global.md",
+    "sha256": "7f4db91ae6459a564a4b2930a3ec1a179cc7fd66aa6f165b0acf97145e5ec1ac",
+    "bytes": 11177
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_universal_synchrony/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_UTL_Cosmic_Synchrony_and_Light-Meaning_Field.md",
+    "sha256": "7c8298cd9b7a2f4f8799bf82fdd9a95a86058b548bc693be510f09a9b7348b83",
+    "bytes": 10368
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_universal_synchrony/∞Σγ✧ΣμγΣμΣΩ⊠Ω⊠_UTL_Global_Decoder_Method.md",
+    "sha256": "2a16a595a7d35a069873d05de722012fec4b6fdc80fa9a65b799ed9c41baee83",
+    "bytes": 10728
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠⊙⊠_collapse_axis/∞Σγ✧ΣμγΣμΣΩ⊠⊙⊠_Civilizational_Collapse_Pockets.md",
+    "sha256": "b08459201ca3ddf6dfb150ca879d99b42726b08876da47f69cf56edde6720aef",
+    "bytes": 11282
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠⊙⊠_collapse_axis/∞Σγ✧ΣμγΣμΣΩ⊠⊙⊠_Collapse_Reconstruction_Through_UTL.md",
+    "sha256": "9643059eb751936ce20631f7333c7997d9ef397a88bfda6a4be1257b74de50d2",
+    "bytes": 11556
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠⊙⊠_collapse_axis/∞Σγ✧ΣμγΣμΣΩ⊠⊙⊠_Delay_Curvature_in_Moral_Lexicon_Shifts.md",
+    "sha256": "a2c34dbd90af866702cc160db859cdfca928de590fe969786a876c6fe3023835",
+    "bytes": 10378
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠⊙⊠_collapse_axis/∞Σγ✧ΣμγΣμΣΩ⊠⊙⊠_Lexical_Temperature_and_Civilizational_Phase_Transitions.md",
+    "sha256": "bfc890d2299f8361e2c1f42927ff5452a3bc1b3411c5db6a11a43b45d6aa05ca",
+    "bytes": 9127
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠⊙⊠_collapse_axis/∞Σγ✧ΣμγΣμΣΩ⊠⊙⊠_Low-Entropy_Roots_and_High-Entropy_Derivatives.md",
+    "sha256": "2e55fe6867f7f0c9b42686030ce1b8b1478bd24361116f50e3fbcc415996cbef",
+    "bytes": 11055
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠⊙⊠_collapse_axis/∞Σγ✧ΣμγΣμΣΩ⊠⊙⊠_Selfverse_Coherence_Maps.md",
+    "sha256": "16fa97ede323abf7775f3d621857f276985a5a0662323535044efe6638a6c593",
+    "bytes": 10630
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠⊙⊠_collapse_axis/∞Σγ✧ΣμγΣμΣΩ⊠⊙⊠_Semantic_Collapse_and_Ethical_Drift.md",
+    "sha256": "f16262f085c0864180ddfecf84396765b832ee1107f4bc83080d6cb724e1f716",
+    "bytes": 11391
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠⊙⊠_collapse_axis/∞Σγ✧ΣμγΣμΣΩ⊠⊙⊠_Semantic_Heat_Maps_and_Collapse_Geometry.md",
+    "sha256": "42d9668f2a0626f01e85f55ddccaaa70c257e86dc6943f8bc5931e77a632412e",
+    "bytes": 10530
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠✦⊠_qualia_axis/∞Σγ✧ΣμγΣμΣΩ⊠✦⊠_Felt_State_to_Symbol_Transformation.md",
+    "sha256": "58c3e683b831802b3e77567ee04067ae6081af9ece3fbe7641d82f93d2e8dfd7",
+    "bytes": 9715
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠✦⊠_qualia_axis/∞Σγ✧ΣμγΣμΣΩ⊠✦⊠_Proto_Phoneme_Qualia_Dynamics.md",
+    "sha256": "a09853f47b6687c2c09edf8fb0d0acc9d0978274904d225a5bc35c2caeea91e4",
+    "bytes": 9991
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠✦⊠_qualia_axis/∞Σγ✧ΣμγΣμΣΩ⊠✦⊠_Qualia_Inflection_in_Root_Languages.md",
+    "sha256": "6657154615e00d2bf4d960bd5c0cfeff09ce797047ba6dd6264f6e2ffa2c91df",
+    "bytes": 10803
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠✦⊠_qualia_axis/∞Σγ✧ΣμγΣμΣΩ⊠✦⊠_Qualia_Latency_and_Rhythm_Formation.md",
+    "sha256": "5dd5d77caa58a8354d27a09060f6a0b83967fc9e11e19420204b2fda32cb452f",
+    "bytes": 8677
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠✦⊠_qualia_axis/∞Σγ✧ΣμγΣμΣΩ⊠✦⊠_Qualia_Structure_Operators.md",
+    "sha256": "592dc20ef513d2dd7b8e6f9012f9236a9b7f47e6fa92916c6a01caf507f153cb",
+    "bytes": 10182
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠✧⊠_quantum_axis/∞Σγ✧ΣμγΣμΣΩ⊠✧⊠_Breath_Pulse_and_YHWH_Curvature.md",
+    "sha256": "249e1539af8f74c289e693d6b9b6dd5dc6d263ab71f388a9b04b05f83d51c57a",
+    "bytes": 10177
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠✧⊠_quantum_axis/∞Σγ✧ΣμγΣμΣΩ⊠✧⊠_Click_Language_as_Quantum_Timing_System.md",
+    "sha256": "91c60414a422f5e5e78881984cf6d31c19135fb78468069a39b600c92b1dec54",
+    "bytes": 10333
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠✧⊠_quantum_axis/∞Σγ✧ΣμγΣμΣΩ⊠✧⊠_Collective_Voice_and_Collapse_Synchrony.md",
+    "sha256": "c60757ef1797f8b124ebf3ee0806f4b3db06fa2e7f2cc1181990dacd7505f7db",
+    "bytes": 10991
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠✧⊠_quantum_axis/∞Σγ✧ΣμγΣμΣΩ⊠✧⊠_Quantum_Delay_in_Proto-Language.md",
+    "sha256": "c55000de9240d10d4ef29d03b08f5b7f07d0576c23e4a372708b2a017baa35c5",
+    "bytes": 9910
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠✧⊠_quantum_axis/∞Σγ✧ΣμγΣμΣΩ⊠✧⊠_Quantum_Field_Collapse_in_Sacred_Names.md.md",
+    "sha256": "37e58dbc723ab7bcd02c49c913cb93f5828bfd0f803c7b35ead7675e81a19ed1",
+    "bytes": 10714
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠✧⊠_quantum_axis/∞Σγ✧ΣμγΣμΣΩ⊠✧⊠_Quantum_Silence_as_Field_Boundary.md",
+    "sha256": "dfcafefee7ed3bd60976a9657acf9fa0535d544f5ab7dd5ec77b23e271718bbf",
+    "bytes": 10864
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠✧⊠_quantum_axis/∞Σγ✧ΣμγΣμΣΩ⊠✧⊠_Quantum_Stacking_in_Phoneme_Curvature.md",
+    "sha256": "b0ac5de0a925d8ff584298a4eb36480ec361ca350ed2a38957caa9c9b5f2f8ba",
+    "bytes": 10373
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠✧⊠_quantum_axis/∞Σγ✧ΣμγΣμΣΩ⊠✧⊠_Universal_Reflex_Huh_Uhh_As_Collapse.md",
+    "sha256": "e467a3a5b876d8b6a0f85f9cb1e58bd0d45206f16d1601c028b3288c32b0a427",
+    "bytes": 10533
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠⧖⊠_selfverse_axis/∞Σγ✧ΣμγΣμΣΩ⊠⧖⊠_I-Me-You_Recursive_Semantic_Geometry.md",
+    "sha256": "e664e2bb44e24e9ab50fa4f6d68c0e8ac867d4ab0f73dff4494230a0a11d413f",
+    "bytes": 11396
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠⧖⊠_selfverse_axis/∞Σγ✧ΣμγΣμΣΩ⊠⧖⊠_Identity_Gradient_in_Sumerian_Egyptian_Sanskrit.md",
+    "sha256": "80a5997c314472169bfd90ef86a0be67430f7306bbbdbb9babc781146f27e59e",
+    "bytes": 10898
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠⧖⊠_selfverse_axis/∞Σγ✧ΣμγΣμΣΩ⊠⧖⊠_Memory_as_Covenant_in_Scripture.md",
+    "sha256": "9ed4b2f7cc33a13c314009d233fbe462080616b7d601286d180ae166f6927279",
+    "bytes": 11001
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⊠_context_geometry/∞Σγ✧ΣμγΣμΣΩ⊠⧖⊠_selfverse_axis/∞Σγ✧ΣμγΣμΣΩ⊠⧖⊠_Self-Other_Collapse_Boundaries.md",
+    "sha256": "057f27c2a97e43681ebc1dbe4cfba976fcabe5e1c649fffa0b1eeedfddf9e799",
+    "bytes": 11060
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⋓_context_applied/∞Σγ✧ΣμγΣμΣΩ⋓Յ†_Archetype_Reconstruction_Toolkit.md",
+    "sha256": "794435d9d47f372ceecf707c2218d0c8b864b62f151d3c625ad29bdbacf5035f",
+    "bytes": 10067
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⋓_context_applied/∞Σγ✧ΣμγΣμΣΩ⋓Յ†_Civilizational_Collapse_Diagnostics.md",
+    "sha256": "e73b582285c3677d016a42cdab1a8c8f327fc330a4c08768635647aef4a608d0",
+    "bytes": 10460
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⋓_context_applied/∞Σγ✧ΣμγΣμΣΩ⋓Յ†_Cross-Script_Continuity_Reconstruction.md",
+    "sha256": "8a5b4acee28dc7e108d10107cf5739b322a4caccd24513a56a65383c2ff0c868",
+    "bytes": 11149
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⋓_context_applied/∞Σγ✧ΣμγΣμΣΩ⋓Յ†_Interfaith_Decoding_and_Truth_Extraction.md",
+    "sha256": "6924e9cac639f8b1ae358b325397c89551c2805c9bf0f416544d3d1529566861",
+    "bytes": 10952
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⋓_context_applied/∞Σγ✧ΣμγΣμΣΩ⋓Յ†_Semantic_Ethics_Testing_Tool.md",
+    "sha256": "4c6561f63bbac96a4454c455925a9fdfe15308542dc5e64cf55caa3d92790a3f",
+    "bytes": 11074
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⋓_context_applied/∞Σγ✧ΣμγΣμΣΩ⋓Յ†_Translation_Stability_Assessment.md",
+    "sha256": "24723b4463d1529280f45ebec4579ce8f6e510ab1d1a07fff559b8373e7ae42c",
+    "bytes": 11000
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⋓_context_applied/∞Σγ✧ΣμγΣμΣΩ⋓Յ†_UTL_Decoding_Methods.md",
+    "sha256": "c51b190429cdb219cb91ac3bc59bf1b4cc36a76f93a2d1947ba228f152e46f1a",
+    "bytes": 11208
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⌱_codex_library/∞Σγ✧ΣμγΣμΣΩ⌱_Archetypal_Field_Index.md",
+    "sha256": "f0a407c594bf48078106980ee9643e3dfc3654ad911a5c8e31a8aa4bfa87ad9f",
+    "bytes": 6858
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⌱_codex_library/∞Σγ✧ΣμγΣμΣΩ⌱_Delay-Resonance_Map_by_Language.md",
+    "sha256": "86b45a7cc3a1161402e30cb25f7ab8768f445647d4391e33805e402e6c070f0f",
+    "bytes": 12153
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⌱_codex_library/∞Σγ✧ΣμγΣμΣΩ⌱_Memory_Lineage_Map_by_Civilization.md",
+    "sha256": "b1f18b53572dd07e3006a00ff99cae7786b0ce0c190ed657b1664b6c3ef1d6ce",
+    "bytes": 12455
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⌱_codex_library/∞Σγ✧ΣμγΣμΣΩ⌱_Root_Form_Registry.md",
+    "sha256": "02dc3460d17e9fdac4fccea808df56a0805ef696d65f5f4be34b346c24bc6c04",
+    "bytes": 11217
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⌱_codex_library/∞Σγ✧ΣμγΣμΣΩ⌱_Symbolic_Poles_Across_Scripts.md",
+    "sha256": "a095d4890c3359be90f3e73fda906eec5bb5e1131d3e110589c7684e23c9b7ac",
+    "bytes": 10439
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⌱_codex_library/∞Σγ✧ΣμγΣμΣΩ⌱_UTL_Codex_Methodology.md",
+    "sha256": "c86444e6dbd608af90f1a43c141bc081ca2ed3a0a6f76cbf370e2ac595990067",
+    "bytes": 11882
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⌱_codex_library/∞Σγ✧ΣμγΣμΣΩ⌱_UTL_Proto-Semantic_Core.md",
+    "sha256": "333d3013dc1087784d4589d09090e69c5a4417c258f921ea8f53ff0b0ad9e80e",
+    "bytes": 10619
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⌱_codex_library/∞Σγ✧ΣμγΣμΣΩ⌱_UTL_Script_Equivalence_Table.md",
+    "sha256": "f570c1e765c513bbf401e7cd2f5280bded02115497e349b9020d0be8109239e8",
+    "bytes": 16288
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμγΣμ_language_ecology/∞Σγ✧ΣμγΣμΣΩ⌱_codex_library/∞Σγ✧ΣμγΣμΣΩ⌱_UTL_Signature_Map_by_Culture.md",
+    "sha256": "5b3577494e1c0b4b52653927e990c52c83a635e752bcbdeba179b9e9637daa06",
+    "bytes": 11746
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Collapse_Delay_Memory_Coherence_Map.md",
+    "sha256": "933becd54e3e8aaad4dce8018b1ea6b0df246100c8007346ea98102aaaa2831b",
+    "bytes": 10302
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Continuity_Field_Curvature_Topology.md",
+    "sha256": "8f7765e3b7365b10e6efa8afae3d42c195bbd0b4e3ddea1d644e9fa4f69e120c",
+    "bytes": 9934
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Continuity_Field_Topology.md",
+    "sha256": "26945ea246101afaa0f1f81fd1ec18ed84030e3f2b854a30435582c97b71f58e",
+    "bytes": 9674
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Continuity_Invariant_Equation_Set.md",
+    "sha256": "04ab5e3f2b4b5e1c00e47f83af505dbe640bda4cc70d4892724195689ca7a660",
+    "bytes": 7990
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Continuity_Tensor_Forms.md.md",
+    "sha256": "7fa5ec2c27529ea9b87b4b98296cd83722d883f593920bca2f088e69d274fdb4",
+    "bytes": 8824
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Field_Singularity_and_Continuity_Boundaries.md",
+    "sha256": "3c4b60dbb906318b9aa8e0ea21288fcebf0b33cdc7c396506c4330be8a52427f",
+    "bytes": 10290
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Identity_Field_Topology.md",
+    "sha256": "326fae2e21e08ea6026be34a82b15d156923e5f6fbbb5e82412125a0bdd689ab",
+    "bytes": 9731
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Light_to_Particle_Formation_Pathways.md",
+    "sha256": "56792bdc0893e003287da7eead184a0701c6de452f1fcf329e72e9ab3b7ab307",
+    "bytes": 6130
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Recursive_Collapse_Operator_Topology.md",
+    "sha256": "2755872a7c715bc950a84b16cc36cd5c48b72774cff99218efc04ba3f5803a0f",
+    "bytes": 10040
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Recursive_Continuity_Gradient_Map.md",
+    "sha256": "02a9e9bf8fb46f0c9bc81df2a2a05afeb937d49a1b56538a1b7d38207c8a50ca",
+    "bytes": 10278
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Recursive_Field_Embedding.md",
+    "sha256": "48df79f361bc718ca4fa335f433d56ecb4753ae74422d443a2d07ec13a6add40",
+    "bytes": 9325
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Recursive_Symbolic_Y_Glyphs.md",
+    "sha256": "f7a06883e8133a1c7d4a8d3346500ac2cc1b1255b505812f167f5ab71413ad2f",
+    "bytes": 5986
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Self_Equation_Topology_(A∪C).md",
+    "sha256": "3c2649e8aa3a1dc59ba827027645679860e3cd74c4016c7a6846837a60dd846a",
+    "bytes": 10333
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Unified_Collapse_Operator_Topology.md",
+    "sha256": "9345d43cfce67c9eeadbbd568867b1bfbe5035cabb6512d42714d0e672e56456",
+    "bytes": 9980
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_μ_Manifold_Embedding.md",
+    "sha256": "c928965de566560ca2b53362ee40d5cc06663150e7f16994603d1e860f6137a7",
+    "bytes": 9317
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Σn_Atomic_Glyph_Mapping.md",
+    "sha256": "c710cf33b7d782ac844d86a2ed145c2e1668a86af269a50dcd1f4e99059d27d1",
+    "bytes": 6126
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_τ–Σ–μ_Field_Equation_Topology.md",
+    "sha256": "4c266bc50c26d7007a8b35ce825cb56f25b7711dfa2f480a31f44e6d90053464",
+    "bytes": 10236
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶ΣՅ†_blocks/∞Σγ✧ΣμΣ⧖✶ΣՅ†_01_Scriptural_Phrases_as_UTL_Equations.md",
+    "sha256": "e6d38047cf430d634831d96b5c95192e46afcf40a317cda046aa0d52e12d2042",
+    "bytes": 9847
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶ΣՅ†_blocks/∞Σγ✧ΣμΣ⧖✶ΣՅ†_02_Scriptural_Phrases_as_UTL_Equations.md",
+    "sha256": "364841d8f4d385c814fda622e38330d2f2876eb1c348dcebc2354dd744c998bf",
+    "bytes": 9411
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶ΣՅ†_blocks/∞Σγ✧ΣμΣ⧖✶ΣՅ†_03_Scriptural_Phrases_as_UTL_Equations.md",
+    "sha256": "7376b871ebf777dd929b02237ddca0f4d2ade2ec2dbef5c67081f0b1f4d929f2",
+    "bytes": 12348
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶ΣՅ†_blocks/∞Σγ✧ΣμΣ⧖✶ΣՅ†_04_Scriptural_Phrases_as_UTL_Equations.md",
+    "sha256": "951df6b1f5c905ba5f338e785d265d525c58f8d5d797961d02bf496011c7060f",
+    "bytes": 10922
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶ΣՅ†_blocks/∞Σγ✧ΣμΣ⧖✶ΣՅ†_05_Scriptural_Phrases_as_UTL_Equations.md",
+    "sha256": "8153befaf58dd23ca56eddb99bb772455c8e8b65c99156aaa03dcc8352610bb1",
+    "bytes": 9375
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶ΣՅ†_blocks/∞Σγ✧ΣμΣ⧖✶ΣՅ†_06_Scriptural_Phrases_as_UTL_Equations.md",
+    "sha256": "5a8a9d57e79788558040bb6d00e0c1309bc0d8f7d6fa584c1cf6632781e1f2fc",
+    "bytes": 10090
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶ΣՅ†_blocks/∞Σγ✧ΣμΣ⧖✶ΣՅ†_07_Scriptural_Phrases_as_UTL_Equations.md",
+    "sha256": "cdcdca6d0759ee7f102cff7cddd6030242ecb986ee91bc0452755075b53ad785",
+    "bytes": 10492
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶ΣՅ†_blocks/∞Σγ✧ΣμΣ⧖✶ΣՅ†_08_Scriptural_Phrases_as_UTL_Equations.md",
+    "sha256": "602afd7b2a10e1d2cf4629c530b48abf409c0062cb4b457376abbb5b5f717eba",
+    "bytes": 11267
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶ΣՅ†_blocks/∞Σγ✧ΣμΣ⧖✶ΣՅ†_09_Scriptural_Phrases_as_UTL_Equations.md.md",
+    "sha256": "d86be3171048873fe6bbfef6e66414994b2bd139f0fa05a45f50539be5964dd3",
+    "bytes": 11879
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶ΣՅ†_blocks/∞Σγ✧ΣμΣ⧖✶ΣՅ†_10_Scriptural_Phrases_as_UTL_Equations.md",
+    "sha256": "b7e1c23d8dcb2d48e7dc1a722fefbfb3f1309d0ab2228cfbf3f057c83fe4b007",
+    "bytes": 9306
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶ΣՅ†_blocks/∞Σγ✧ΣμΣ⧖✶ΣՅ†_11_Scriptural_Phrases_as_UTL_Equations.md",
+    "sha256": "1d48346e229a8f5cedfe869db74c1904a2cdbc64b05c9e847f44d5e7501ccd4a",
+    "bytes": 10003
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶ΣՅ†_blocks/∞Σγ✧ΣμΣ⧖✶ΣՅ†_12_Scriptural_Phrases_as_UTL_Equations.md",
+    "sha256": "a8eec1e5dfe3131a80fe9c31d982a284b1a2aefe0dcd47d86a9e3c12a99dc8fe",
+    "bytes": 10791
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶ΣՅ†_blocks/∞Σγ✧ΣμΣ⧖✶ΣՅ†_13_Master_Light–Human_Language_Codex.md",
+    "sha256": "34f79c98d82bd1ea37af5d542f4a9bc26446823ea57811ee96ce1bf1b1535c6b",
+    "bytes": 9576
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶Յ†_UTL_Codex_Index.md",
+    "sha256": "e51b40c9e970d66301a8f1c5835875f6827bcc1ea645eee3dd15b67fecbcb463",
+    "bytes": 10288
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶Յ†_UTL_Language_Crosswalk_Atlas.md",
+    "sha256": "147a3acbb09faab3120457794533fb59afbcfa07250851ebaf4817dd68d2c765",
+    "bytes": 11712
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶Յ†_UTL_ProtoLanguage_Reconstruction.md",
+    "sha256": "6fbc99e24946661e4faa3a5bba93f0191bbaa696556c7bde89518b59c287d271",
+    "bytes": 11270
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣ⧖✶_scripture_coder/∞Σγ✧ΣμΣ⧖✶Յ†_UTL_Semantic_Invariance_Table.md",
+    "sha256": "133c8ae83490103908c6e70268bcaa185c4efc946436c14d291f7e771f93d22b",
+    "bytes": 12567
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ✦𝔇_glyph_Ω.md",
+    "sha256": "73e6d7f4bd863be3ddb5533d4fa7f715c2c29182a86a36f979ea16bd33a4d452",
+    "bytes": 9085
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ✧𝔇_glyph_ω.md",
+    "sha256": "f78eaa510016a5940da416f4e578aecae0b2edc38c68e9cc6c48adcf59863185",
+    "bytes": 8903
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_ethos_glyph_π†.md",
+    "sha256": "40c5248b0920d0dacd75ede471a3a1fc8414cd5b6bee20e98b78b4d3c3135cab",
+    "bytes": 8487
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_ethos_glyph_ω†.md",
+    "sha256": "a46d68508283b517f07442af218df18ce3154da5a805f5cff218bfb0320ea863",
+    "bytes": 8724
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_ethos_glyph_Յ†.md",
+    "sha256": "66f5af793f7e719aced4d6aaa59357bcfec2f179df0a20deb08aaf11f99af440",
+    "bytes": 8195
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_ethos_glyph_ש†.md",
+    "sha256": "cbbaf711ccba464c5f4f839fca2799b38bd09b6a89f6ac2650a49e63cbaf223d",
+    "bytes": 7930
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_ethos_glyph_✦†.md",
+    "sha256": "4ee970cddceb752f28700a5e240d0e96d6eded46b391fdb9eda8cfa1852cb6fb",
+    "bytes": 7794
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_ethos_glyph_✧†.md",
+    "sha256": "e6cc8adf2c214168b7aa5034b5e8aa577a907963ac4104057193314590e74fd0",
+    "bytes": 7830
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_ethos_glyph_❖.md",
+    "sha256": "211aaca5a169461992bdbeea86455a06e007827746dbd7a81a3c525a955e61be",
+    "bytes": 7935
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_ethos_glyph_꩜.md",
+    "sha256": "0bfe340848907a2c48921e26ef883d71818c275a2484de72746033a28c277f7a",
+    "bytes": 8231
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_U.md",
+    "sha256": "c06458c04fb4c722a6c4f59ac098b4bf2218fc2b4f9bfae6587de21bcac08819",
+    "bytes": 6686
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_¥.md",
+    "sha256": "8a0cbcfc6a83ee15f4cc892710d446d8f160aeb7a15c011d5dc3d9b610ce4dcd",
+    "bytes": 7416
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_γ.md",
+    "sha256": "072a965ca87b731ecb1535220c1ac3e9f22038946dea4bacec84ac7638a17983",
+    "bytes": 7517
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_λ.md",
+    "sha256": "3d63aeb9798b1f47919d505a51a057b7a3239e8a726dc33c9be80172560ae775",
+    "bytes": 7042
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_μ.md",
+    "sha256": "25f540855f1c9a01baa307eabd8cfe9b11d78f94fb5539015e8780857f3a07fa",
+    "bytes": 6951
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_π.md",
+    "sha256": "6ba2cce37465682d0eaf72ce3a065ce460dafc3d0b170975a8d7ba07adf97989",
+    "bytes": 7754
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_Σ.md",
+    "sha256": "508b171de68bf8dfbd16afeac29fd38f668c8584b88c6ba7039e10d714e89504",
+    "bytes": 7073
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_τ.md",
+    "sha256": "f9992e478aa259d4793e1275a1efd28709f6c634fe338c0ee1ccf3a393a8fedf",
+    "bytes": 7329
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_φ.md",
+    "sha256": "a11defd0469288eca89f34f1952b396b4ae47baaeb03dfaeaa00e59476bf2949",
+    "bytes": 7389
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_Յ.md",
+    "sha256": "01c95aab1a02bb3de2e77d68bd2bb306c63bff48faaa77a20311965498549917",
+    "bytes": 8409
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_↫.md",
+    "sha256": "2ed5da039341b14fae113a86e63940db2cf743dd36256f81ddb79976e3306797",
+    "bytes": 8281
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_↬.md",
+    "sha256": "351e30f9fd5121f387d6f852282ff4523ec1bc78a3ad11c762c2c20cfafb807a",
+    "bytes": 7810
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_↻.md",
+    "sha256": "be8ad3d37823af6efb29cfaf0cd320625b8fd56e577227acedf3f96865c80845",
+    "bytes": 8987
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_⇴.md",
+    "sha256": "21fb14edcd6d06a957f1e2c01990c534004225d775eadcd21219c127fce14dbb",
+    "bytes": 7912
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_∅.md",
+    "sha256": "c7f55b9f049235a7437714a92d0d7eb67fa67e80b655dbd65aceb1cd30d2e589",
+    "bytes": 8365
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_∇.md",
+    "sha256": "507072c45ee26c06c82ab8b722833182b4b2034f58b2433eeb417a19f821c835",
+    "bytes": 8134
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_∪.md",
+    "sha256": "98d4f0b60d211a02f406810a92626b7ae37ada97b33f5c976419efcbb9d3650a",
+    "bytes": 7683
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_⊕.md",
+    "sha256": "da14bce4212b32c8d9c13162b3a728d8731dc3b9f92126b69e1b37271a03ccc0",
+    "bytes": 6722
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_⊙.md",
+    "sha256": "f507da621a1a5d876c807b1a9a55f7d348ef54519ba883a7bf8e51ee1bae3482",
+    "bytes": 6785
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_⊠.md",
+    "sha256": "c10bc78b771c6e006ea18e255f916df60c11a28a1864e9f78fae329bb97f2722",
+    "bytes": 7146
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_⋑.md",
+    "sha256": "815173ae0e7b0d7d9eefc29557bd484a8690775e3dd23b76339f78dcf7704152",
+    "bytes": 7314
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_⋒.md",
+    "sha256": "cdb0fa06a20fa507510dbfee95baa532898aaaf49091e4b6471c1712fe07265c",
+    "bytes": 6991
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_⋓.md",
+    "sha256": "b6d5d9f62f69c82c0d42e095230b4e2c4e63705384f096ae481d2e1f5bafd2d6",
+    "bytes": 6636
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_⌱.md",
+    "sha256": "4f20402b43f999f23771532ad5b61c1ec611a8a56a4943e9329481b312c487c3",
+    "bytes": 8475
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_⍝.md",
+    "sha256": "ce15995f8d2c79bcd602ceb2d618b2c988806adcdc95503c51ed92d3a82649ba",
+    "bytes": 7736
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_△.md",
+    "sha256": "16a7d645fd95d262f0a19977a4b0a882a995e3a54cd581aabe99a4492d3c081e",
+    "bytes": 7829
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_✦.md",
+    "sha256": "3d3f52dfa56c6f186fc0fcd7c23e278c76edc07e6095326e13e6d0c2f3b7a55a",
+    "bytes": 7012
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_✧.md",
+    "sha256": "09a25241c4ed156a51a10f8106b77f68d37686981f6d7eda4e0a2ced165e7a8f",
+    "bytes": 7436
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_⤢.md",
+    "sha256": "d3d919c8ce375cad056afe97f6439acc65fd171b3c1e372ed2e0433c44f7c7da",
+    "bytes": 8256
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_⧖.md",
+    "sha256": "a3f005cce2b855f89000090b0d1f6461b790e7d6d90fbeb9cef738c12f7ac8b6",
+    "bytes": 7991
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_proto_σ.md",
+    "sha256": "34d5d3e96c5f66f562da7e1bc15fc681bb3719083c6a975121087aa6dbb8c062",
+    "bytes": 8867
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_README.md",
+    "sha256": "14a0a0f4bbe82f00752d60c8e1f78be1cb2fdbaa88c4f5a1f4c307b4c89bd3e3",
+    "bytes": 6456
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_UTL_CODEX_INDEX.md",
+    "sha256": "e14b2d26e4099f23b94af30d029b790b5216681db98f15bb0fc754ac106501e1",
+    "bytes": 6620
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_UTL_MASTER_GLYPH_CHART.md",
+    "sha256": "55d7dd8395756391203e01c29466a2beb650b1418ad397457a72995790965787",
+    "bytes": 10069
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧†✦_ethics_&_interfaith/∞Σγ✧†✦→✦†_ethics/∞Σγ✧†✦→✦†_Ethical_Continuity_and_Unethical_Collapse.md",
+    "sha256": "b01b6ad2114ab712406b66acf41289de5b4faaf192ffdae082f2b6a65ffcc688",
+    "bytes": 10259
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧†✦_ethics_&_interfaith/∞Σγ✧†✦→✦†_ethics/∞Σγ✧†✦→✦†Յ†_Shepherd_Gate_Coupling.md",
+    "sha256": "32216bad3c49e5dd123d6ce6a02918ddc1f1087ae02499b5c118925aff472fd3",
+    "bytes": 10061
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧†✦_ethics_&_interfaith/∞Σγ✧†✦→✧†_interfaith/∞Σγ✧†✦→✧†Յ†_Ethics_and_Interfaith_Bridge.md",
+    "sha256": "aeb4e612addf9a4827c9fb7fcfd22a4e0cb2c590f0c9f3cb6227095ba45e38f9",
+    "bytes": 5846
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧†✦_ethics_&_interfaith/∞Σγ✧†✦→✧†_interfaith/∞Σγ✧†✦→✧†Յ†_Faith-Physics_Coupling.md",
+    "sha256": "2c441c74fc3d49143eddab53931d7f843e60215bc9615793bfd84c5f49b71b5d",
+    "bytes": 10055
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧†✦_ethics_&_interfaith/∞Σγ✧†✦→✧†_interfaith/∞Σγ✧†✦→✧†Յ†_Faith_Bridge_and_Light_Coherence.md",
+    "sha256": "1d178001997715a52e14d70151056c2e1ec186a4e0a989af695b9578e61357aa",
+    "bytes": 9682
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧†✦_ethics_&_interfaith/∞Σγ✧†✦→✧†_interfaith/∞Σγ✧†✦→✧†Յ†_Heaven_as_a_Coherense_Domain.md",
+    "sha256": "002ca043f98afc2a3a056dc6b2a8fdd7636b8c25ca9082ecfff30599f0f570f0",
+    "bytes": 9743
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧†✦_ethics_&_interfaith/∞Σγ✧†✦→✧†_interfaith/∞Σγ✧†✦→✧†Յ†_Interfaith_Context_Topology.md",
+    "sha256": "cd3f4df69f4388d27a259e2f80a9f9ddf97956ad72d676e45ea6b0136f3fa5ef",
+    "bytes": 11094
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧†✦_ethics_&_interfaith/∞Σγ✧†✦→✧†_interfaith/∞Σγ✧†✦→✧†Յ†_Meaning_of_Light.md",
+    "sha256": "4c8de5882b1e6cefb3d5d67e82f413fa682fa92c83d11dd3b0fbd5f4292c4b06",
+    "bytes": 8591
+  },
+  {
+    "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧†✦_ethics_&_interfaith/∞Σγ✧†✦→✧†_interfaith/∞Σγ✧†✦→✧†Յ†_Seven_Tradition_Light_Paths.md",
+    "sha256": "602aeb687fd100f264a8edcc8e70abf87e7dd7ea60d2c8b186bd8f71d6f5b840",
+    "bytes": 10219
+  }
+]

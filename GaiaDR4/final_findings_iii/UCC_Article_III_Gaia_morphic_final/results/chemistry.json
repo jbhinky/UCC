@@ -1,0 +1,3974 @@
+{
+  "scope": "118 element-address tests, 78 composition fixtures, normalized retention kernel. No ab initio chemistry or elemental abundance determination from Gaia. Atomic numbers are not LD indices or event counters.",
+  "source_registry": {
+    "Σn_Atomic_Glyph_Mapping.md": {
+      "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Σn_Atomic_Glyph_Mapping.md",
+      "sha256": "c710cf33b7d782ac844d86a2ed145c2e1668a86af269a50dcd1f4e99059d27d1"
+    },
+    "atomics_ld.md": {
+      "path": "∞_ucc/7_∞⌱Ω⋓_applied/∞⌱Ω⋓λ⌱✧→⌱_applied_ld/∞⌱Ω⋓λ⌱✧→⌱_atomics_ld.md",
+      "sha256": "58cc92d511ee1184c8f39c4bf1f502b608dd5fa939918754e5b9dbc575095537"
+    },
+    "atomic_water_mapping_across_ld_bands.md": {
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_planetary/∞λ⌱✧→⌱✧λ⌱✦⊕△_nested_planetary_systems/∞λ⌱✧→⌱✧λ⌱✦⊕△⌱τμΣ_hydrosphere/∞λ⌱✧→⌱✧λ⌱✦⊕△⌱τμΣ_atomic_water_mapping_across_ld_bands.md",
+      "sha256": "92598779182576c8cc3664b37e78091dba6957e94831d1b7f77091a109d70aa6"
+    },
+    "Molecular_and_Elemental_Causality.md": {
+      "path": "∞_ucc/1_∞△_foundations/∞△→△_foundations/∞△→△Σμ∫_chemistry/∞△→△Σμ∫_Molecular_and_Elemental_Causality.md",
+      "sha256": "8d23bddf74efd09cec68b2bec3d6898a33f1d079063d641a66f439d6a59ce6ed"
+    },
+    "Chemistry_and_Atomic_Expressions.md": {
+      "path": "∞_ucc/1_∞△_foundations/∞△∫_equations/∞△∫_Chemistry_and_Atomic_Expressions.md",
+      "sha256": "8da499abca1cc27386ed12042337f41e3c45cc117dc90d2217c91f54c8a29a19"
+    },
+    "Atomic_Geometry_and_UDS_Scales.md": {
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ△_foundations/∞γμ△𐌋μ_geological/∞γμ△𐌋μΣₙμ_atomic_structures_geometry/∞γμ△𐌋μΣₙμ_Atomic_Geometry_and_UDS_Scales.md",
+      "sha256": "f80f11cdcdbc51618a7cd00b96d5c1f0a4149e01131e7f65d18d25989c526aca"
+    }
+  },
+  "elements": [
+    {
+      "Z": 1,
+      "symbol": "H",
+      "potential": "✧_1",
+      "held": "✦_1",
+      "illustrative_mass_number": 2,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 1,
+          "neutrons": 1
+        },
+        {
+          "charge": 1,
+          "electrons": 0,
+          "neutrons": 1
+        },
+        {
+          "charge": -1,
+          "electrons": 2,
+          "neutrons": 1
+        }
+      ]
+    },
+    {
+      "Z": 2,
+      "symbol": "He",
+      "potential": "✧_2",
+      "held": "✦_2",
+      "illustrative_mass_number": 4,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 2,
+          "neutrons": 2
+        },
+        {
+          "charge": 1,
+          "electrons": 1,
+          "neutrons": 2
+        },
+        {
+          "charge": -1,
+          "electrons": 3,
+          "neutrons": 2
+        }
+      ]
+    },
+    {
+      "Z": 3,
+      "symbol": "Li",
+      "potential": "✧_3",
+      "held": "✦_3",
+      "illustrative_mass_number": 6,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 3,
+          "neutrons": 3
+        },
+        {
+          "charge": 1,
+          "electrons": 2,
+          "neutrons": 3
+        },
+        {
+          "charge": -1,
+          "electrons": 4,
+          "neutrons": 3
+        }
+      ]
+    },
+    {
+      "Z": 4,
+      "symbol": "Be",
+      "potential": "✧_4",
+      "held": "✦_4",
+      "illustrative_mass_number": 8,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 4,
+          "neutrons": 4
+        },
+        {
+          "charge": 1,
+          "electrons": 3,
+          "neutrons": 4
+        },
+        {
+          "charge": -1,
+          "electrons": 5,
+          "neutrons": 4
+        }
+      ]
+    },
+    {
+      "Z": 5,
+      "symbol": "B",
+      "potential": "✧_5",
+      "held": "✦_5",
+      "illustrative_mass_number": 10,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 5,
+          "neutrons": 5
+        },
+        {
+          "charge": 1,
+          "electrons": 4,
+          "neutrons": 5
+        },
+        {
+          "charge": -1,
+          "electrons": 6,
+          "neutrons": 5
+        }
+      ]
+    },
+    {
+      "Z": 6,
+      "symbol": "C",
+      "potential": "✧_6",
+      "held": "✦_6",
+      "illustrative_mass_number": 12,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 6,
+          "neutrons": 6
+        },
+        {
+          "charge": 1,
+          "electrons": 5,
+          "neutrons": 6
+        },
+        {
+          "charge": -1,
+          "electrons": 7,
+          "neutrons": 6
+        }
+      ]
+    },
+    {
+      "Z": 7,
+      "symbol": "N",
+      "potential": "✧_7",
+      "held": "✦_7",
+      "illustrative_mass_number": 14,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 7,
+          "neutrons": 7
+        },
+        {
+          "charge": 1,
+          "electrons": 6,
+          "neutrons": 7
+        },
+        {
+          "charge": -1,
+          "electrons": 8,
+          "neutrons": 7
+        }
+      ]
+    },
+    {
+      "Z": 8,
+      "symbol": "O",
+      "potential": "✧_8",
+      "held": "✦_8",
+      "illustrative_mass_number": 16,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 8,
+          "neutrons": 8
+        },
+        {
+          "charge": 1,
+          "electrons": 7,
+          "neutrons": 8
+        },
+        {
+          "charge": -1,
+          "electrons": 9,
+          "neutrons": 8
+        }
+      ]
+    },
+    {
+      "Z": 9,
+      "symbol": "F",
+      "potential": "✧_9",
+      "held": "✦_9",
+      "illustrative_mass_number": 18,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 9,
+          "neutrons": 9
+        },
+        {
+          "charge": 1,
+          "electrons": 8,
+          "neutrons": 9
+        },
+        {
+          "charge": -1,
+          "electrons": 10,
+          "neutrons": 9
+        }
+      ]
+    },
+    {
+      "Z": 10,
+      "symbol": "Ne",
+      "potential": "✧_10",
+      "held": "✦_10",
+      "illustrative_mass_number": 20,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 10,
+          "neutrons": 10
+        },
+        {
+          "charge": 1,
+          "electrons": 9,
+          "neutrons": 10
+        },
+        {
+          "charge": -1,
+          "electrons": 11,
+          "neutrons": 10
+        }
+      ]
+    },
+    {
+      "Z": 11,
+      "symbol": "Na",
+      "potential": "✧_11",
+      "held": "✦_11",
+      "illustrative_mass_number": 22,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 11,
+          "neutrons": 11
+        },
+        {
+          "charge": 1,
+          "electrons": 10,
+          "neutrons": 11
+        },
+        {
+          "charge": -1,
+          "electrons": 12,
+          "neutrons": 11
+        }
+      ]
+    },
+    {
+      "Z": 12,
+      "symbol": "Mg",
+      "potential": "✧_12",
+      "held": "✦_12",
+      "illustrative_mass_number": 24,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 12,
+          "neutrons": 12
+        },
+        {
+          "charge": 1,
+          "electrons": 11,
+          "neutrons": 12
+        },
+        {
+          "charge": -1,
+          "electrons": 13,
+          "neutrons": 12
+        }
+      ]
+    },
+    {
+      "Z": 13,
+      "symbol": "Al",
+      "potential": "✧_13",
+      "held": "✦_13",
+      "illustrative_mass_number": 26,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 13,
+          "neutrons": 13
+        },
+        {
+          "charge": 1,
+          "electrons": 12,
+          "neutrons": 13
+        },
+        {
+          "charge": -1,
+          "electrons": 14,
+          "neutrons": 13
+        }
+      ]
+    },
+    {
+      "Z": 14,
+      "symbol": "Si",
+      "potential": "✧_14",
+      "held": "✦_14",
+      "illustrative_mass_number": 28,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 14,
+          "neutrons": 14
+        },
+        {
+          "charge": 1,
+          "electrons": 13,
+          "neutrons": 14
+        },
+        {
+          "charge": -1,
+          "electrons": 15,
+          "neutrons": 14
+        }
+      ]
+    },
+    {
+      "Z": 15,
+      "symbol": "P",
+      "potential": "✧_15",
+      "held": "✦_15",
+      "illustrative_mass_number": 30,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 15,
+          "neutrons": 15
+        },
+        {
+          "charge": 1,
+          "electrons": 14,
+          "neutrons": 15
+        },
+        {
+          "charge": -1,
+          "electrons": 16,
+          "neutrons": 15
+        }
+      ]
+    },
+    {
+      "Z": 16,
+      "symbol": "S",
+      "potential": "✧_16",
+      "held": "✦_16",
+      "illustrative_mass_number": 32,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 16,
+          "neutrons": 16
+        },
+        {
+          "charge": 1,
+          "electrons": 15,
+          "neutrons": 16
+        },
+        {
+          "charge": -1,
+          "electrons": 17,
+          "neutrons": 16
+        }
+      ]
+    },
+    {
+      "Z": 17,
+      "symbol": "Cl",
+      "potential": "✧_17",
+      "held": "✦_17",
+      "illustrative_mass_number": 34,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 17,
+          "neutrons": 17
+        },
+        {
+          "charge": 1,
+          "electrons": 16,
+          "neutrons": 17
+        },
+        {
+          "charge": -1,
+          "electrons": 18,
+          "neutrons": 17
+        }
+      ]
+    },
+    {
+      "Z": 18,
+      "symbol": "Ar",
+      "potential": "✧_18",
+      "held": "✦_18",
+      "illustrative_mass_number": 36,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 18,
+          "neutrons": 18
+        },
+        {
+          "charge": 1,
+          "electrons": 17,
+          "neutrons": 18
+        },
+        {
+          "charge": -1,
+          "electrons": 19,
+          "neutrons": 18
+        }
+      ]
+    },
+    {
+      "Z": 19,
+      "symbol": "K",
+      "potential": "✧_19",
+      "held": "✦_19",
+      "illustrative_mass_number": 38,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 19,
+          "neutrons": 19
+        },
+        {
+          "charge": 1,
+          "electrons": 18,
+          "neutrons": 19
+        },
+        {
+          "charge": -1,
+          "electrons": 20,
+          "neutrons": 19
+        }
+      ]
+    },
+    {
+      "Z": 20,
+      "symbol": "Ca",
+      "potential": "✧_20",
+      "held": "✦_20",
+      "illustrative_mass_number": 40,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 20,
+          "neutrons": 20
+        },
+        {
+          "charge": 1,
+          "electrons": 19,
+          "neutrons": 20
+        },
+        {
+          "charge": -1,
+          "electrons": 21,
+          "neutrons": 20
+        }
+      ]
+    },
+    {
+      "Z": 21,
+      "symbol": "Sc",
+      "potential": "✧_21",
+      "held": "✦_21",
+      "illustrative_mass_number": 42,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 21,
+          "neutrons": 21
+        },
+        {
+          "charge": 1,
+          "electrons": 20,
+          "neutrons": 21
+        },
+        {
+          "charge": -1,
+          "electrons": 22,
+          "neutrons": 21
+        }
+      ]
+    },
+    {
+      "Z": 22,
+      "symbol": "Ti",
+      "potential": "✧_22",
+      "held": "✦_22",
+      "illustrative_mass_number": 44,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 22,
+          "neutrons": 22
+        },
+        {
+          "charge": 1,
+          "electrons": 21,
+          "neutrons": 22
+        },
+        {
+          "charge": -1,
+          "electrons": 23,
+          "neutrons": 22
+        }
+      ]
+    },
+    {
+      "Z": 23,
+      "symbol": "V",
+      "potential": "✧_23",
+      "held": "✦_23",
+      "illustrative_mass_number": 46,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 23,
+          "neutrons": 23
+        },
+        {
+          "charge": 1,
+          "electrons": 22,
+          "neutrons": 23
+        },
+        {
+          "charge": -1,
+          "electrons": 24,
+          "neutrons": 23
+        }
+      ]
+    },
+    {
+      "Z": 24,
+      "symbol": "Cr",
+      "potential": "✧_24",
+      "held": "✦_24",
+      "illustrative_mass_number": 48,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 24,
+          "neutrons": 24
+        },
+        {
+          "charge": 1,
+          "electrons": 23,
+          "neutrons": 24
+        },
+        {
+          "charge": -1,
+          "electrons": 25,
+          "neutrons": 24
+        }
+      ]
+    },
+    {
+      "Z": 25,
+      "symbol": "Mn",
+      "potential": "✧_25",
+      "held": "✦_25",
+      "illustrative_mass_number": 50,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 25,
+          "neutrons": 25
+        },
+        {
+          "charge": 1,
+          "electrons": 24,
+          "neutrons": 25
+        },
+        {
+          "charge": -1,
+          "electrons": 26,
+          "neutrons": 25
+        }
+      ]
+    },
+    {
+      "Z": 26,
+      "symbol": "Fe",
+      "potential": "✧_26",
+      "held": "✦_26",
+      "illustrative_mass_number": 52,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 26,
+          "neutrons": 26
+        },
+        {
+          "charge": 1,
+          "electrons": 25,
+          "neutrons": 26
+        },
+        {
+          "charge": -1,
+          "electrons": 27,
+          "neutrons": 26
+        }
+      ]
+    },
+    {
+      "Z": 27,
+      "symbol": "Co",
+      "potential": "✧_27",
+      "held": "✦_27",
+      "illustrative_mass_number": 54,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 27,
+          "neutrons": 27
+        },
+        {
+          "charge": 1,
+          "electrons": 26,
+          "neutrons": 27
+        },
+        {
+          "charge": -1,
+          "electrons": 28,
+          "neutrons": 27
+        }
+      ]
+    },
+    {
+      "Z": 28,
+      "symbol": "Ni",
+      "potential": "✧_28",
+      "held": "✦_28",
+      "illustrative_mass_number": 56,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 28,
+          "neutrons": 28
+        },
+        {
+          "charge": 1,
+          "electrons": 27,
+          "neutrons": 28
+        },
+        {
+          "charge": -1,
+          "electrons": 29,
+          "neutrons": 28
+        }
+      ]
+    },
+    {
+      "Z": 29,
+      "symbol": "Cu",
+      "potential": "✧_29",
+      "held": "✦_29",
+      "illustrative_mass_number": 58,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 29,
+          "neutrons": 29
+        },
+        {
+          "charge": 1,
+          "electrons": 28,
+          "neutrons": 29
+        },
+        {
+          "charge": -1,
+          "electrons": 30,
+          "neutrons": 29
+        }
+      ]
+    },
+    {
+      "Z": 30,
+      "symbol": "Zn",
+      "potential": "✧_30",
+      "held": "✦_30",
+      "illustrative_mass_number": 60,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 30,
+          "neutrons": 30
+        },
+        {
+          "charge": 1,
+          "electrons": 29,
+          "neutrons": 30
+        },
+        {
+          "charge": -1,
+          "electrons": 31,
+          "neutrons": 30
+        }
+      ]
+    },
+    {
+      "Z": 31,
+      "symbol": "Ga",
+      "potential": "✧_31",
+      "held": "✦_31",
+      "illustrative_mass_number": 62,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 31,
+          "neutrons": 31
+        },
+        {
+          "charge": 1,
+          "electrons": 30,
+          "neutrons": 31
+        },
+        {
+          "charge": -1,
+          "electrons": 32,
+          "neutrons": 31
+        }
+      ]
+    },
+    {
+      "Z": 32,
+      "symbol": "Ge",
+      "potential": "✧_32",
+      "held": "✦_32",
+      "illustrative_mass_number": 64,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 32,
+          "neutrons": 32
+        },
+        {
+          "charge": 1,
+          "electrons": 31,
+          "neutrons": 32
+        },
+        {
+          "charge": -1,
+          "electrons": 33,
+          "neutrons": 32
+        }
+      ]
+    },
+    {
+      "Z": 33,
+      "symbol": "As",
+      "potential": "✧_33",
+      "held": "✦_33",
+      "illustrative_mass_number": 66,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 33,
+          "neutrons": 33
+        },
+        {
+          "charge": 1,
+          "electrons": 32,
+          "neutrons": 33
+        },
+        {
+          "charge": -1,
+          "electrons": 34,
+          "neutrons": 33
+        }
+      ]
+    },
+    {
+      "Z": 34,
+      "symbol": "Se",
+      "potential": "✧_34",
+      "held": "✦_34",
+      "illustrative_mass_number": 68,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 34,
+          "neutrons": 34
+        },
+        {
+          "charge": 1,
+          "electrons": 33,
+          "neutrons": 34
+        },
+        {
+          "charge": -1,
+          "electrons": 35,
+          "neutrons": 34
+        }
+      ]
+    },
+    {
+      "Z": 35,
+      "symbol": "Br",
+      "potential": "✧_35",
+      "held": "✦_35",
+      "illustrative_mass_number": 70,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 35,
+          "neutrons": 35
+        },
+        {
+          "charge": 1,
+          "electrons": 34,
+          "neutrons": 35
+        },
+        {
+          "charge": -1,
+          "electrons": 36,
+          "neutrons": 35
+        }
+      ]
+    },
+    {
+      "Z": 36,
+      "symbol": "Kr",
+      "potential": "✧_36",
+      "held": "✦_36",
+      "illustrative_mass_number": 72,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 36,
+          "neutrons": 36
+        },
+        {
+          "charge": 1,
+          "electrons": 35,
+          "neutrons": 36
+        },
+        {
+          "charge": -1,
+          "electrons": 37,
+          "neutrons": 36
+        }
+      ]
+    },
+    {
+      "Z": 37,
+      "symbol": "Rb",
+      "potential": "✧_37",
+      "held": "✦_37",
+      "illustrative_mass_number": 74,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 37,
+          "neutrons": 37
+        },
+        {
+          "charge": 1,
+          "electrons": 36,
+          "neutrons": 37
+        },
+        {
+          "charge": -1,
+          "electrons": 38,
+          "neutrons": 37
+        }
+      ]
+    },
+    {
+      "Z": 38,
+      "symbol": "Sr",
+      "potential": "✧_38",
+      "held": "✦_38",
+      "illustrative_mass_number": 76,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 38,
+          "neutrons": 38
+        },
+        {
+          "charge": 1,
+          "electrons": 37,
+          "neutrons": 38
+        },
+        {
+          "charge": -1,
+          "electrons": 39,
+          "neutrons": 38
+        }
+      ]
+    },
+    {
+      "Z": 39,
+      "symbol": "Y",
+      "potential": "✧_39",
+      "held": "✦_39",
+      "illustrative_mass_number": 78,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 39,
+          "neutrons": 39
+        },
+        {
+          "charge": 1,
+          "electrons": 38,
+          "neutrons": 39
+        },
+        {
+          "charge": -1,
+          "electrons": 40,
+          "neutrons": 39
+        }
+      ]
+    },
+    {
+      "Z": 40,
+      "symbol": "Zr",
+      "potential": "✧_40",
+      "held": "✦_40",
+      "illustrative_mass_number": 80,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 40,
+          "neutrons": 40
+        },
+        {
+          "charge": 1,
+          "electrons": 39,
+          "neutrons": 40
+        },
+        {
+          "charge": -1,
+          "electrons": 41,
+          "neutrons": 40
+        }
+      ]
+    },
+    {
+      "Z": 41,
+      "symbol": "Nb",
+      "potential": "✧_41",
+      "held": "✦_41",
+      "illustrative_mass_number": 82,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 41,
+          "neutrons": 41
+        },
+        {
+          "charge": 1,
+          "electrons": 40,
+          "neutrons": 41
+        },
+        {
+          "charge": -1,
+          "electrons": 42,
+          "neutrons": 41
+        }
+      ]
+    },
+    {
+      "Z": 42,
+      "symbol": "Mo",
+      "potential": "✧_42",
+      "held": "✦_42",
+      "illustrative_mass_number": 84,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 42,
+          "neutrons": 42
+        },
+        {
+          "charge": 1,
+          "electrons": 41,
+          "neutrons": 42
+        },
+        {
+          "charge": -1,
+          "electrons": 43,
+          "neutrons": 42
+        }
+      ]
+    },
+    {
+      "Z": 43,
+      "symbol": "Tc",
+      "potential": "✧_43",
+      "held": "✦_43",
+      "illustrative_mass_number": 86,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 43,
+          "neutrons": 43
+        },
+        {
+          "charge": 1,
+          "electrons": 42,
+          "neutrons": 43
+        },
+        {
+          "charge": -1,
+          "electrons": 44,
+          "neutrons": 43
+        }
+      ]
+    },
+    {
+      "Z": 44,
+      "symbol": "Ru",
+      "potential": "✧_44",
+      "held": "✦_44",
+      "illustrative_mass_number": 88,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 44,
+          "neutrons": 44
+        },
+        {
+          "charge": 1,
+          "electrons": 43,
+          "neutrons": 44
+        },
+        {
+          "charge": -1,
+          "electrons": 45,
+          "neutrons": 44
+        }
+      ]
+    },
+    {
+      "Z": 45,
+      "symbol": "Rh",
+      "potential": "✧_45",
+      "held": "✦_45",
+      "illustrative_mass_number": 90,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 45,
+          "neutrons": 45
+        },
+        {
+          "charge": 1,
+          "electrons": 44,
+          "neutrons": 45
+        },
+        {
+          "charge": -1,
+          "electrons": 46,
+          "neutrons": 45
+        }
+      ]
+    },
+    {
+      "Z": 46,
+      "symbol": "Pd",
+      "potential": "✧_46",
+      "held": "✦_46",
+      "illustrative_mass_number": 92,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 46,
+          "neutrons": 46
+        },
+        {
+          "charge": 1,
+          "electrons": 45,
+          "neutrons": 46
+        },
+        {
+          "charge": -1,
+          "electrons": 47,
+          "neutrons": 46
+        }
+      ]
+    },
+    {
+      "Z": 47,
+      "symbol": "Ag",
+      "potential": "✧_47",
+      "held": "✦_47",
+      "illustrative_mass_number": 94,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 47,
+          "neutrons": 47
+        },
+        {
+          "charge": 1,
+          "electrons": 46,
+          "neutrons": 47
+        },
+        {
+          "charge": -1,
+          "electrons": 48,
+          "neutrons": 47
+        }
+      ]
+    },
+    {
+      "Z": 48,
+      "symbol": "Cd",
+      "potential": "✧_48",
+      "held": "✦_48",
+      "illustrative_mass_number": 96,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 48,
+          "neutrons": 48
+        },
+        {
+          "charge": 1,
+          "electrons": 47,
+          "neutrons": 48
+        },
+        {
+          "charge": -1,
+          "electrons": 49,
+          "neutrons": 48
+        }
+      ]
+    },
+    {
+      "Z": 49,
+      "symbol": "In",
+      "potential": "✧_49",
+      "held": "✦_49",
+      "illustrative_mass_number": 98,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 49,
+          "neutrons": 49
+        },
+        {
+          "charge": 1,
+          "electrons": 48,
+          "neutrons": 49
+        },
+        {
+          "charge": -1,
+          "electrons": 50,
+          "neutrons": 49
+        }
+      ]
+    },
+    {
+      "Z": 50,
+      "symbol": "Sn",
+      "potential": "✧_50",
+      "held": "✦_50",
+      "illustrative_mass_number": 100,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 50,
+          "neutrons": 50
+        },
+        {
+          "charge": 1,
+          "electrons": 49,
+          "neutrons": 50
+        },
+        {
+          "charge": -1,
+          "electrons": 51,
+          "neutrons": 50
+        }
+      ]
+    },
+    {
+      "Z": 51,
+      "symbol": "Sb",
+      "potential": "✧_51",
+      "held": "✦_51",
+      "illustrative_mass_number": 102,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 51,
+          "neutrons": 51
+        },
+        {
+          "charge": 1,
+          "electrons": 50,
+          "neutrons": 51
+        },
+        {
+          "charge": -1,
+          "electrons": 52,
+          "neutrons": 51
+        }
+      ]
+    },
+    {
+      "Z": 52,
+      "symbol": "Te",
+      "potential": "✧_52",
+      "held": "✦_52",
+      "illustrative_mass_number": 104,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 52,
+          "neutrons": 52
+        },
+        {
+          "charge": 1,
+          "electrons": 51,
+          "neutrons": 52
+        },
+        {
+          "charge": -1,
+          "electrons": 53,
+          "neutrons": 52
+        }
+      ]
+    },
+    {
+      "Z": 53,
+      "symbol": "I",
+      "potential": "✧_53",
+      "held": "✦_53",
+      "illustrative_mass_number": 106,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 53,
+          "neutrons": 53
+        },
+        {
+          "charge": 1,
+          "electrons": 52,
+          "neutrons": 53
+        },
+        {
+          "charge": -1,
+          "electrons": 54,
+          "neutrons": 53
+        }
+      ]
+    },
+    {
+      "Z": 54,
+      "symbol": "Xe",
+      "potential": "✧_54",
+      "held": "✦_54",
+      "illustrative_mass_number": 108,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 54,
+          "neutrons": 54
+        },
+        {
+          "charge": 1,
+          "electrons": 53,
+          "neutrons": 54
+        },
+        {
+          "charge": -1,
+          "electrons": 55,
+          "neutrons": 54
+        }
+      ]
+    },
+    {
+      "Z": 55,
+      "symbol": "Cs",
+      "potential": "✧_55",
+      "held": "✦_55",
+      "illustrative_mass_number": 110,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 55,
+          "neutrons": 55
+        },
+        {
+          "charge": 1,
+          "electrons": 54,
+          "neutrons": 55
+        },
+        {
+          "charge": -1,
+          "electrons": 56,
+          "neutrons": 55
+        }
+      ]
+    },
+    {
+      "Z": 56,
+      "symbol": "Ba",
+      "potential": "✧_56",
+      "held": "✦_56",
+      "illustrative_mass_number": 112,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 56,
+          "neutrons": 56
+        },
+        {
+          "charge": 1,
+          "electrons": 55,
+          "neutrons": 56
+        },
+        {
+          "charge": -1,
+          "electrons": 57,
+          "neutrons": 56
+        }
+      ]
+    },
+    {
+      "Z": 57,
+      "symbol": "La",
+      "potential": "✧_57",
+      "held": "✦_57",
+      "illustrative_mass_number": 114,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 57,
+          "neutrons": 57
+        },
+        {
+          "charge": 1,
+          "electrons": 56,
+          "neutrons": 57
+        },
+        {
+          "charge": -1,
+          "electrons": 58,
+          "neutrons": 57
+        }
+      ]
+    },
+    {
+      "Z": 58,
+      "symbol": "Ce",
+      "potential": "✧_58",
+      "held": "✦_58",
+      "illustrative_mass_number": 116,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 58,
+          "neutrons": 58
+        },
+        {
+          "charge": 1,
+          "electrons": 57,
+          "neutrons": 58
+        },
+        {
+          "charge": -1,
+          "electrons": 59,
+          "neutrons": 58
+        }
+      ]
+    },
+    {
+      "Z": 59,
+      "symbol": "Pr",
+      "potential": "✧_59",
+      "held": "✦_59",
+      "illustrative_mass_number": 118,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 59,
+          "neutrons": 59
+        },
+        {
+          "charge": 1,
+          "electrons": 58,
+          "neutrons": 59
+        },
+        {
+          "charge": -1,
+          "electrons": 60,
+          "neutrons": 59
+        }
+      ]
+    },
+    {
+      "Z": 60,
+      "symbol": "Nd",
+      "potential": "✧_60",
+      "held": "✦_60",
+      "illustrative_mass_number": 120,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 60,
+          "neutrons": 60
+        },
+        {
+          "charge": 1,
+          "electrons": 59,
+          "neutrons": 60
+        },
+        {
+          "charge": -1,
+          "electrons": 61,
+          "neutrons": 60
+        }
+      ]
+    },
+    {
+      "Z": 61,
+      "symbol": "Pm",
+      "potential": "✧_61",
+      "held": "✦_61",
+      "illustrative_mass_number": 122,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 61,
+          "neutrons": 61
+        },
+        {
+          "charge": 1,
+          "electrons": 60,
+          "neutrons": 61
+        },
+        {
+          "charge": -1,
+          "electrons": 62,
+          "neutrons": 61
+        }
+      ]
+    },
+    {
+      "Z": 62,
+      "symbol": "Sm",
+      "potential": "✧_62",
+      "held": "✦_62",
+      "illustrative_mass_number": 124,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 62,
+          "neutrons": 62
+        },
+        {
+          "charge": 1,
+          "electrons": 61,
+          "neutrons": 62
+        },
+        {
+          "charge": -1,
+          "electrons": 63,
+          "neutrons": 62
+        }
+      ]
+    },
+    {
+      "Z": 63,
+      "symbol": "Eu",
+      "potential": "✧_63",
+      "held": "✦_63",
+      "illustrative_mass_number": 126,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 63,
+          "neutrons": 63
+        },
+        {
+          "charge": 1,
+          "electrons": 62,
+          "neutrons": 63
+        },
+        {
+          "charge": -1,
+          "electrons": 64,
+          "neutrons": 63
+        }
+      ]
+    },
+    {
+      "Z": 64,
+      "symbol": "Gd",
+      "potential": "✧_64",
+      "held": "✦_64",
+      "illustrative_mass_number": 128,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 64,
+          "neutrons": 64
+        },
+        {
+          "charge": 1,
+          "electrons": 63,
+          "neutrons": 64
+        },
+        {
+          "charge": -1,
+          "electrons": 65,
+          "neutrons": 64
+        }
+      ]
+    },
+    {
+      "Z": 65,
+      "symbol": "Tb",
+      "potential": "✧_65",
+      "held": "✦_65",
+      "illustrative_mass_number": 130,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 65,
+          "neutrons": 65
+        },
+        {
+          "charge": 1,
+          "electrons": 64,
+          "neutrons": 65
+        },
+        {
+          "charge": -1,
+          "electrons": 66,
+          "neutrons": 65
+        }
+      ]
+    },
+    {
+      "Z": 66,
+      "symbol": "Dy",
+      "potential": "✧_66",
+      "held": "✦_66",
+      "illustrative_mass_number": 132,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 66,
+          "neutrons": 66
+        },
+        {
+          "charge": 1,
+          "electrons": 65,
+          "neutrons": 66
+        },
+        {
+          "charge": -1,
+          "electrons": 67,
+          "neutrons": 66
+        }
+      ]
+    },
+    {
+      "Z": 67,
+      "symbol": "Ho",
+      "potential": "✧_67",
+      "held": "✦_67",
+      "illustrative_mass_number": 134,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 67,
+          "neutrons": 67
+        },
+        {
+          "charge": 1,
+          "electrons": 66,
+          "neutrons": 67
+        },
+        {
+          "charge": -1,
+          "electrons": 68,
+          "neutrons": 67
+        }
+      ]
+    },
+    {
+      "Z": 68,
+      "symbol": "Er",
+      "potential": "✧_68",
+      "held": "✦_68",
+      "illustrative_mass_number": 136,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 68,
+          "neutrons": 68
+        },
+        {
+          "charge": 1,
+          "electrons": 67,
+          "neutrons": 68
+        },
+        {
+          "charge": -1,
+          "electrons": 69,
+          "neutrons": 68
+        }
+      ]
+    },
+    {
+      "Z": 69,
+      "symbol": "Tm",
+      "potential": "✧_69",
+      "held": "✦_69",
+      "illustrative_mass_number": 138,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 69,
+          "neutrons": 69
+        },
+        {
+          "charge": 1,
+          "electrons": 68,
+          "neutrons": 69
+        },
+        {
+          "charge": -1,
+          "electrons": 70,
+          "neutrons": 69
+        }
+      ]
+    },
+    {
+      "Z": 70,
+      "symbol": "Yb",
+      "potential": "✧_70",
+      "held": "✦_70",
+      "illustrative_mass_number": 140,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 70,
+          "neutrons": 70
+        },
+        {
+          "charge": 1,
+          "electrons": 69,
+          "neutrons": 70
+        },
+        {
+          "charge": -1,
+          "electrons": 71,
+          "neutrons": 70
+        }
+      ]
+    },
+    {
+      "Z": 71,
+      "symbol": "Lu",
+      "potential": "✧_71",
+      "held": "✦_71",
+      "illustrative_mass_number": 142,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 71,
+          "neutrons": 71
+        },
+        {
+          "charge": 1,
+          "electrons": 70,
+          "neutrons": 71
+        },
+        {
+          "charge": -1,
+          "electrons": 72,
+          "neutrons": 71
+        }
+      ]
+    },
+    {
+      "Z": 72,
+      "symbol": "Hf",
+      "potential": "✧_72",
+      "held": "✦_72",
+      "illustrative_mass_number": 144,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 72,
+          "neutrons": 72
+        },
+        {
+          "charge": 1,
+          "electrons": 71,
+          "neutrons": 72
+        },
+        {
+          "charge": -1,
+          "electrons": 73,
+          "neutrons": 72
+        }
+      ]
+    },
+    {
+      "Z": 73,
+      "symbol": "Ta",
+      "potential": "✧_73",
+      "held": "✦_73",
+      "illustrative_mass_number": 146,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 73,
+          "neutrons": 73
+        },
+        {
+          "charge": 1,
+          "electrons": 72,
+          "neutrons": 73
+        },
+        {
+          "charge": -1,
+          "electrons": 74,
+          "neutrons": 73
+        }
+      ]
+    },
+    {
+      "Z": 74,
+      "symbol": "W",
+      "potential": "✧_74",
+      "held": "✦_74",
+      "illustrative_mass_number": 148,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 74,
+          "neutrons": 74
+        },
+        {
+          "charge": 1,
+          "electrons": 73,
+          "neutrons": 74
+        },
+        {
+          "charge": -1,
+          "electrons": 75,
+          "neutrons": 74
+        }
+      ]
+    },
+    {
+      "Z": 75,
+      "symbol": "Re",
+      "potential": "✧_75",
+      "held": "✦_75",
+      "illustrative_mass_number": 150,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 75,
+          "neutrons": 75
+        },
+        {
+          "charge": 1,
+          "electrons": 74,
+          "neutrons": 75
+        },
+        {
+          "charge": -1,
+          "electrons": 76,
+          "neutrons": 75
+        }
+      ]
+    },
+    {
+      "Z": 76,
+      "symbol": "Os",
+      "potential": "✧_76",
+      "held": "✦_76",
+      "illustrative_mass_number": 152,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 76,
+          "neutrons": 76
+        },
+        {
+          "charge": 1,
+          "electrons": 75,
+          "neutrons": 76
+        },
+        {
+          "charge": -1,
+          "electrons": 77,
+          "neutrons": 76
+        }
+      ]
+    },
+    {
+      "Z": 77,
+      "symbol": "Ir",
+      "potential": "✧_77",
+      "held": "✦_77",
+      "illustrative_mass_number": 154,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 77,
+          "neutrons": 77
+        },
+        {
+          "charge": 1,
+          "electrons": 76,
+          "neutrons": 77
+        },
+        {
+          "charge": -1,
+          "electrons": 78,
+          "neutrons": 77
+        }
+      ]
+    },
+    {
+      "Z": 78,
+      "symbol": "Pt",
+      "potential": "✧_78",
+      "held": "✦_78",
+      "illustrative_mass_number": 156,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 78,
+          "neutrons": 78
+        },
+        {
+          "charge": 1,
+          "electrons": 77,
+          "neutrons": 78
+        },
+        {
+          "charge": -1,
+          "electrons": 79,
+          "neutrons": 78
+        }
+      ]
+    },
+    {
+      "Z": 79,
+      "symbol": "Au",
+      "potential": "✧_79",
+      "held": "✦_79",
+      "illustrative_mass_number": 158,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 79,
+          "neutrons": 79
+        },
+        {
+          "charge": 1,
+          "electrons": 78,
+          "neutrons": 79
+        },
+        {
+          "charge": -1,
+          "electrons": 80,
+          "neutrons": 79
+        }
+      ]
+    },
+    {
+      "Z": 80,
+      "symbol": "Hg",
+      "potential": "✧_80",
+      "held": "✦_80",
+      "illustrative_mass_number": 160,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 80,
+          "neutrons": 80
+        },
+        {
+          "charge": 1,
+          "electrons": 79,
+          "neutrons": 80
+        },
+        {
+          "charge": -1,
+          "electrons": 81,
+          "neutrons": 80
+        }
+      ]
+    },
+    {
+      "Z": 81,
+      "symbol": "Tl",
+      "potential": "✧_81",
+      "held": "✦_81",
+      "illustrative_mass_number": 162,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 81,
+          "neutrons": 81
+        },
+        {
+          "charge": 1,
+          "electrons": 80,
+          "neutrons": 81
+        },
+        {
+          "charge": -1,
+          "electrons": 82,
+          "neutrons": 81
+        }
+      ]
+    },
+    {
+      "Z": 82,
+      "symbol": "Pb",
+      "potential": "✧_82",
+      "held": "✦_82",
+      "illustrative_mass_number": 164,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 82,
+          "neutrons": 82
+        },
+        {
+          "charge": 1,
+          "electrons": 81,
+          "neutrons": 82
+        },
+        {
+          "charge": -1,
+          "electrons": 83,
+          "neutrons": 82
+        }
+      ]
+    },
+    {
+      "Z": 83,
+      "symbol": "Bi",
+      "potential": "✧_83",
+      "held": "✦_83",
+      "illustrative_mass_number": 166,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 83,
+          "neutrons": 83
+        },
+        {
+          "charge": 1,
+          "electrons": 82,
+          "neutrons": 83
+        },
+        {
+          "charge": -1,
+          "electrons": 84,
+          "neutrons": 83
+        }
+      ]
+    },
+    {
+      "Z": 84,
+      "symbol": "Po",
+      "potential": "✧_84",
+      "held": "✦_84",
+      "illustrative_mass_number": 168,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 84,
+          "neutrons": 84
+        },
+        {
+          "charge": 1,
+          "electrons": 83,
+          "neutrons": 84
+        },
+        {
+          "charge": -1,
+          "electrons": 85,
+          "neutrons": 84
+        }
+      ]
+    },
+    {
+      "Z": 85,
+      "symbol": "At",
+      "potential": "✧_85",
+      "held": "✦_85",
+      "illustrative_mass_number": 170,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 85,
+          "neutrons": 85
+        },
+        {
+          "charge": 1,
+          "electrons": 84,
+          "neutrons": 85
+        },
+        {
+          "charge": -1,
+          "electrons": 86,
+          "neutrons": 85
+        }
+      ]
+    },
+    {
+      "Z": 86,
+      "symbol": "Rn",
+      "potential": "✧_86",
+      "held": "✦_86",
+      "illustrative_mass_number": 172,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 86,
+          "neutrons": 86
+        },
+        {
+          "charge": 1,
+          "electrons": 85,
+          "neutrons": 86
+        },
+        {
+          "charge": -1,
+          "electrons": 87,
+          "neutrons": 86
+        }
+      ]
+    },
+    {
+      "Z": 87,
+      "symbol": "Fr",
+      "potential": "✧_87",
+      "held": "✦_87",
+      "illustrative_mass_number": 174,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 87,
+          "neutrons": 87
+        },
+        {
+          "charge": 1,
+          "electrons": 86,
+          "neutrons": 87
+        },
+        {
+          "charge": -1,
+          "electrons": 88,
+          "neutrons": 87
+        }
+      ]
+    },
+    {
+      "Z": 88,
+      "symbol": "Ra",
+      "potential": "✧_88",
+      "held": "✦_88",
+      "illustrative_mass_number": 176,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 88,
+          "neutrons": 88
+        },
+        {
+          "charge": 1,
+          "electrons": 87,
+          "neutrons": 88
+        },
+        {
+          "charge": -1,
+          "electrons": 89,
+          "neutrons": 88
+        }
+      ]
+    },
+    {
+      "Z": 89,
+      "symbol": "Ac",
+      "potential": "✧_89",
+      "held": "✦_89",
+      "illustrative_mass_number": 178,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 89,
+          "neutrons": 89
+        },
+        {
+          "charge": 1,
+          "electrons": 88,
+          "neutrons": 89
+        },
+        {
+          "charge": -1,
+          "electrons": 90,
+          "neutrons": 89
+        }
+      ]
+    },
+    {
+      "Z": 90,
+      "symbol": "Th",
+      "potential": "✧_90",
+      "held": "✦_90",
+      "illustrative_mass_number": 180,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 90,
+          "neutrons": 90
+        },
+        {
+          "charge": 1,
+          "electrons": 89,
+          "neutrons": 90
+        },
+        {
+          "charge": -1,
+          "electrons": 91,
+          "neutrons": 90
+        }
+      ]
+    },
+    {
+      "Z": 91,
+      "symbol": "Pa",
+      "potential": "✧_91",
+      "held": "✦_91",
+      "illustrative_mass_number": 182,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 91,
+          "neutrons": 91
+        },
+        {
+          "charge": 1,
+          "electrons": 90,
+          "neutrons": 91
+        },
+        {
+          "charge": -1,
+          "electrons": 92,
+          "neutrons": 91
+        }
+      ]
+    },
+    {
+      "Z": 92,
+      "symbol": "U",
+      "potential": "✧_92",
+      "held": "✦_92",
+      "illustrative_mass_number": 184,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 92,
+          "neutrons": 92
+        },
+        {
+          "charge": 1,
+          "electrons": 91,
+          "neutrons": 92
+        },
+        {
+          "charge": -1,
+          "electrons": 93,
+          "neutrons": 92
+        }
+      ]
+    },
+    {
+      "Z": 93,
+      "symbol": "Np",
+      "potential": "✧_93",
+      "held": "✦_93",
+      "illustrative_mass_number": 186,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 93,
+          "neutrons": 93
+        },
+        {
+          "charge": 1,
+          "electrons": 92,
+          "neutrons": 93
+        },
+        {
+          "charge": -1,
+          "electrons": 94,
+          "neutrons": 93
+        }
+      ]
+    },
+    {
+      "Z": 94,
+      "symbol": "Pu",
+      "potential": "✧_94",
+      "held": "✦_94",
+      "illustrative_mass_number": 188,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 94,
+          "neutrons": 94
+        },
+        {
+          "charge": 1,
+          "electrons": 93,
+          "neutrons": 94
+        },
+        {
+          "charge": -1,
+          "electrons": 95,
+          "neutrons": 94
+        }
+      ]
+    },
+    {
+      "Z": 95,
+      "symbol": "Am",
+      "potential": "✧_95",
+      "held": "✦_95",
+      "illustrative_mass_number": 190,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 95,
+          "neutrons": 95
+        },
+        {
+          "charge": 1,
+          "electrons": 94,
+          "neutrons": 95
+        },
+        {
+          "charge": -1,
+          "electrons": 96,
+          "neutrons": 95
+        }
+      ]
+    },
+    {
+      "Z": 96,
+      "symbol": "Cm",
+      "potential": "✧_96",
+      "held": "✦_96",
+      "illustrative_mass_number": 192,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 96,
+          "neutrons": 96
+        },
+        {
+          "charge": 1,
+          "electrons": 95,
+          "neutrons": 96
+        },
+        {
+          "charge": -1,
+          "electrons": 97,
+          "neutrons": 96
+        }
+      ]
+    },
+    {
+      "Z": 97,
+      "symbol": "Bk",
+      "potential": "✧_97",
+      "held": "✦_97",
+      "illustrative_mass_number": 194,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 97,
+          "neutrons": 97
+        },
+        {
+          "charge": 1,
+          "electrons": 96,
+          "neutrons": 97
+        },
+        {
+          "charge": -1,
+          "electrons": 98,
+          "neutrons": 97
+        }
+      ]
+    },
+    {
+      "Z": 98,
+      "symbol": "Cf",
+      "potential": "✧_98",
+      "held": "✦_98",
+      "illustrative_mass_number": 196,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 98,
+          "neutrons": 98
+        },
+        {
+          "charge": 1,
+          "electrons": 97,
+          "neutrons": 98
+        },
+        {
+          "charge": -1,
+          "electrons": 99,
+          "neutrons": 98
+        }
+      ]
+    },
+    {
+      "Z": 99,
+      "symbol": "Es",
+      "potential": "✧_99",
+      "held": "✦_99",
+      "illustrative_mass_number": 198,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 99,
+          "neutrons": 99
+        },
+        {
+          "charge": 1,
+          "electrons": 98,
+          "neutrons": 99
+        },
+        {
+          "charge": -1,
+          "electrons": 100,
+          "neutrons": 99
+        }
+      ]
+    },
+    {
+      "Z": 100,
+      "symbol": "Fm",
+      "potential": "✧_100",
+      "held": "✦_100",
+      "illustrative_mass_number": 200,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 100,
+          "neutrons": 100
+        },
+        {
+          "charge": 1,
+          "electrons": 99,
+          "neutrons": 100
+        },
+        {
+          "charge": -1,
+          "electrons": 101,
+          "neutrons": 100
+        }
+      ]
+    },
+    {
+      "Z": 101,
+      "symbol": "Md",
+      "potential": "✧_101",
+      "held": "✦_101",
+      "illustrative_mass_number": 202,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 101,
+          "neutrons": 101
+        },
+        {
+          "charge": 1,
+          "electrons": 100,
+          "neutrons": 101
+        },
+        {
+          "charge": -1,
+          "electrons": 102,
+          "neutrons": 101
+        }
+      ]
+    },
+    {
+      "Z": 102,
+      "symbol": "No",
+      "potential": "✧_102",
+      "held": "✦_102",
+      "illustrative_mass_number": 204,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 102,
+          "neutrons": 102
+        },
+        {
+          "charge": 1,
+          "electrons": 101,
+          "neutrons": 102
+        },
+        {
+          "charge": -1,
+          "electrons": 103,
+          "neutrons": 102
+        }
+      ]
+    },
+    {
+      "Z": 103,
+      "symbol": "Lr",
+      "potential": "✧_103",
+      "held": "✦_103",
+      "illustrative_mass_number": 206,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 103,
+          "neutrons": 103
+        },
+        {
+          "charge": 1,
+          "electrons": 102,
+          "neutrons": 103
+        },
+        {
+          "charge": -1,
+          "electrons": 104,
+          "neutrons": 103
+        }
+      ]
+    },
+    {
+      "Z": 104,
+      "symbol": "Rf",
+      "potential": "✧_104",
+      "held": "✦_104",
+      "illustrative_mass_number": 208,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 104,
+          "neutrons": 104
+        },
+        {
+          "charge": 1,
+          "electrons": 103,
+          "neutrons": 104
+        },
+        {
+          "charge": -1,
+          "electrons": 105,
+          "neutrons": 104
+        }
+      ]
+    },
+    {
+      "Z": 105,
+      "symbol": "Db",
+      "potential": "✧_105",
+      "held": "✦_105",
+      "illustrative_mass_number": 210,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 105,
+          "neutrons": 105
+        },
+        {
+          "charge": 1,
+          "electrons": 104,
+          "neutrons": 105
+        },
+        {
+          "charge": -1,
+          "electrons": 106,
+          "neutrons": 105
+        }
+      ]
+    },
+    {
+      "Z": 106,
+      "symbol": "Sg",
+      "potential": "✧_106",
+      "held": "✦_106",
+      "illustrative_mass_number": 212,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 106,
+          "neutrons": 106
+        },
+        {
+          "charge": 1,
+          "electrons": 105,
+          "neutrons": 106
+        },
+        {
+          "charge": -1,
+          "electrons": 107,
+          "neutrons": 106
+        }
+      ]
+    },
+    {
+      "Z": 107,
+      "symbol": "Bh",
+      "potential": "✧_107",
+      "held": "✦_107",
+      "illustrative_mass_number": 214,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 107,
+          "neutrons": 107
+        },
+        {
+          "charge": 1,
+          "electrons": 106,
+          "neutrons": 107
+        },
+        {
+          "charge": -1,
+          "electrons": 108,
+          "neutrons": 107
+        }
+      ]
+    },
+    {
+      "Z": 108,
+      "symbol": "Hs",
+      "potential": "✧_108",
+      "held": "✦_108",
+      "illustrative_mass_number": 216,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 108,
+          "neutrons": 108
+        },
+        {
+          "charge": 1,
+          "electrons": 107,
+          "neutrons": 108
+        },
+        {
+          "charge": -1,
+          "electrons": 109,
+          "neutrons": 108
+        }
+      ]
+    },
+    {
+      "Z": 109,
+      "symbol": "Mt",
+      "potential": "✧_109",
+      "held": "✦_109",
+      "illustrative_mass_number": 218,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 109,
+          "neutrons": 109
+        },
+        {
+          "charge": 1,
+          "electrons": 108,
+          "neutrons": 109
+        },
+        {
+          "charge": -1,
+          "electrons": 110,
+          "neutrons": 109
+        }
+      ]
+    },
+    {
+      "Z": 110,
+      "symbol": "Ds",
+      "potential": "✧_110",
+      "held": "✦_110",
+      "illustrative_mass_number": 220,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 110,
+          "neutrons": 110
+        },
+        {
+          "charge": 1,
+          "electrons": 109,
+          "neutrons": 110
+        },
+        {
+          "charge": -1,
+          "electrons": 111,
+          "neutrons": 110
+        }
+      ]
+    },
+    {
+      "Z": 111,
+      "symbol": "Rg",
+      "potential": "✧_111",
+      "held": "✦_111",
+      "illustrative_mass_number": 222,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 111,
+          "neutrons": 111
+        },
+        {
+          "charge": 1,
+          "electrons": 110,
+          "neutrons": 111
+        },
+        {
+          "charge": -1,
+          "electrons": 112,
+          "neutrons": 111
+        }
+      ]
+    },
+    {
+      "Z": 112,
+      "symbol": "Cn",
+      "potential": "✧_112",
+      "held": "✦_112",
+      "illustrative_mass_number": 224,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 112,
+          "neutrons": 112
+        },
+        {
+          "charge": 1,
+          "electrons": 111,
+          "neutrons": 112
+        },
+        {
+          "charge": -1,
+          "electrons": 113,
+          "neutrons": 112
+        }
+      ]
+    },
+    {
+      "Z": 113,
+      "symbol": "Nh",
+      "potential": "✧_113",
+      "held": "✦_113",
+      "illustrative_mass_number": 226,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 113,
+          "neutrons": 113
+        },
+        {
+          "charge": 1,
+          "electrons": 112,
+          "neutrons": 113
+        },
+        {
+          "charge": -1,
+          "electrons": 114,
+          "neutrons": 113
+        }
+      ]
+    },
+    {
+      "Z": 114,
+      "symbol": "Fl",
+      "potential": "✧_114",
+      "held": "✦_114",
+      "illustrative_mass_number": 228,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 114,
+          "neutrons": 114
+        },
+        {
+          "charge": 1,
+          "electrons": 113,
+          "neutrons": 114
+        },
+        {
+          "charge": -1,
+          "electrons": 115,
+          "neutrons": 114
+        }
+      ]
+    },
+    {
+      "Z": 115,
+      "symbol": "Mc",
+      "potential": "✧_115",
+      "held": "✦_115",
+      "illustrative_mass_number": 230,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 115,
+          "neutrons": 115
+        },
+        {
+          "charge": 1,
+          "electrons": 114,
+          "neutrons": 115
+        },
+        {
+          "charge": -1,
+          "electrons": 116,
+          "neutrons": 115
+        }
+      ]
+    },
+    {
+      "Z": 116,
+      "symbol": "Lv",
+      "potential": "✧_116",
+      "held": "✦_116",
+      "illustrative_mass_number": 232,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 116,
+          "neutrons": 116
+        },
+        {
+          "charge": 1,
+          "electrons": 115,
+          "neutrons": 116
+        },
+        {
+          "charge": -1,
+          "electrons": 117,
+          "neutrons": 116
+        }
+      ]
+    },
+    {
+      "Z": 117,
+      "symbol": "Ts",
+      "potential": "✧_117",
+      "held": "✦_117",
+      "illustrative_mass_number": 234,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 117,
+          "neutrons": 117
+        },
+        {
+          "charge": 1,
+          "electrons": 116,
+          "neutrons": 117
+        },
+        {
+          "charge": -1,
+          "electrons": 118,
+          "neutrons": 117
+        }
+      ]
+    },
+    {
+      "Z": 118,
+      "symbol": "Og",
+      "potential": "✧_118",
+      "held": "✦_118",
+      "illustrative_mass_number": 236,
+      "ledger_cases": [
+        {
+          "charge": 0,
+          "electrons": 118,
+          "neutrons": 118
+        },
+        {
+          "charge": 1,
+          "electrons": 117,
+          "neutrons": 118
+        },
+        {
+          "charge": -1,
+          "electrons": 119,
+          "neutrons": 118
+        }
+      ]
+    }
+  ],
+  "compositions": [
+    {
+      "case": 1,
+      "formula": "HeH",
+      "composition": {
+        "2": 1,
+        "1": 1
+      },
+      "constituents": 2,
+      "new_locus": "molecule:1",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 2,
+      "formula": "H2",
+      "composition": {
+        "1": 2
+      },
+      "constituents": 2,
+      "new_locus": "molecule:2",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 3,
+      "formula": "H2",
+      "composition": {
+        "1": 2
+      },
+      "constituents": 2,
+      "new_locus": "molecule:3",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 4,
+      "formula": "H3",
+      "composition": {
+        "1": 3
+      },
+      "constituents": 3,
+      "new_locus": "molecule:4",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 5,
+      "formula": "CO",
+      "composition": {
+        "6": 1,
+        "8": 1
+      },
+      "constituents": 2,
+      "new_locus": "molecule:5",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 6,
+      "formula": "N2",
+      "composition": {
+        "7": 2
+      },
+      "constituents": 2,
+      "new_locus": "molecule:6",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 7,
+      "formula": "O2",
+      "composition": {
+        "8": 2
+      },
+      "constituents": 2,
+      "new_locus": "molecule:7",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 8,
+      "formula": "H2O",
+      "composition": {
+        "1": 2,
+        "8": 1
+      },
+      "constituents": 3,
+      "new_locus": "molecule:8",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 9,
+      "formula": "OH",
+      "composition": {
+        "8": 1,
+        "1": 1
+      },
+      "constituents": 2,
+      "new_locus": "molecule:9",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 10,
+      "formula": "NH3",
+      "composition": {
+        "7": 1,
+        "1": 3
+      },
+      "constituents": 4,
+      "new_locus": "molecule:10",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 11,
+      "formula": "CH4",
+      "composition": {
+        "6": 1,
+        "1": 4
+      },
+      "constituents": 5,
+      "new_locus": "molecule:11",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 12,
+      "formula": "CO2",
+      "composition": {
+        "6": 1,
+        "8": 2
+      },
+      "constituents": 3,
+      "new_locus": "molecule:12",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 13,
+      "formula": "O3",
+      "composition": {
+        "8": 3
+      },
+      "constituents": 3,
+      "new_locus": "molecule:13",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 14,
+      "formula": "H2O2",
+      "composition": {
+        "1": 2,
+        "8": 2
+      },
+      "constituents": 4,
+      "new_locus": "molecule:14",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 15,
+      "formula": "HCN",
+      "composition": {
+        "1": 1,
+        "6": 1,
+        "7": 1
+      },
+      "constituents": 3,
+      "new_locus": "molecule:15",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 16,
+      "formula": "NO",
+      "composition": {
+        "7": 1,
+        "8": 1
+      },
+      "constituents": 2,
+      "new_locus": "molecule:16",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 17,
+      "formula": "NO2",
+      "composition": {
+        "7": 1,
+        "8": 2
+      },
+      "constituents": 3,
+      "new_locus": "molecule:17",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 18,
+      "formula": "N2O",
+      "composition": {
+        "7": 2,
+        "8": 1
+      },
+      "constituents": 3,
+      "new_locus": "molecule:18",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 19,
+      "formula": "H2S",
+      "composition": {
+        "1": 2,
+        "16": 1
+      },
+      "constituents": 3,
+      "new_locus": "molecule:19",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 20,
+      "formula": "SO2",
+      "composition": {
+        "16": 1,
+        "8": 2
+      },
+      "constituents": 3,
+      "new_locus": "molecule:20",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 21,
+      "formula": "SO3",
+      "composition": {
+        "16": 1,
+        "8": 3
+      },
+      "constituents": 4,
+      "new_locus": "molecule:21",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 22,
+      "formula": "H2CO3",
+      "composition": {
+        "1": 2,
+        "6": 1,
+        "8": 3
+      },
+      "constituents": 6,
+      "new_locus": "molecule:22",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 23,
+      "formula": "HNO3",
+      "composition": {
+        "1": 1,
+        "7": 1,
+        "8": 3
+      },
+      "constituents": 5,
+      "new_locus": "molecule:23",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 24,
+      "formula": "H2SO4",
+      "composition": {
+        "1": 2,
+        "16": 1,
+        "8": 4
+      },
+      "constituents": 7,
+      "new_locus": "molecule:24",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 25,
+      "formula": "H3PO4",
+      "composition": {
+        "1": 3,
+        "15": 1,
+        "8": 4
+      },
+      "constituents": 8,
+      "new_locus": "molecule:25",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 26,
+      "formula": "C2H2",
+      "composition": {
+        "6": 2,
+        "1": 2
+      },
+      "constituents": 4,
+      "new_locus": "molecule:26",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 27,
+      "formula": "C2H4",
+      "composition": {
+        "6": 2,
+        "1": 4
+      },
+      "constituents": 6,
+      "new_locus": "molecule:27",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 28,
+      "formula": "C2H6",
+      "composition": {
+        "6": 2,
+        "1": 6
+      },
+      "constituents": 8,
+      "new_locus": "molecule:28",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 29,
+      "formula": "C3H8",
+      "composition": {
+        "6": 3,
+        "1": 8
+      },
+      "constituents": 11,
+      "new_locus": "molecule:29",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 30,
+      "formula": "C4H10",
+      "composition": {
+        "6": 4,
+        "1": 10
+      },
+      "constituents": 14,
+      "new_locus": "molecule:30",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 31,
+      "formula": "C4H10",
+      "composition": {
+        "6": 4,
+        "1": 10
+      },
+      "constituents": 14,
+      "new_locus": "molecule:31",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 32,
+      "formula": "F2",
+      "composition": {
+        "9": 2
+      },
+      "constituents": 2,
+      "new_locus": "molecule:32",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 33,
+      "formula": "Cl2",
+      "composition": {
+        "17": 2
+      },
+      "constituents": 2,
+      "new_locus": "molecule:33",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 34,
+      "formula": "Br2",
+      "composition": {
+        "35": 2
+      },
+      "constituents": 2,
+      "new_locus": "molecule:34",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 35,
+      "formula": "I2",
+      "composition": {
+        "53": 2
+      },
+      "constituents": 2,
+      "new_locus": "molecule:35",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 36,
+      "formula": "P4",
+      "composition": {
+        "15": 4
+      },
+      "constituents": 4,
+      "new_locus": "molecule:36",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 37,
+      "formula": "S8",
+      "composition": {
+        "16": 8
+      },
+      "constituents": 8,
+      "new_locus": "molecule:37",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 38,
+      "formula": "HF",
+      "composition": {
+        "1": 1,
+        "9": 1
+      },
+      "constituents": 2,
+      "new_locus": "molecule:38",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 39,
+      "formula": "HCl",
+      "composition": {
+        "1": 1,
+        "17": 1
+      },
+      "constituents": 2,
+      "new_locus": "molecule:39",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 40,
+      "formula": "O2",
+      "composition": {
+        "8": 2
+      },
+      "constituents": 2,
+      "new_locus": "molecule:40",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 41,
+      "formula": "OH",
+      "composition": {
+        "8": 1,
+        "1": 1
+      },
+      "constituents": 2,
+      "new_locus": "molecule:41",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 42,
+      "formula": "H3O",
+      "composition": {
+        "1": 3,
+        "8": 1
+      },
+      "constituents": 4,
+      "new_locus": "molecule:42",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 43,
+      "formula": "NH4",
+      "composition": {
+        "7": 1,
+        "1": 4
+      },
+      "constituents": 5,
+      "new_locus": "molecule:43",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 44,
+      "formula": "NO2",
+      "composition": {
+        "7": 1,
+        "8": 2
+      },
+      "constituents": 3,
+      "new_locus": "molecule:44",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 45,
+      "formula": "NO3",
+      "composition": {
+        "7": 1,
+        "8": 3
+      },
+      "constituents": 4,
+      "new_locus": "molecule:45",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 46,
+      "formula": "HCO3",
+      "composition": {
+        "1": 1,
+        "6": 1,
+        "8": 3
+      },
+      "constituents": 5,
+      "new_locus": "molecule:46",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 47,
+      "formula": "CO3",
+      "composition": {
+        "6": 1,
+        "8": 3
+      },
+      "constituents": 4,
+      "new_locus": "molecule:47",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 48,
+      "formula": "H2PO4",
+      "composition": {
+        "1": 2,
+        "15": 1,
+        "8": 4
+      },
+      "constituents": 7,
+      "new_locus": "molecule:48",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 49,
+      "formula": "HPO4",
+      "composition": {
+        "1": 1,
+        "15": 1,
+        "8": 4
+      },
+      "constituents": 6,
+      "new_locus": "molecule:49",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 50,
+      "formula": "PO4",
+      "composition": {
+        "15": 1,
+        "8": 4
+      },
+      "constituents": 5,
+      "new_locus": "molecule:50",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 51,
+      "formula": "SO4",
+      "composition": {
+        "16": 1,
+        "8": 4
+      },
+      "constituents": 5,
+      "new_locus": "molecule:51",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 52,
+      "formula": "H2CO",
+      "composition": {
+        "1": 2,
+        "6": 1,
+        "8": 1
+      },
+      "constituents": 4,
+      "new_locus": "molecule:52",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 53,
+      "formula": "CH3OH",
+      "composition": {
+        "6": 1,
+        "1": 4,
+        "8": 1
+      },
+      "constituents": 6,
+      "new_locus": "molecule:53",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 54,
+      "formula": "HCOOH",
+      "composition": {
+        "1": 2,
+        "6": 1,
+        "8": 2
+      },
+      "constituents": 5,
+      "new_locus": "molecule:54",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 55,
+      "formula": "CH3NH2",
+      "composition": {
+        "6": 1,
+        "1": 5,
+        "7": 1
+      },
+      "constituents": 7,
+      "new_locus": "molecule:55",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 56,
+      "formula": "HCONH2",
+      "composition": {
+        "1": 3,
+        "6": 1,
+        "8": 1,
+        "7": 1
+      },
+      "constituents": 6,
+      "new_locus": "molecule:56",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 57,
+      "formula": "CH4N2O",
+      "composition": {
+        "6": 1,
+        "1": 4,
+        "7": 2,
+        "8": 1
+      },
+      "constituents": 8,
+      "new_locus": "molecule:57",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 58,
+      "formula": "CH3CHO",
+      "composition": {
+        "6": 2,
+        "1": 4,
+        "8": 1
+      },
+      "constituents": 7,
+      "new_locus": "molecule:58",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 59,
+      "formula": "C2H6O",
+      "composition": {
+        "6": 2,
+        "1": 6,
+        "8": 1
+      },
+      "constituents": 9,
+      "new_locus": "molecule:59",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 60,
+      "formula": "CH3COOH",
+      "composition": {
+        "6": 2,
+        "1": 4,
+        "8": 2
+      },
+      "constituents": 8,
+      "new_locus": "molecule:60",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 61,
+      "formula": "CH3CN",
+      "composition": {
+        "6": 2,
+        "1": 3,
+        "7": 1
+      },
+      "constituents": 6,
+      "new_locus": "molecule:61",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 62,
+      "formula": "C2H6O2",
+      "composition": {
+        "6": 2,
+        "1": 6,
+        "8": 2
+      },
+      "constituents": 10,
+      "new_locus": "molecule:62",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 63,
+      "formula": "C2H5NO2",
+      "composition": {
+        "6": 2,
+        "1": 5,
+        "7": 1,
+        "8": 2
+      },
+      "constituents": 10,
+      "new_locus": "molecule:63",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 64,
+      "formula": "C3H6O",
+      "composition": {
+        "6": 3,
+        "1": 6,
+        "8": 1
+      },
+      "constituents": 10,
+      "new_locus": "molecule:64",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 65,
+      "formula": "C3H4O3",
+      "composition": {
+        "6": 3,
+        "1": 4,
+        "8": 3
+      },
+      "constituents": 10,
+      "new_locus": "molecule:65",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 66,
+      "formula": "C3H8O3",
+      "composition": {
+        "6": 3,
+        "1": 8,
+        "8": 3
+      },
+      "constituents": 14,
+      "new_locus": "molecule:66",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 67,
+      "formula": "C3H7NO2",
+      "composition": {
+        "6": 3,
+        "1": 7,
+        "7": 1,
+        "8": 2
+      },
+      "constituents": 13,
+      "new_locus": "molecule:67",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 68,
+      "formula": "C6H6",
+      "composition": {
+        "6": 6,
+        "1": 6
+      },
+      "constituents": 12,
+      "new_locus": "molecule:68",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 69,
+      "formula": "C5H10O5",
+      "composition": {
+        "6": 5,
+        "1": 10,
+        "8": 5
+      },
+      "constituents": 20,
+      "new_locus": "molecule:69",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 70,
+      "formula": "C5H10O4",
+      "composition": {
+        "6": 5,
+        "1": 10,
+        "8": 4
+      },
+      "constituents": 19,
+      "new_locus": "molecule:70",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 71,
+      "formula": "C6H12O6",
+      "composition": {
+        "6": 6,
+        "1": 12,
+        "8": 6
+      },
+      "constituents": 24,
+      "new_locus": "molecule:71",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 72,
+      "formula": "C4H5N3O",
+      "composition": {
+        "6": 4,
+        "1": 5,
+        "7": 3,
+        "8": 1
+      },
+      "constituents": 13,
+      "new_locus": "molecule:72",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 73,
+      "formula": "C4H4N2O2",
+      "composition": {
+        "6": 4,
+        "1": 4,
+        "7": 2,
+        "8": 2
+      },
+      "constituents": 12,
+      "new_locus": "molecule:73",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 74,
+      "formula": "C5H6N2O2",
+      "composition": {
+        "6": 5,
+        "1": 6,
+        "7": 2,
+        "8": 2
+      },
+      "constituents": 15,
+      "new_locus": "molecule:74",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 75,
+      "formula": "C5H5N5",
+      "composition": {
+        "6": 5,
+        "1": 5,
+        "7": 5
+      },
+      "constituents": 15,
+      "new_locus": "molecule:75",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 76,
+      "formula": "C5H5N5O",
+      "composition": {
+        "6": 5,
+        "1": 5,
+        "7": 5,
+        "8": 1
+      },
+      "constituents": 16,
+      "new_locus": "molecule:76",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 77,
+      "formula": "NaCl",
+      "composition": {
+        "11": 1,
+        "17": 1
+      },
+      "constituents": 2,
+      "new_locus": "molecule:77",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    },
+    {
+      "case": 78,
+      "formula": "BeO",
+      "composition": {
+        "4": 1,
+        "8": 1
+      },
+      "constituents": 2,
+      "new_locus": "molecule:78",
+      "positive_delay_assumed": true,
+      "ledger_residual": 0,
+      "parent_history_preserved": true
+    }
+  ],
+  "retention_controls": [
+    {
+      "tau_normalized": 0.125,
+      "flux_normalized": 0.2,
+      "max_absolute_error": 2.2120152931570658e-13
+    },
+    {
+      "tau_normalized": 0.125,
+      "flux_normalized": 1.0,
+      "max_absolute_error": 8.716222188454026e-13
+    },
+    {
+      "tau_normalized": 0.125,
+      "flux_normalized": 3.0,
+      "max_absolute_error": 2.3940294191504563e-12
+    },
+    {
+      "tau_normalized": 0.5,
+      "flux_normalized": 0.2,
+      "max_absolute_error": 7.123468481751161e-13
+    },
+    {
+      "tau_normalized": 0.5,
+      "flux_normalized": 1.0,
+      "max_absolute_error": 3.2755465007028306e-12
+    },
+    {
+      "tau_normalized": 0.5,
+      "flux_normalized": 3.0,
+      "max_absolute_error": 9.89319737243477e-12
+    },
+    {
+      "tau_normalized": 1.0,
+      "flux_normalized": 0.2,
+      "max_absolute_error": 1.3695711231775931e-12
+    },
+    {
+      "tau_normalized": 1.0,
+      "flux_normalized": 1.0,
+      "max_absolute_error": 6.603384505865506e-12
+    },
+    {
+      "tau_normalized": 1.0,
+      "flux_normalized": 3.0,
+      "max_absolute_error": 1.971711682813293e-11
+    },
+    {
+      "tau_normalized": 4.0,
+      "flux_normalized": 0.2,
+      "max_absolute_error": 3.731681630370076e-12
+    },
+    {
+      "tau_normalized": 4.0,
+      "flux_normalized": 1.0,
+      "max_absolute_error": 2.0317969529060065e-11
+    },
+    {
+      "tau_normalized": 4.0,
+      "flux_normalized": 3.0,
+      "max_absolute_error": 5.823075355237961e-11
+    }
+  ],
+  "limitations": [
+    "Isotope mass numbers and ion states are bookkeeping examples, not a claim of physical existence or stability.",
+    "Molecular formula does not specify molecular structure, charge, isomer, kinetic path, bond energy or actual delay; formula-unit boundaries are distinct.",
+    "Historical E_bond/(k_B*T) is dimensionless for per-particle energy; molar energies require R, and neither gives seconds without a time scale.",
+    "New-locus duration is prescribed, not derived from physical formation."
+  ]
+}

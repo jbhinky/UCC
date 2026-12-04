@@ -1,0 +1,699 @@
+{
+  "anchoring_functional": [
+    {
+      "analytic_hessian_at_zero": 0.0,
+      "eta": 0.0,
+      "values": [
+        {
+          "absolute_error": 0.0,
+          "functional": 7.5398223686155035,
+          "inclination_rad": 0.0
+        },
+        {
+          "absolute_error": 0.0,
+          "functional": 7.5398223686155035,
+          "inclination_rad": 0.01
+        },
+        {
+          "absolute_error": 0.0,
+          "functional": 7.5398223686155035,
+          "inclination_rad": 0.1
+        },
+        {
+          "absolute_error": 0.0,
+          "functional": 7.5398223686155035,
+          "inclination_rad": 0.3
+        },
+        {
+          "absolute_error": 0.0,
+          "functional": 7.5398223686155035,
+          "inclination_rad": 0.6
+        }
+      ]
+    },
+    {
+      "analytic_hessian_at_zero": 0.12566370614359174,
+      "eta": 0.1,
+      "values": [
+        {
+          "absolute_error": 0.0,
+          "functional": 7.5398223686155035,
+          "inclination_rad": 0.0
+        },
+        {
+          "absolute_error": 0.0,
+          "functional": 7.539828651591375,
+          "inclination_rad": 0.01
+        },
+        {
+          "absolute_error": 8.881784197001252e-16,
+          "functional": 7.540448595541653,
+          "inclination_rad": 0.1
+        },
+        {
+          "absolute_error": 0.0,
+          "functional": 7.54530961210594,
+          "inclination_rad": 0.3
+        },
+        {
+          "absolute_error": 0.0,
+          "functional": 7.55985449055705,
+          "inclination_rad": 0.6
+        }
+      ]
+    },
+    {
+      "analytic_hessian_at_zero": 0.6283185307179586,
+      "eta": 0.5,
+      "values": [
+        {
+          "absolute_error": 0.0,
+          "functional": 7.5398223686155035,
+          "inclination_rad": 0.0
+        },
+        {
+          "absolute_error": 0.0,
+          "functional": 7.539853783494856,
+          "inclination_rad": 0.01
+        },
+        {
+          "absolute_error": 0.0,
+          "functional": 7.542953503246246,
+          "inclination_rad": 0.1
+        },
+        {
+          "absolute_error": 8.881784197001252e-16,
+          "functional": 7.567258586067681,
+          "inclination_rad": 0.3
+        },
+        {
+          "absolute_error": 8.881784197001252e-16,
+          "functional": 7.639982978323232,
+          "inclination_rad": 0.6
+        }
+      ]
+    }
+  ],
+  "eclipse_comparison": {
+    "lunar": {
+      "count": 12,
+      "max_abs_s": 5.81388920545578,
+      "records": [
+        {
+          "calculated_TT_JD": 2459360.972151554,
+          "calculated_type": "T",
+          "date": "2021-05-26",
+          "reference_TD_JD": 2459360.972141204,
+          "reference_type": "T",
+          "timing_difference_s": 0.89426189661026
+        },
+        {
+          "calculated_TT_JD": 2459537.8778191614,
+          "calculated_type": "P",
+          "date": "2021-11-19",
+          "reference_TD_JD": 2459537.877847222,
+          "reference_type": "P",
+          "timing_difference_s": -2.4244487285614014
+        },
+        {
+          "calculated_TT_JD": 2459715.6754871914,
+          "calculated_type": "T",
+          "date": "2022-05-16",
+          "reference_TD_JD": 2459715.675486111,
+          "reference_type": "T",
+          "timing_difference_s": 0.09334087371826172
+        },
+        {
+          "calculated_TT_JD": 2459891.958556867,
+          "calculated_type": "T",
+          "date": "2022-11-08",
+          "reference_TD_JD": 2459891.958587963,
+          "reference_type": "T",
+          "timing_difference_s": -2.6866883039474487
+        },
+        {
+          "calculated_TT_JD": 2460070.2251011203,
+          "calculated_type": "N",
+          "date": "2023-05-05",
+          "reference_TD_JD": 2460070.22505787,
+          "reference_type": "N",
+          "timing_difference_s": 3.7368133664131165
+        },
+        {
+          "calculated_TT_JD": 2460246.3438910428,
+          "calculated_type": "P",
+          "date": "2023-10-28",
+          "reference_TD_JD": 2460246.343958333,
+          "reference_type": "P",
+          "timing_difference_s": -5.81388920545578
+        },
+        {
+          "calculated_TT_JD": 2460394.8014152846,
+          "calculated_type": "N",
+          "date": "2024-03-25",
+          "reference_TD_JD": 2460394.8013773146,
+          "reference_type": "N",
+          "timing_difference_s": 3.2806098461151123
+        },
+        {
+          "calculated_TT_JD": 2460571.614889239,
+          "calculated_type": "P",
+          "date": "2024-09-18",
+          "reference_TD_JD": 2460571.614872685,
+          "reference_type": "P",
+          "timing_difference_s": 1.430247724056244
+        },
+        {
+          "calculated_TT_JD": 2460748.791625023,
+          "calculated_type": "T",
+          "date": "2025-03-14",
+          "reference_TD_JD": 2460748.7916203705,
+          "reference_type": "T",
+          "timing_difference_s": 0.4019692540168762
+        },
+        {
+          "calculated_TT_JD": 2460926.2589994147,
+          "calculated_type": "T",
+          "date": "2025-09-07",
+          "reference_TD_JD": 2460926.2590046297,
+          "reference_type": "T",
+          "timing_difference_s": -0.45057088136672974
+        },
+        {
+          "calculated_TT_JD": 2461102.982541611,
+          "calculated_type": "T",
+          "date": "2026-03-03",
+          "reference_TD_JD": 2461102.9825462964,
+          "reference_type": "T",
+          "timing_difference_s": -0.4048258066177368
+        },
+        {
+          "calculated_TT_JD": 2461280.6764718303,
+          "calculated_type": "P",
+          "date": "2026-08-28",
+          "reference_TD_JD": 2461280.676435185,
+          "reference_type": "P",
+          "timing_difference_s": 3.1661465764045715
+        }
+      ],
+      "rms_s": 2.6619340612768987,
+      "type_matches": 12
+    },
+    "solar": {
+      "count": 12,
+      "max_abs_s": 5.339621007442474,
+      "records": [
+        {
+          "calculated_TT_JD": 2459375.946577795,
+          "calculated_type": "A",
+          "date": "2021-06-10",
+          "reference_TD_JD": 2459375.9465972222,
+          "reference_type": "A",
+          "timing_difference_s": -1.6785264015197754
+        },
+        {
+          "calculated_TT_JD": 2459552.815771796,
+          "calculated_type": "T",
+          "date": "2021-12-04",
+          "reference_TD_JD": 2459552.8157175924,
+          "reference_type": "T",
+          "timing_difference_s": 4.683177173137665
+        },
+        {
+          "calculated_TT_JD": 2459700.362977493,
+          "calculated_type": "P",
+          "date": "2022-04-30",
+          "reference_TD_JD": 2459700.3629166665,
+          "reference_type": "P",
+          "timing_difference_s": 5.255413055419922
+        },
+        {
+          "calculated_TT_JD": 2459877.959194777,
+          "calculated_type": "P",
+          "date": "2022-10-25",
+          "reference_TD_JD": 2459877.959247685,
+          "reference_type": "P",
+          "timing_difference_s": -4.5712485909461975
+        },
+        {
+          "calculated_TT_JD": 2460054.6791190594,
+          "calculated_type": "H",
+          "date": "2023-04-20",
+          "reference_TD_JD": 2460054.679108796,
+          "reference_type": "H",
+          "timing_difference_s": 0.8867383003234863
+        },
+        {
+          "calculated_TT_JD": 2460232.250465702,
+          "calculated_type": "A",
+          "date": "2023-10-14",
+          "reference_TD_JD": 2460232.250462963,
+          "reference_type": "A",
+          "timing_difference_s": 0.23665130138397217
+        },
+        {
+          "calculated_TT_JD": 2460409.262879152,
+          "calculated_type": "T",
+          "date": "2024-04-08",
+          "reference_TD_JD": 2460409.2628356484,
+          "reference_type": "T",
+          "timing_difference_s": 3.75870019197464
+        },
+        {
+          "calculated_TT_JD": 2460586.282096247,
+          "calculated_type": "A",
+          "date": "2024-10-02",
+          "reference_TD_JD": 2460586.2820949075,
+          "reference_type": "A",
+          "timing_difference_s": 0.11575073003768921
+        },
+        {
+          "calculated_TT_JD": 2460763.9504119204,
+          "calculated_type": "P",
+          "date": "2025-03-29",
+          "reference_TD_JD": 2460763.9504166665,
+          "reference_type": "P",
+          "timing_difference_s": -0.41005611419677734
+        },
+        {
+          "calculated_TT_JD": 2460940.3216358754,
+          "calculated_type": "P",
+          "date": "2025-09-21",
+          "reference_TD_JD": 2460940.321574074,
+          "reference_type": "P",
+          "timing_difference_s": 5.339621007442474
+        },
+        {
+          "calculated_TT_JD": 2461089.0090610147,
+          "calculated_type": "A",
+          "date": "2026-02-17",
+          "reference_TD_JD": 2461089.009085648,
+          "reference_type": "A",
+          "timing_difference_s": -2.1283328533172607
+        },
+        {
+          "calculated_TT_JD": 2461265.2410448054,
+          "calculated_type": "T",
+          "date": "2026-08-12",
+          "reference_TD_JD": 2461265.241030093,
+          "reference_type": "T",
+          "timing_difference_s": 1.271165907382965
+        }
+      ],
+      "rms_s": 3.2025273276712984,
+      "type_matches": 12
+    }
+  },
+  "field_control_output_sha256": "133c9154dad5d91f53fa5f8b5c66877787d76d602cc1c1af4e6255d856d15dbc",
+  "nonthermal_diagnostic": [
+    {
+      "grid_points": 301,
+      "normalized_luminosity": 0.1,
+      "overlap_points": 0,
+      "owner": "Galactic",
+      "stable_points": 301,
+      "thermal_proxy_points": 0
+    },
+    {
+      "grid_points": 301,
+      "normalized_luminosity": 1.0,
+      "overlap_points": 141,
+      "owner": "Galactic",
+      "stable_points": 301,
+      "thermal_proxy_points": 141
+    },
+    {
+      "grid_points": 301,
+      "normalized_luminosity": 10.0,
+      "overlap_points": 0,
+      "owner": "Galactic",
+      "stable_points": 301,
+      "thermal_proxy_points": 0
+    },
+    {
+      "grid_points": 301,
+      "normalized_luminosity": 0.1,
+      "overlap_points": 0,
+      "owner": "Solar",
+      "stable_points": 301,
+      "thermal_proxy_points": 0
+    },
+    {
+      "grid_points": 301,
+      "normalized_luminosity": 1.0,
+      "overlap_points": 141,
+      "owner": "Solar",
+      "stable_points": 301,
+      "thermal_proxy_points": 141
+    },
+    {
+      "grid_points": 301,
+      "normalized_luminosity": 10.0,
+      "overlap_points": 0,
+      "owner": "Solar",
+      "stable_points": 301,
+      "thermal_proxy_points": 0
+    },
+    {
+      "grid_points": 301,
+      "normalized_luminosity": 0.1,
+      "overlap_points": 0,
+      "owner": "Planetary",
+      "stable_points": 301,
+      "thermal_proxy_points": 0
+    },
+    {
+      "grid_points": 301,
+      "normalized_luminosity": 1.0,
+      "overlap_points": 141,
+      "owner": "Planetary",
+      "stable_points": 301,
+      "thermal_proxy_points": 141
+    },
+    {
+      "grid_points": 301,
+      "normalized_luminosity": 10.0,
+      "overlap_points": 0,
+      "owner": "Planetary",
+      "stable_points": 301,
+      "thermal_proxy_points": 0
+    },
+    {
+      "grid_points": 301,
+      "normalized_luminosity": 0.1,
+      "overlap_points": 0,
+      "owner": "Lunar",
+      "stable_points": 301,
+      "thermal_proxy_points": 0
+    },
+    {
+      "grid_points": 301,
+      "normalized_luminosity": 1.0,
+      "overlap_points": 141,
+      "owner": "Lunar",
+      "stable_points": 301,
+      "thermal_proxy_points": 141
+    },
+    {
+      "grid_points": 301,
+      "normalized_luminosity": 10.0,
+      "overlap_points": 0,
+      "owner": "Lunar",
+      "stable_points": 301,
+      "thermal_proxy_points": 0
+    }
+  ],
+  "orbits": [
+    {
+      "energy_relative_error": 2.2414133204657857e-13,
+      "kappa_squared": 3.273952293579769,
+      "max_relative_radial_excursion": 0.03193516949886299,
+      "owner": "Galactic",
+      "perturbation": -0.03,
+      "radius": 0.7,
+      "refinement_max_radial_difference": 5.174816131159332e-10
+    },
+    {
+      "energy_relative_error": 6.013162176255088e-13,
+      "kappa_squared": 3.273952293579769,
+      "max_relative_radial_excursion": 0.030000000000000027,
+      "owner": "Galactic",
+      "perturbation": 0.03,
+      "radius": 0.7,
+      "refinement_max_radial_difference": 1.3597026837786075e-09
+    },
+    {
+      "energy_relative_error": 3.898878691151751e-13,
+      "kappa_squared": 1.1205747406043451,
+      "max_relative_radial_excursion": 0.03189034813487601,
+      "owner": "Galactic",
+      "perturbation": -0.03,
+      "radius": 1.0,
+      "refinement_max_radial_difference": 1.5405658970735203e-09
+    },
+    {
+      "energy_relative_error": 6.418533216947199e-13,
+      "kappa_squared": 1.1205747406043451,
+      "max_relative_radial_excursion": 0.030000000000000027,
+      "owner": "Galactic",
+      "perturbation": 0.03,
+      "radius": 1.0,
+      "refinement_max_radial_difference": 2.9633464571077184e-09
+    },
+    {
+      "energy_relative_error": 5.847373842945988e-13,
+      "kappa_squared": 0.43673807190623903,
+      "max_relative_radial_excursion": 0.031792634648308615,
+      "owner": "Galactic",
+      "perturbation": -0.03,
+      "radius": 1.4,
+      "refinement_max_radial_difference": 5.240417211282988e-09
+    },
+    {
+      "energy_relative_error": 1.2972366973668011e-12,
+      "kappa_squared": 0.43673807190623903,
+      "max_relative_radial_excursion": 0.030000000000000027,
+      "owner": "Galactic",
+      "perturbation": 0.03,
+      "radius": 1.4,
+      "refinement_max_radial_difference": 2.0259380839604546e-09
+    },
+    {
+      "energy_relative_error": 2.2099297841920168e-13,
+      "kappa_squared": 3.203364430699633,
+      "max_relative_radial_excursion": 0.03191509398881287,
+      "owner": "Solar",
+      "perturbation": -0.03,
+      "radius": 0.7,
+      "refinement_max_radial_difference": 6.16999784597283e-10
+    },
+    {
+      "energy_relative_error": 4.952811631042448e-13,
+      "kappa_squared": 3.203364430699633,
+      "max_relative_radial_excursion": 0.030000000000000027,
+      "owner": "Solar",
+      "perturbation": 0.03,
+      "radius": 0.7,
+      "refinement_max_radial_difference": 1.1617967698995812e-09
+    },
+    {
+      "energy_relative_error": 4.2028836243072714e-13,
+      "kappa_squared": 1.1348899611301846,
+      "max_relative_radial_excursion": 0.03184406347095314,
+      "owner": "Solar",
+      "perturbation": -0.03,
+      "radius": 1.0,
+      "refinement_max_radial_difference": 4.968498279467326e-09
+    },
+    {
+      "energy_relative_error": 7.704721531193824e-13,
+      "kappa_squared": 1.1348899611301846,
+      "max_relative_radial_excursion": 0.030000000000000027,
+      "owner": "Solar",
+      "perturbation": 0.03,
+      "radius": 1.0,
+      "refinement_max_radial_difference": 1.5574781464522403e-09
+    },
+    {
+      "energy_relative_error": 8.547785951797677e-13,
+      "kappa_squared": 0.4712303626557006,
+      "max_relative_radial_excursion": 0.031709166334290106,
+      "owner": "Solar",
+      "perturbation": -0.03,
+      "radius": 1.4,
+      "refinement_max_radial_difference": 1.851941267005941e-09
+    },
+    {
+      "energy_relative_error": 3.4619518824184704e-12,
+      "kappa_squared": 0.4712303626557006,
+      "max_relative_radial_excursion": 0.030000000000000027,
+      "owner": "Solar",
+      "perturbation": 0.03,
+      "radius": 1.4,
+      "refinement_max_radial_difference": 1.2698897489116234e-09
+    },
+    {
+      "energy_relative_error": 3.0649911002589935e-13,
+      "kappa_squared": 3.1581327522309612,
+      "max_relative_radial_excursion": 0.03187967507826728,
+      "owner": "Planetary",
+      "perturbation": -0.03,
+      "radius": 0.7,
+      "refinement_max_radial_difference": 9.287218771802941e-10
+    },
+    {
+      "energy_relative_error": 4.208126919630859e-13,
+      "kappa_squared": 3.1581327522309612,
+      "max_relative_radial_excursion": 0.03000000000237457,
+      "owner": "Planetary",
+      "perturbation": 0.03,
+      "radius": 0.7,
+      "refinement_max_radial_difference": 1.5341693471171425e-09
+    },
+    {
+      "energy_relative_error": 6.402198055660544e-13,
+      "kappa_squared": 1.1744482676388481,
+      "max_relative_radial_excursion": 0.03178453154430727,
+      "owner": "Planetary",
+      "perturbation": -0.03,
+      "radius": 1.0,
+      "refinement_max_radial_difference": 1.823321271743339e-09
+    },
+    {
+      "energy_relative_error": 6.721022146913093e-13,
+      "kappa_squared": 1.1744482676388481,
+      "max_relative_radial_excursion": 0.030000000000000027,
+      "owner": "Planetary",
+      "perturbation": 0.03,
+      "radius": 1.0,
+      "refinement_max_radial_difference": 8.020384356655086e-10
+    },
+    {
+      "energy_relative_error": 8.62613459342915e-12,
+      "kappa_squared": 0.5271676672313621,
+      "max_relative_radial_excursion": 0.03161183713531246,
+      "owner": "Planetary",
+      "perturbation": -0.03,
+      "radius": 1.4,
+      "refinement_max_radial_difference": 1.1070471206409138e-09
+    },
+    {
+      "energy_relative_error": 5.440146972979929e-12,
+      "kappa_squared": 0.5271676672313621,
+      "max_relative_radial_excursion": 0.030000000000000027,
+      "owner": "Planetary",
+      "perturbation": 0.03,
+      "radius": 1.4,
+      "refinement_max_radial_difference": 1.3286800548684141e-09
+    },
+    {
+      "energy_relative_error": 5.29954510806101e-13,
+      "kappa_squared": 3.1867086661141464,
+      "max_relative_radial_excursion": 0.031844677598995785,
+      "owner": "Lunar",
+      "perturbation": -0.03,
+      "radius": 0.7,
+      "refinement_max_radial_difference": 1.7510589644942343e-09
+    },
+    {
+      "energy_relative_error": 5.088769633535568e-13,
+      "kappa_squared": 3.1867086661141464,
+      "max_relative_radial_excursion": 0.030000000000000027,
+      "owner": "Lunar",
+      "perturbation": 0.03,
+      "radius": 0.7,
+      "refinement_max_radial_difference": 1.0251895998791838e-09
+    },
+    {
+      "energy_relative_error": 1.0302897963058353e-12,
+      "kappa_squared": 1.2453276074212605,
+      "max_relative_radial_excursion": 0.03172242515822332,
+      "owner": "Lunar",
+      "perturbation": -0.03,
+      "radius": 1.0,
+      "refinement_max_radial_difference": 9.258664945832606e-10
+    },
+    {
+      "energy_relative_error": 3.803426308692524e-12,
+      "kappa_squared": 1.2453276074212605,
+      "max_relative_radial_excursion": 0.030000000000000027,
+      "owner": "Lunar",
+      "perturbation": 0.03,
+      "radius": 1.0,
+      "refinement_max_radial_difference": 7.009547386971349e-10
+    },
+    {
+      "energy_relative_error": 7.642888012789035e-12,
+      "kappa_squared": 0.6054286418185966,
+      "max_relative_radial_excursion": 0.031516995985183316,
+      "owner": "Lunar",
+      "perturbation": -0.03,
+      "radius": 1.4,
+      "refinement_max_radial_difference": 1.2515062319806702e-09
+    },
+    {
+      "energy_relative_error": 2.5806315356948566e-12,
+      "kappa_squared": 0.6054286418185966,
+      "max_relative_radial_excursion": 0.030000000000000027,
+      "owner": "Lunar",
+      "perturbation": 0.03,
+      "radius": 1.4,
+      "refinement_max_radial_difference": 1.556542672531691e-09
+    }
+  ],
+  "periods_days": {
+    "anomalistic": 27.55455,
+    "draconic": 27.21222,
+    "earth_sidereal": 365.25636,
+    "sidereal": 27.32166,
+    "synodic": 29.53059
+  },
+  "phase_controls": [
+    {
+      "energy_absolute_error": 7.4495964952348e-14,
+      "initial_angle": 0.05,
+      "max_angle": 0.05
+    },
+    {
+      "energy_absolute_error": 2.9157787295730486e-12,
+      "initial_angle": 0.3,
+      "max_angle": 0.3
+    },
+    {
+      "energy_absolute_error": 1.5585088775083022e-11,
+      "initial_angle": 1.0,
+      "max_angle": 1.0
+    },
+    {
+      "energy_absolute_error": 7.539657786992393e-11,
+      "initial_angle": 2.0,
+      "max_angle": 2.0
+    }
+  ],
+  "reference_urls": [
+    "https://eclipse.gsfc.nasa.gov/SEdecade/SEdecade2021.html",
+    "https://eclipse.gsfc.nasa.gov/LEdecade/LEdecade2021.html"
+  ],
+  "saros_cycles_days": {
+    "anomalistic": 6585.53745,
+    "draconic": 6585.357239999999,
+    "synodic": 6585.32157
+  },
+  "source_archive_sha256": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+  "sources": {
+    "Heliospheric_Continuity_and_Stellar_Field_Embedding.md": {
+      "path": "\u221e_ucc/4_\u221e\u03b3\u03bc_geometry/\u221e\u03b3\u03bc\u25b3_foundations/\u221e\u03b3\u03bc\u25b3\ud800\udf0b\u03bc_geological/\u221e\u03b3\u03bc\u25b3\ud800\udf0b\u03bc\u03a9\u22d0\u2331_planetary_system_geometry/\u221e\u03b3\u03bc\u25b3\ud800\udf0b\u03bc\u03a9\u22d0\u2331_Heliospheric_Continuity_and_Stellar_Field_Embedding.md",
+      "sha256": "d12c2ead2e55467702638e774b98792dcb7fc0cdbb5faf6ba2304065b4405927"
+    },
+    "Orbital_Motion_and_Curvature_Anchoring.md": {
+      "path": "\u221e_ucc/4_\u221e\u03b3\u03bc_geometry/\u221e\u03b3\u03bc\u25b3_foundations/\u221e\u03b3\u03bc\u25b3\ud800\udf0b\u03bc_geological/\u221e\u03b3\u03bc\u25b3\ud800\udf0b\u03bc\u03c4\u03a9\u03bc_planetary_structure_geometry/\u221e\u03b3\u03bc\u25b3\ud800\udf0b\u03bc\u03c4\u03a9\u03bc_Orbital_Motion_and_Curvature_Anchoring.md",
+      "sha256": "860ce23543ca25c9416048ad2a8ae33af2abed473ab8d5e5bdec84c62d1d7b92"
+    },
+    "Recursive_Energy_Transfer_in_Delay.md": {
+      "path": "\u221e_ucc/5_\u221e\u2726\u03a9_dynamics/\u221e\u2726\u03a9\u03c5_bridges/\u221e\u2726\u03a9\u03c5\u03c4\u03a3\u03c9_uds_dynamic_scaling/\u221e\u2726\u03a9\u03c5\u03c4\u03a3\u03c9_Recursive_Energy_Transfer_in_Delay.md",
+      "sha256": "3a62c96132f6a3ff4fe1d78f24ad6e5e37a86e37d1bd83ba5b1031b41ec2ec72"
+    },
+    "Spectral_Memory_and_Wavelength_Delay_Equations.md": {
+      "path": "\u221e_ucc/1_\u221e\u25b3_foundations/\u221e\u25b3\u2192\u25b3_foundations/\u221e\u25b3\u2192\u25b3~\u03a3\u03c4_wave/\u221e\u25b3\u2192\u25b3~\u03a3\u03c4_Spectral_Memory_and_Wavelength_Delay_Equations.md",
+      "sha256": "cc4f047f25ddbc2e20a8b69635c4231309f541a5d0e07689c50dd91e0153e3a0"
+    },
+    "UDS_Scaling_Field_Equation.md": {
+      "path": "\u221e_ucc/4_\u221e\u03b3\u03bc_geometry/\u221e\u03b3\u03bc\u03c5_bridges/\u221e\u03b3\u03bc\u03c5\u03a9\u21f4_uds_geometric_scaling/\u221e\u03b3\u03bc\u03c5\u03a9\u21f4_UDS_Scaling_Field_Equation.md",
+      "sha256": "e36d8690a41da1cabdd8ee23254759bedcbbfc34d1eae535c5f04ec3b27a1272"
+    },
+    "delay_curvature_cosmic_feedback.md": {
+      "path": "\u221e_ucc/2_\u221e\u2726\u03c4_curvature/\u221e\u2207\u00b2\u03c4_legacy_curvature/\u221e\u2207\u00b2\u03c4\u0394_foundations/\u221e\u2207\u00b2\u03c4\u0394_delay_curvature_cosmic_feedback.md",
+      "sha256": "b8f73b1f01338f01c47c483ae8eea4aada940c1108d8515b72b546a7c2dff6b4"
+    },
+    "solar_system_dynamics_ldsf.md": {
+      "path": "\u221e_ucc/7_\u221e\u2331\u03a9\u22d3_applied/\u221e\u2331\u03a9\u22d3\u03bb\u2331\u2727\u2192\u2331\u03a3\u2727_applied_ldsf/\u221e\u2331\u03a9\u22d3\u03bb\u2331\u2727\u2192\u2331\u03a3\u2727_solar_system_dynamics_ldsf.md",
+      "sha256": "73ccb7a364eb68df56ee98aef5dc13b732734afd5b1d84fc0618aca0e6cd22d4"
+    },
+    "stellar_systems_ldsf.md": {
+      "path": "\u221e_ucc/7_\u221e\u2331\u03a9\u22d3_applied/\u221e\u2331\u03a9\u22d3\u03bb\u2331\u2727\u2192\u2331\u03a3\u2727_applied_ldsf/\u221e\u2331\u03a9\u22d3\u03bb\u2331\u2727\u2192\u2331\u03a3\u2727_stellar_systems_ldsf.md",
+      "sha256": "dde659bb0c8ea2ff8254c64bac52ea70eff5b0702bb5c2beb6ddf079117245d3"
+    }
+  },
+  "status": "conditional orbital controls and conventional catalogue comparison; no independent UCC ephemeris",
+  "swisseph_version": "2.10.03"
+}
