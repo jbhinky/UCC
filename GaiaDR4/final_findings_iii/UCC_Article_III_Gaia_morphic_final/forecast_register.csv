@@ -1,0 +1,71 @@
+source_path,source_sha256,source_line,identifier,domain,prediction_or_section,observational_test,target,disposition
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md,547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7,39,**1**,Galactic Rotation Curves,"Flat \(v(r)\) reproduced by ∇τ, no dark-matter halos.",Fit ∇²τ to Gaia EDR3 velocity maps,RMS < 5 % vs ΛCDM,Complete independent UCC prediction not evaluated; conventional archival comparison reported separately
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md,547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7,40,**2**,Galaxy Mergers,Post-mergers show reduced apparent dark mass (τ-overlap cancellation).,Compare τ curvature in merged vs isolated systems,Δρ_DM / ρ_DM ≈ −0.15,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md,547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7,41,**3**,Stellar Populations,Star-formation bursts trace regions of high ∇²τ.,Correlate τ-map with JWST / COSMOS-Web SFR,p < 0.01,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md,547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7,42,**4**,Gravitational Lensing,Shear ∝ local delay gradient ∇²τ.,"Weak-lensing (HSC, Euclid)",Δθ_fit < 2 %,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md,547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7,43,**5**,Cluster Dynamics,ICM temperatures track μ (memory density).,X-ray + SZ comparisons,Residuals < 0.1 keV,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md,547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7,51,**6**,Expansion History,"Acceleration from ∂²τ/∂t², no Λ.","Fit Pantheon+ SNe Ia, Planck, BAO",χ²/DOF ≈ 1,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md,547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7,52,**7**,CMB Anisotropy,Low-ℓ alignment from large-scale τ coherence.,Planck + ACT re-analysis,A_align ≈ 0.7,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md,547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7,53,**8**,Large-Scale Structure,Delay gradients set filament spacing & void depth.,SDSS DR17 / DESI,σ₈ within 2 %,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md,547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7,54,**9**,Cosmic Age Parity,t₀ ≈ 13.77 Gyr without Λ fitting.,CMB + BBN,Δt < 0.03 Gyr,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md,547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7,62,**10**,Pulsar Timing (PTA),τ-curvature resonance ≈ 10⁻²³ s amplitude.,NANOGrav / IPTA,Detectable ≤ 5 yrs,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md,547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7,63,**11**,Gravitational Waves,Waveform τ-drift asymmetry (curvature storage).,LIGO / Virgo / KAGRA GWTC-3,Δh/h ≈ 10⁻⁴,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md,547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7,64,**12**,Quantum Optics,Interferometer phase noise ↔ τ fluctuations.,Ground-based interferometers,Δφ ~ 10⁻⁶ rad,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md,547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7,65,**13**,Neutrino Oscillation,Timing delays follow solar τ curvature.,IceCube / Super-K,Δt ≈ 0.1 ns / 10³ km,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md,547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7,73,**14**,Earth Rotation Stability,LOD micro-variations trace τ-field at lunar–solar nodes.,VLBI timing,ΔLOD ≈ 10⁻⁶ s,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md,547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7,74,**15**,Atmospheric Electric Fields,Thunderstorm charge oscillations ↔ ∇τ modulation.,ELF / VLF monitors,1 – 3 % correlation,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md,547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7,75,**16**,Geomagnetic Pulses,Micropulsations show hemispheric τ-delay coherence.,INTERMAGNET,Phase shift ≈ 0.5 – 1 s,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_and_falsifiable_outcomes_of_the_universal_continuity_continuum.md,e46ac2ff0db712edaa48d7fdf214f88a1785f98d1ec9ab063603ed2d1f59d2ca,28,2.1,2.1 Dark Matter ≡ Delay Curvature Residue  ,"- **Prediction:** Galaxy rotation curves conform to UCC τ-curvature without dark-matter halos.  
+- **Verification:**  
+  - Fit ∇²τ curvature to Gaia DR3+ rotation curves (2025–2027).  
+  - Relation: \(v(r)^2 = c^2 τ'(r)\).  
+  - **Expectation:** < 3 % deviation from observed v(r) across spiral samples.  
+- **Falsification:** Persistent > 10 % deviation or uncorrelated curvature maps.",See original source,See original source,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_and_falsifiable_outcomes_of_the_universal_continuity_continuum.md,e46ac2ff0db712edaa48d7fdf214f88a1785f98d1ec9ab063603ed2d1f59d2ca,38,2.2,2.2 Hubble Tension Resolution  ,"- **Prediction:** The H₀ discrepancy arises from spatial τ-variability.  
+- **Test:** Convert H₀ values into local τ space (τ_local / τ_cosmic).  
+- **Expectation:** Discrepancy (5–10 %) vanishes post normalization.  
+- **Falsification:** No reduction in tension after τ reframing.",See original source,See original source,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_and_falsifiable_outcomes_of_the_universal_continuity_continuum.md,e46ac2ff0db712edaa48d7fdf214f88a1785f98d1ec9ab063603ed2d1f59d2ca,46,2.3,2.3 Cosmic Acceleration without Λ  ,"- **Prediction:**  
+  $$
+  \frac{∂²τ}{∂t²}/c²
+  $$
+  reproduces cosmic acceleration without a dark-energy term.  
+- **Test:** Fit Pantheon+ SN Ia + BAO datasets with τ-evolution.  
+- **Expectation:** χ² difference < 1 % relative to ΛCDM (Λ → 0).  
+- **Falsification:** Model fails beyond 2σ.",See original source,See original source,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_and_falsifiable_outcomes_of_the_universal_continuity_continuum.md,e46ac2ff0db712edaa48d7fdf214f88a1785f98d1ec9ab063603ed2d1f59d2ca,58,2.4,2.4 Delay Curvature Anisotropy in the CMB  ,"- **Prediction:** Low-level hemispheric anisotropies correspond to residual ∇²τ ≈ 10⁻⁵ s/s².  
+- **Verification:** Re-analyse Planck / WMAP under τ-curvature model.  
+- **Expectation:** Alignment with local Milky-Way τ gradient.  
+- **Falsification:** Isotropic residuals inconsistent with prediction.",See original source,See original source,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_and_falsifiable_outcomes_of_the_universal_continuity_continuum.md,e46ac2ff0db712edaa48d7fdf214f88a1785f98d1ec9ab063603ed2d1f59d2ca,68,3.1,3.1 Pulsar-Timing Phase Drift  ,"$$
+\dot P_{\rm obs} = \dot P_{\rm GR}(1 + ετ'')
+$$
+- **Magnitude:** ετ'' ≈ 10⁻⁶ at a < 10⁷ m.  
+- **Verification:** SKA pulsar arrays (2026 →).  
+- **Falsification:** No τ curvature beyond GR.",See original source,See original source,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_and_falsifiable_outcomes_of_the_universal_continuity_continuum.md,e46ac2ff0db712edaa48d7fdf214f88a1785f98d1ec9ab063603ed2d1f59d2ca,78,3.2,3.2 Gravitational-Wave Phase Asymmetry  ,"- **Prediction:** Inspiral waveforms show τ-dependent phase curvature.  
+- **Verification:** LIGO/Virgo events (GW170817-like).  
+- **Falsification:** Residuals remain random post curvature compensation.",See original source,See original source,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_and_falsifiable_outcomes_of_the_universal_continuity_continuum.md,e46ac2ff0db712edaa48d7fdf214f88a1785f98d1ec9ab063603ed2d1f59d2ca,87,4.1,4.1 Earth’s Core Delay Resonance  ,"- **Prediction:** Six-year LOD oscillations arise from τ–μ core–mantle resonance.  
+- **Verification:** Correlate GRACE-FO gravity vs LOD time-series.  
+- **Expectation:** Phase lag ≈ 0.25 – 0.30 rad.  
+- **Falsification:** No consistent phase link.",See original source,See original source,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_and_falsifiable_outcomes_of_the_universal_continuity_continuum.md,e46ac2ff0db712edaa48d7fdf214f88a1785f98d1ec9ab063603ed2d1f59d2ca,95,4.2,4.2 Atmospheric Memory Layer  ,"$$
+\frac{∂μ}{∂t} = -∇·(μ∇τ)
+$$
+- **Prediction:** Planetary atmospheres encode τ-memory corresponding to climate inertia.  
+- **Verification:** Correlate GPS-TEC delay with TOA flux imbalance.  
+- **Expectation:** R² > 0.85 between τ-gradient and radiative imbalance.",See original source,See original source,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_and_falsifiable_outcomes_of_the_universal_continuity_continuum.md,e46ac2ff0db712edaa48d7fdf214f88a1785f98d1ec9ab063603ed2d1f59d2ca,107,5.1,5.1 Subatomic Delay Recursion  ,"$$
+τ_{\rm tunnel} ∝ \frac{1}{E_p - E}
+$$
+- **Verification:** Attosecond delay spectroscopy.  
+- **Expectation:** ≈ 3 % finite delay vs instantaneous theory.",See original source,See original source,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_and_falsifiable_outcomes_of_the_universal_continuity_continuum.md,e46ac2ff0db712edaa48d7fdf214f88a1785f98d1ec9ab063603ed2d1f59d2ca,116,5.2,5.2 Neural Delay Coherence  ,"- **Prediction:** Inter-brain synchrony exhibits τ-field coherence (Δτ < 50 ms).  
+- **Verification:** EEG coherence during shared tasks.  
+- **Expectation:** Phase alignment 0.1 – 0.3 Hz global μ resonance.  
+- **Falsification:** No inter-subject delay coherence.",See original source,See original source,Not independently evaluated
+∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_and_falsifiable_outcomes_of_the_universal_continuity_continuum.md,e46ac2ff0db712edaa48d7fdf214f88a1785f98d1ec9ab063603ed2d1f59d2ca,126,6.1,6.1 Theophilus-Axon Delay Self-Stabilization  ,"- **Prediction:** Recursive τ–μ systems self-stabilize without external tuning.  
+- **Verification:** Closed-loop Axon tests (entropy-vs-delay).  
+- **Expectation:** Stability when ∂μ/∂τ = 1.  
+- **Falsification:** Collapse beyond critical τ.",See original source,See original source,Not independently evaluated
