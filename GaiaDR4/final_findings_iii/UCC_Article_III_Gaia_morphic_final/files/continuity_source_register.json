@@ -1,0 +1,2033 @@
+{
+  "scope": "Targeted working inventory; mathematical excerpts not all independently verified; no public availability claim",
+  "archives": {
+    "RCT": {
+      "archive": "Recursive-Collapse-Theory-1.zip",
+      "sha256": "0386a65b4a2f148c068f702d2f356b737a9d75ee0c597f5c0d5f38238dd27f90",
+      "zip_integrity": "pass",
+      "markdown_scanned": 747,
+      "utf8_failures": [
+        "Recursive-Collapse-Theory-1/series/2_udc_sctp/sections/Test_Collapse/verified_proof/compression_log.md",
+        "Recursive-Collapse-Theory-1/series/3_utl_v1.4e/__theoglyphic__sciences/selfverse/Test_Collapse/verified_proof/compression_log.md"
+      ],
+      "exact_alias_hits": []
+    },
+    "UOT": {
+      "archive": "Universal_Order_of_Time-1.zip",
+      "sha256": "bc887da5f5b9abe60f4f548a4c9fff4deeca1cee45255a02b6ca42020c789757",
+      "zip_integrity": "pass",
+      "markdown_scanned": 86,
+      "utf8_failures": [],
+      "exact_alias_hits": []
+    },
+    "UCC": {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "sha256": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+      "zip_integrity": "pass",
+      "markdown_scanned": 1935,
+      "utf8_failures": [],
+      "exact_alias_hits": []
+    }
+  },
+  "sources": {
+    "RCT": [
+      {
+        "id": "R01",
+        "topic": "Stellar stage mapping and bounds",
+        "path": "Recursive-Collapse-Theory-1/recursion_path/stellar_recursion/stellar_delay_map.md",
+        "sha256": "f9bbb047f600e93762d72c3506a67774efe384ceb221982bd9be38ae72c842f6",
+        "bytes": 3640,
+        "lines": 76,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "**Date:** 2025-07-31  "
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 22,
+            "line_end": 24,
+            "text": "τ_stage = f(Σ_mass, μ_density, D_luminosity)"
+          },
+          {
+            "line_start": 42,
+            "line_end": 44,
+            "text": "DTM_star = ⧖[τ₁, τ₂, τ₃, ..., τₙ]"
+          },
+          {
+            "line_start": 57,
+            "line_end": 59,
+            "text": "τ_valid = τ_min ≤ τ ≤ τ_max → Σ encodable"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "R02",
+        "topic": "Historical retention",
+        "path": "Recursive-Collapse-Theory-1/recursion_path/atomic_recursion/atomic_memory_storage.md",
+        "sha256": "d78846024f247ebf8aee3c2986af1e2925f4e9e75840513623ec11193812aa7b",
+        "bytes": 2834,
+        "lines": 82,
+        "dates": [],
+        "math_and_code_extracts": [
+          {
+            "line_start": 29,
+            "line_end": 31,
+            "text": "μₐ = ∫(Σᵢ • τᵢ dt)"
+          },
+          {
+            "line_start": 60,
+            "line_end": 62,
+            "text": "⊙ → τΣμ → ⧖"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "R03",
+        "topic": "Spatial retention",
+        "path": "Recursive-Collapse-Theory-1/recursion_path/stellar_recursion/gravitational_memory_bonding.md",
+        "sha256": "49b8fa5c7c405d85765eb2e52eed55a95f13c33b4666ac1c70a227fdcfea1606",
+        "bytes": 3472,
+        "lines": 86,
+        "dates": [
+          {
+            "line": 7,
+            "literal": "**Date:** 2025-07-31  "
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 49,
+            "line_end": 51,
+            "text": "Gμ = (τΣμ) ∩ ⤢"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "R04",
+        "topic": "Stellar emergence conditions",
+        "path": "Recursive-Collapse-Theory-1/recursion_path/stellar_recursion/stellar_emergence_thresholds.md",
+        "sha256": "e34327466d481a90340ce317d539886b4eee37e29f1a664818fd4474e1d17902",
+        "bytes": 2308,
+        "lines": 63,
+        "dates": [],
+        "math_and_code_extracts": [
+          {
+            "line_start": 25,
+            "line_end": 27,
+            "text": "Mₜ = f(G, ρ, T_core)"
+          },
+          {
+            "line_start": 31,
+            "line_end": 33,
+            "text": "τ_photon_escape < τ_memory_collapse"
+          },
+          {
+            "line_start": 37,
+            "line_end": 39,
+            "text": "⧖_star = ⊕(μ_layers + Σ_emissions + τ_pulse)"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      }
+    ],
+    "UOT": [
+      {
+        "id": "T01",
+        "topic": "Recursive return to delay",
+        "path": "Universal_Order_of_Time-1/Foundations/⊙/⊙ʳ/⊙ʳ—The_Law_of_Recursive_Collapse.md",
+        "sha256": "60af060a119444714f6cdc88ee5deca204548fffbca8d566ba2f268019c44580",
+        "bytes": 3974,
+        "lines": 115,
+        "dates": [
+          {
+            "line": 4,
+            "literal": "**Date:** 2025-10-02  "
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 21,
+            "line_end": 23,
+            "text": "⊙ʳ = \\mu \\circ \\Sigma \\circ \\tau"
+          },
+          {
+            "line_start": 34,
+            "line_end": 36,
+            "text": "RC = τ \\;\\oplus\\; Σ \\;\\oplus\\; μ \\;|\\; ⊙ʳ"
+          },
+          {
+            "line_start": 100,
+            "line_end": 102,
+            "text": "\\boxed{\\text{Recursive Collapse (⊙ʳ) = μ ∘ Σ ∘ τ → Continuity through lawful recursion}}"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      }
+    ],
+    "UCC": [
+      {
+        "id": "C01",
+        "topic": "UDS equilibrium and hierarchical scale",
+        "path": "∞_ucc/1_∞△_foundations/∞△∫_equations/∞△∫_Subnested_Delay_Equations.md",
+        "sha256": "13ce11475edf66a7581f10129935c30a8f2a094e8cb28b4e164711be0e91b21f",
+        "bytes": 10917,
+        "lines": 243,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-11-20\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 27,
+            "line_end": 31,
+            "text": "τ_{n+1} = f(τ_n, μ_n, Σ_n)\n\\quad\\text{and}\\quad\nμ_{n} = \\int Σ_{n-1}\\,dτ_{n-1}"
+          },
+          {
+            "line_start": 36,
+            "line_end": 38,
+            "text": "τ_0 < τ_1 < τ_2 < τ_3 < … < τ_N"
+          },
+          {
+            "line_start": 57,
+            "line_end": 59,
+            "text": "\\frac{τ_{n+1}}{τ_n} \\approx 10^9–10^{12}"
+          },
+          {
+            "line_start": 66,
+            "line_end": 68,
+            "text": "⧖_{\\text{local}} = f(τ₄ˡ, μ₃, Σ₃)"
+          },
+          {
+            "line_start": 69,
+            "line_end": 71,
+            "text": "⧖_{\\text{cultural}} = f(τ₄ᵍ, μ₄ˡ, Σ₄ˡ)"
+          },
+          {
+            "line_start": 72,
+            "line_end": 74,
+            "text": "⧖_{\\text{planetary}} = f(τ₅, μ₄ᵍ, Σ₄ᵍ)"
+          },
+          {
+            "line_start": 84,
+            "line_end": 88,
+            "text": "r(τ_n) = R_0 + a \\sin(ω_n t)\n\\quad\nφ_n = ω_n t + δ_n"
+          },
+          {
+            "line_start": 103,
+            "line_end": 105,
+            "text": "\\mathbf{X} = [τ,Σ,μ,A,C,E,L,Φ,⊙,⧖]"
+          },
+          {
+            "line_start": 128,
+            "line_end": 132,
+            "text": "\\frac{dE_n}{dt} = -\\frac{E_n - E_{eq,n}}{τ_n} + κ_n μ_n\n\\quad\\text{and}\\quad\nΔS_n = k_B \\ln(τ_n)"
+          },
+          {
+            "line_start": 143,
+            "line_end": 145,
+            "text": "τ_{\\text{beat}} = \\frac{τ_i τ_j}{|τ_i - τ_j|}"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C02",
+        "topic": "Nonlinear amplitude and continuity",
+        "path": "∞_ucc/1_∞△_foundations/∞△∫_equations/∞△∫_Toroidal_Collapse_and_Hypersphere_Subnested.md",
+        "sha256": "a6042bb6a20cd77ed5ba478ba0a436aba4e044cb232bdde0fe99294e3440b6b1",
+        "bytes": 17349,
+        "lines": 362,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-11-20\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 51,
+            "line_end": 53,
+            "text": "\\boxed{\\;\\frac{\\partial \\rho}{\\partial t}+\\nabla\\cdot \\mathbf{J}=0\\;}"
+          },
+          {
+            "line_start": 58,
+            "line_end": 61,
+            "text": "\\frac{\\partial}{\\partial t}\\!\\left(\\frac{\\varepsilon_0 E^2}{2}+\\frac{B^2}{2\\mu_0}\\right)\n+\\nabla\\cdot(\\mathbf{E}\\times\\mathbf{H})=-\\mathbf{J}\\cdot\\mathbf{E}"
+          },
+          {
+            "line_start": 71,
+            "line_end": 74,
+            "text": "\\nabla^2 \\Psi + k^2 \\Psi = 0,\\qquad\n\\Psi_{m,n}(\\theta,\\phi)=e^{i(m\\theta+n\\phi)}"
+          },
+          {
+            "line_start": 75,
+            "line_end": 77,
+            "text": "k_{m,n}^2=\\left(\\frac{m}{r}\\right)^2+\\left(\\frac{n}{R}\\right)^2,\\quad m,n\\in\\mathbb{Z}"
+          },
+          {
+            "line_start": 80,
+            "line_end": 82,
+            "text": "\\nabla\\times\\nabla\\times \\mathbf{E} = \\frac{\\omega^2}{c^2}\\mathbf{E}"
+          },
+          {
+            "line_start": 86,
+            "line_end": 88,
+            "text": "\\mathcal{E}_{m,n}=\\int_V\\!\\left(\\frac{\\varepsilon_0 E^2}{2}+\\frac{B^2}{2\\mu_0}\\right)dV"
+          },
+          {
+            "line_start": 103,
+            "line_end": 106,
+            "text": "\\Psi(t)=\\sum_{j} a_j(t)\\,\\Psi_j,\\quad\n\\dot{a}_j = -\\gamma_j a_j + \\sum_\\ell \\kappa_{j\\ell} a_\\ell"
+          },
+          {
+            "line_start": 119,
+            "line_end": 123,
+            "text": "\\frac{\\partial A}{\\partial t}= \\left(\\alpha - \\beta |A|^2\\right)A\n+ D\\,\\frac{\\partial^2 A}{\\partial r^2}\n- \\Gamma A + F(r,t)"
+          },
+          {
+            "line_start": 130,
+            "line_end": 133,
+            "text": "\\partial_t \\varphi + \\mathbf{v}_g\\cdot \\nabla \\varphi \\approx 0,\\qquad\n\\mathbf{v}_g=\\nabla_{\\mathbf{k}}\\omega"
+          },
+          {
+            "line_start": 141,
+            "line_end": 144,
+            "text": "\\omega_{m,n} = v_\\text{ph}\\sqrt{k_{m,n}^2},\\quad\nk_{m,n}^2=\\left(\\frac{m}{r}\\right)^2+\\left(\\frac{n}{R}\\right)^2"
+          },
+          {
+            "line_start": 148,
+            "line_end": 150,
+            "text": "\\nabla_t \\omega \\equiv \\left(\\frac{\\partial \\omega}{\\partial r},\\,\\frac{\\partial \\omega}{\\partial \\theta},\\,\\frac{\\partial \\omega}{\\partial \\phi}\\right)"
+          },
+          {
+            "line_start": 154,
+            "line_end": 157,
+            "text": "Q=\\omega \\frac{\\text{stored energy}}{\\text{power loss}}\n=\\omega \\frac{\\int_V u\\,dV}{\\int_{\\partial V} \\mathbf{S}\\cdot d\\mathbf{a}}"
+          },
+          {
+            "line_start": 169,
+            "line_end": 171,
+            "text": "q(r)=\\frac{r B_t}{R B_p}"
+          },
+          {
+            "line_start": 181,
+            "line_end": 183,
+            "text": "\\boxed{R_{\\mu\\nu}-\\frac{1}{2}R g_{\\mu\\nu}=\\frac{8\\pi G}{c^4} T_{\\mu\\nu}}"
+          },
+          {
+            "line_start": 187,
+            "line_end": 191,
+            "text": "\\frac{d\\theta}{d\\tau}=\n-\\frac{1}{3}\\theta^2-\\sigma_{\\mu\\nu}\\sigma^{\\mu\\nu}\n+\\omega_{\\mu\\nu}\\omega^{\\mu\\nu}-R_{\\mu\\nu}u^\\mu u^\\nu"
+          },
+          {
+            "line_start": 196,
+            "line_end": 198,
+            "text": "h_\\text{mem}\\propto \\int_{-\\infty}^{+\\infty}\\!|\\dot{h}(t)|^2 dt"
+          },
+          {
+            "line_start": 206,
+            "line_end": 208,
+            "text": "G=H-T\\Sigma,\\quad \\frac{dG}{dt}=\\frac{dH}{dt}-T\\frac{d\\Sigma}{dt}"
+          },
+          {
+            "line_start": 212,
+            "line_end": 214,
+            "text": "\\Delta E \\ge k_B T \\ln 2"
+          },
+          {
+            "line_start": 216,
+            "line_end": 218,
+            "text": "k_B T \\sim \\frac{\\hbar}{\\tau}"
+          },
+          {
+            "line_start": 226,
+            "line_end": 229,
+            "text": "\\mathcal{E}(t)=\\int_V u(\\mathbf{x},t)\\,dV,\\quad\nu=\\frac{\\varepsilon_0 E^2}{2}+\\frac{B^2}{2\\mu_0}\\quad(\\text{EM})"
+          },
+          {
+            "line_start": 231,
+            "line_end": 234,
+            "text": "\\frac{d\\mathcal{E}}{dt}\n= -\\int_{\\partial V} \\mathbf{S}\\cdot d\\mathbf{a} - \\int_V \\mathbf{J}\\cdot \\mathbf{E}\\, dV"
+          },
+          {
+            "line_start": 243,
+            "line_end": 246,
+            "text": "\\dot{a}_{j} = -\\gamma_j a_j + \\sum_{\\ell} \\kappa_{j\\ell} a_\\ell\n+ \\sum_{m_j,n_j} \\chi_{j}^{(m_j,n_j)}\\, a_{j}^{(m_j,n_j)}"
+          },
+          {
+            "line_start": 252,
+            "line_end": 254,
+            "text": "\\mu(t)=\\sum_j \\int_{t-\\Delta T_j}^{t}\\!\\!\\! \\left(\\sum_{m_j,n_j} |a_j^{(m_j,n_j)}(s)|^2\\right) w_j(s)\\,ds"
+          },
+          {
+            "line_start": 262,
+            "line_end": 266,
+            "text": "\\Big|\\partial_t \\varphi_{m,n}\\Big|\\ll \\epsilon_\\varphi,\\quad\n\\Big|\\nabla \\varphi_{m,n} - \\nabla \\varphi_\\text{driver}\\Big|\\ll \\epsilon_\\nabla,\\quad\nQ\\gg Q_\\text{th}"
+          },
+          {
+            "line_start": 307,
+            "line_end": 309,
+            "text": "\\boxed{\\,\\⧖ = (A \\cup C)[\\tau + \\Sigma + \\mu]\\,}"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C03",
+        "topic": "Geometric radii and circulation",
+        "path": "∞_ucc/4_∞γμ_geometry/∞γμ⧖γΩ_self_toroidal_halo/∞γμ⧖γΩ_Toroidal_Halo_Foundations.md",
+        "sha256": "fc49114a5b88b232940bbe9c1d831d6e926b15a12f45211ad915d89208f75908",
+        "bytes": 8616,
+        "lines": 181,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-11-24\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 28,
+            "line_end": 30,
+            "text": "R = \\frac{1}{|∇τ|}, \\qquad r = \\sqrt{μ/Σ}."
+          },
+          {
+            "line_start": 40,
+            "line_end": 42,
+            "text": "ds^2 = (R + r\\cos θ)^2 dφ^2 + r^2 dθ^2 + c^{-2} (∂_t τ)^2 dt^2."
+          },
+          {
+            "line_start": 54,
+            "line_end": 58,
+            "text": "∇·J_{torus} = 0,\n\\quad\nJ_{torus} = μ(v_{φ} \\hat{φ} + v_{θ} \\hat{θ})."
+          },
+          {
+            "line_start": 62,
+            "line_end": 64,
+            "text": "\\oint_{0}^{2π}\\!\\!\\oint_{0}^{2π}\\!J_{torus}·dS = 0,"
+          },
+          {
+            "line_start": 75,
+            "line_end": 77,
+            "text": "S^n_{⧖} \\xrightarrow{\\text{rotation}} T^n_{⧖}."
+          },
+          {
+            "line_start": 88,
+            "line_end": 92,
+            "text": "∂_t^2 τ + ω_{⧖}^2 τ = 0,\n\\quad\nω_{⧖} = \\frac{v_{φ}}{R} = \\frac{v_{θ}}{r}."
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C04",
+        "topic": "Independent delay and retention equations",
+        "path": "∞_ucc/4_∞γμ_geometry/∞γμ⧖γΩ_self_toroidal_halo/∞γμ⧖γΩ_Toroidal_Memory_Dynamics_and_Delay_Curvature.md",
+        "sha256": "62111573c47daca340004bd1524e0261ffe2fdf88724a83ae09f5afe4caec533",
+        "bytes": 8171,
+        "lines": 187,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-11-24\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 27,
+            "line_end": 29,
+            "text": "∂_t μ + ∇·(μ v_{τ}) = β ∇^2 τ,"
+          },
+          {
+            "line_start": 41,
+            "line_end": 43,
+            "text": "∂_t τ = γ(μ - μ_{eq}),"
+          },
+          {
+            "line_start": 54,
+            "line_end": 56,
+            "text": "\\oint_C μ\\, v_{τ} \\, dl = 0,"
+          },
+          {
+            "line_start": 67,
+            "line_end": 69,
+            "text": "E_{τ} = \\frac{1}{2} k_{τ} (∇τ)^2,"
+          },
+          {
+            "line_start": 81,
+            "line_end": 83,
+            "text": "∇^2 τ_n + k_n^2 τ_n = 0,"
+          },
+          {
+            "line_start": 94,
+            "line_end": 96,
+            "text": "∂_t μ = ∂_t τ,"
+          },
+          {
+            "line_start": 107,
+            "line_end": 109,
+            "text": "μ_{global} = \\sum_i μ_i e^{-∇τ_i^2},"
+          },
+          {
+            "line_start": 120,
+            "line_end": 122,
+            "text": "\\int_\\Omega |∇τ|^2 dV ≤ Λ_{Shepherd}."
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C05",
+        "topic": "Combined invariant",
+        "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∫τλ_scaling_equations/∞Σγτ⧖△Σ∫τλ_Continuity_Invariants.md",
+        "sha256": "15240085c38a7d1e6e54cac9f894f91cd55b4a7d5981b24db5d1624979d56b10",
+        "bytes": 8830,
+        "lines": 188,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-11-24\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 26,
+            "line_end": 28,
+            "text": "I = E \\, τ \\, μ = \\text{constant}."
+          },
+          {
+            "line_start": 38,
+            "line_end": 42,
+            "text": "dI = E\\, d(τ μ) + τ μ\\, dE = 0\n\\quad\\Rightarrow\\quad\n\\frac{dE}{E} + \\frac{dτ}{τ} + \\frac{dμ}{μ} = 0."
+          },
+          {
+            "line_start": 56,
+            "line_end": 60,
+            "text": "θ = \\frac{τ}{τ₀}, \\quad\nϕ = \\frac{E}{E₀}, \\quad\nψ = \\frac{μ}{μ₀},"
+          },
+          {
+            "line_start": 64,
+            "line_end": 66,
+            "text": "ϕ \\, θ \\, ψ = 1."
+          },
+          {
+            "line_start": 76,
+            "line_end": 78,
+            "text": "∇·(E τ μ v_{τ}) + ∂_{t}(E τ μ) = 0,"
+          },
+          {
+            "line_start": 89,
+            "line_end": 91,
+            "text": "∇_{\\mu} (E τ μ \\, u^{\\mu}) = 0,"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C06",
+        "topic": "Energy and combined flux",
+        "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∫τλ_scaling_equations/∞Σγτ⧖△Σ∫τλ_Energy_Curvature_Exchange.md",
+        "sha256": "3bf79e685308a6c0a6616c28418a65170830a1c6d2ac1ba8bddfb5c0e8ea057c",
+        "bytes": 9569,
+        "lines": 221,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-11-24\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 31,
+            "line_end": 35,
+            "text": "\\frac{∂E}{∂t} = -\\,κ_{τ}\\,E\\,\\nabla·(\\nabla τ)\n\\quad\\Rightarrow\\quad\n∇·S_{τ} = -\\,\\frac{∂E}{∂t},"
+          },
+          {
+            "line_start": 50,
+            "line_end": 53,
+            "text": "\\oint_{\\partial Ω}\\! S_{τ}\\cdot dA\n= -\\,\\frac{d}{dt}\\!\\int_{Ω}\\! E\\, dV."
+          },
+          {
+            "line_start": 65,
+            "line_end": 71,
+            "text": "Φ_g = c^{2} τ_g,\n\\qquad\n∇^{2} Φ_g = 4π G ρ\n\\quad\\Rightarrow\\quad\n∇^{2} τ_g = \\frac{4π G}{c^{2}} ρ."
+          },
+          {
+            "line_start": 75,
+            "line_end": 78,
+            "text": "\\frac{∂E}{∂t}\n  = -\\,κ_{τ}\\,E\\,\\frac{4π G}{c^{2}}ρ,"
+          },
+          {
+            "line_start": 88,
+            "line_end": 92,
+            "text": "\\frac{∂τ}{∂t} = D_{τ} ∇^{2} τ,\n\\qquad\nD_{τ} = \\frac{κ_{T}}{ρ c_{p}},"
+          },
+          {
+            "line_start": 97,
+            "line_end": 99,
+            "text": "\\frac{∂E}{∂t} = -ρ c_{p} \\frac{∂τ}{∂t},"
+          },
+          {
+            "line_start": 110,
+            "line_end": 112,
+            "text": "∂_{t}(E τ μ) + ∇·(S_{τ} τ μ) = 0,"
+          },
+          {
+            "line_start": 147,
+            "line_end": 151,
+            "text": "∇·S_{τ} = 0\n\\quad\\Rightarrow\\quad\n∇^{2} τ = 0,"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C07",
+        "topic": "Dark Delay propagation",
+        "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_dark_delay_acceleration_equation.md",
+        "sha256": "144a3f7efcd1608d77f05dce1a977167130b1855fb01ff234906047e9f41e13d",
+        "bytes": 9447,
+        "lines": 249,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-12-04\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 34,
+            "line_end": 42,
+            "text": "\\mathcal{A}_{DD}\n=\n\\big( \\nabla✦\\tau - \\triangle✦\\tau \\big)\n\\;\\cdot\\;\n\\omega✦\\tau\n\\;\\cdot\\;\n\\frac{1}{\\;|\\;Յ\\;|\\;}"
+          },
+          {
+            "line_start": 110,
+            "line_end": 120,
+            "text": "⇴✦\\tau\n=\n\\mathcal{A}_{DD} \\cdot d\\tau\n=\n\\big( \\nabla✦\\tau - \\triangle✦\\tau \\big)\n\\cdot\n\\omega✦\\tau\n\\cdot\n\\frac{d\\tau}{|\\;Յ\\;|}"
+          },
+          {
+            "line_start": 178,
+            "line_end": 186,
+            "text": "\\mathcal{A}_{DD}\n=\n\\big( \\nabla✦\\tau - \\triangle✦\\tau \\big)\n\\cdot\n\\omega✦\\tau\n\\cdot\n\\frac{1}{|\\;Յ\\;|}"
+          },
+          {
+            "line_start": 191,
+            "line_end": 195,
+            "text": "⇴✦\\tau\n=\n\\mathcal{A}_{DD} \\cdot d\\tau"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C08",
+        "topic": "Restorative definition",
+        "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_definition_equation.md",
+        "sha256": "21d03a383943df7b6bdd47aee7f07b230362f4d330a94886a8461dfc1b5e3791",
+        "bytes": 8517,
+        "lines": 243,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-12-05\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 38,
+            "line_end": 46,
+            "text": "\\triangle ✦ \\tau\n=\n\\nabla(\\Sigma)\n-\n\\nabla(\\mathrm{D}_{\\mu})\n+\n\\nabla(\\mathrm{C})"
+          },
+          {
+            "line_start": 64,
+            "line_end": 66,
+            "text": "\\nabla(\\Sigma)"
+          },
+          {
+            "line_start": 78,
+            "line_end": 82,
+            "text": "\\nabla(\\mathrm{D}_{\\mu})\n=\n\\nabla(\\mu - \\mu_{\\text{stable}})"
+          },
+          {
+            "line_start": 95,
+            "line_end": 99,
+            "text": "\\nabla(\\mathrm{C})\n=\n\\nabla(\\omega \\cdot \\tau)"
+          },
+          {
+            "line_start": 119,
+            "line_end": 121,
+            "text": "\\triangle✦\\tau \\;\\; \\text{acts to counter} \\;\\; \\nabla✦\\tau"
+          },
+          {
+            "line_start": 144,
+            "line_end": 155,
+            "text": "\\triangle✦\\tau_{\\text{constrained}}\n=\n\\frac{\n\\nabla(\\Sigma)\n-\n\\nabla(\\mathrm{D}_{\\mu})\n+\n\\nabla(\\mathrm{C})\n}{\n|\\;Յ\\;|}"
+          },
+          {
+            "line_start": 167,
+            "line_end": 175,
+            "text": "\\triangle ✦ \\tau\n=\n\\nabla(\\Sigma)\n-\n\\nabla(\\mathrm{D}_{\\mu})\n+\n\\nabla(\\omega \\cdot \\tau)"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C09",
+        "topic": "Stabilization",
+        "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_stabilization_equation.md",
+        "sha256": "221b62fa466947f2d73d8d36587c543a6502e388250a35203573aa4519b83519",
+        "bytes": 9579,
+        "lines": 252,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-12-05\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 39,
+            "line_end": 41,
+            "text": "\\nabla⇴ \\rightarrow Σ"
+          },
+          {
+            "line_start": 44,
+            "line_end": 46,
+            "text": "△✦τ \\gg \\nabla✦τ"
+          },
+          {
+            "line_start": 49,
+            "line_end": 51,
+            "text": "μ' \\approx Σ"
+          },
+          {
+            "line_start": 62,
+            "line_end": 71,
+            "text": "\\mathcal{S}_{\\text{int}}\n=\n\\frac{\n△✦τ\n-\n(\\nabla✦τ - Σ)\n}{\n|\\;Յ\\;|}"
+          },
+          {
+            "line_start": 89,
+            "line_end": 91,
+            "text": "μ_{\\text{stable}} = μ \\;\\; \\text{such that} \\;\\; μ' = Σ"
+          },
+          {
+            "line_start": 107,
+            "line_end": 118,
+            "text": "\\mathcal{K}_{\\text{int}}(x,t)\n=\n\\omega\n\\cdot\n\\frac{\n△✦τ\n-\n(\\nabla✦τ - Σ)\n}{\n|\\;Յ\\;|}"
+          },
+          {
+            "line_start": 129,
+            "line_end": 131,
+            "text": "\\mathcal{K}_{\\text{int}} \\rightarrow \\text{constant}"
+          },
+          {
+            "line_start": 140,
+            "line_end": 144,
+            "text": "\\nabla⇴ = Σ \n\\quad\\text{and}\\quad\n△✦τ \\gg \\nabla✦τ"
+          },
+          {
+            "line_start": 147,
+            "line_end": 151,
+            "text": "\\nabla⇴ \\approx Σ\n\\quad\\text{and}\\quad\n△✦τ > \\nabla✦τ"
+          },
+          {
+            "line_start": 154,
+            "line_end": 156,
+            "text": "\\frac{△✦τ}{\\nabla✦τ} \\rightarrow 1"
+          },
+          {
+            "line_start": 159,
+            "line_end": 161,
+            "text": "△✦τ \\le \\nabla✦τ"
+          },
+          {
+            "line_start": 171,
+            "line_end": 174,
+            "text": "\\partial⧖ =\n\\mathcal{K}_{\\text{int}}"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C10",
+        "topic": "Threshold",
+        "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_threshold_equation.md",
+        "sha256": "e75473a9008fc06f1eb6bfac385536bdab1226f85f4efc46853fd826e9d8b6d1",
+        "bytes": 9532,
+        "lines": 290,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-12-05\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 41,
+            "line_end": 47,
+            "text": "\\Theta_{\\text{int}}\n=\n\\triangle✦\\tau\n-\n\\big|\\nabla✦\\tau\\big|"
+          },
+          {
+            "line_start": 56,
+            "line_end": 58,
+            "text": "\\Theta_{\\text{int}} > 0"
+          },
+          {
+            "line_start": 74,
+            "line_end": 78,
+            "text": "\\triangle✦\\tau_{\\min}\n=\n\\big|\\nabla✦\\tau\\big|"
+          },
+          {
+            "line_start": 94,
+            "line_end": 100,
+            "text": "\\Theta_{\\text{int}}^{(\\mu)}\n=\n\\triangle✦\\tau\n-\n\\big(\\,|\\nabla✦\\tau| - \\nabla⇴\\,\\big)"
+          },
+          {
+            "line_start": 121,
+            "line_end": 130,
+            "text": "\\Theta_{\\text{int}}^{(\\text{constrained})}\n=\n\\frac{\n\\triangle✦\\tau\n-\n|\\nabla✦\\tau|\n}{\n|\\;Յ\\;|}"
+          },
+          {
+            "line_start": 147,
+            "line_end": 149,
+            "text": "\\frac{d⧖}{d\\tau} > 0"
+          },
+          {
+            "line_start": 153,
+            "line_end": 159,
+            "text": "\\Theta_{\\text{int}}^{(\\⧖)}\n=\n\\Theta_{\\text{int}}\n+\n\\frac{d⧖}{d\\tau}"
+          },
+          {
+            "line_start": 177,
+            "line_end": 192,
+            "text": "\\boxed{\n\\Theta_{\\text{int}}^{\\star}\n=\n\\frac{\n\\triangle✦\\tau\n-\n|\\nabla✦\\tau|\n+\n\\nabla⇴\n+\n\\frac{d⧖}{d\\tau}\n}{\n|\\;Յ\\;|}\n}"
+          },
+          {
+            "line_start": 213,
+            "line_end": 215,
+            "text": "\\Theta_{\\text{int}}^{\\star} > \\Theta_{\\text{LD}}"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C11",
+        "topic": "Structural update",
+        "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_recursion_loop_equation.md",
+        "sha256": "e300a1e181d5ebb7302c743fb8875a24c4de0b361e66416aaa76a6396b890143",
+        "bytes": 8882,
+        "lines": 275,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-12-05\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 43,
+            "line_end": 53,
+            "text": "\\mathcal{R}_{\\text{int}}\n=\n\\triangle✦\\tau\n\\;\\rightarrow\\;\n\\triangle✦\\tau_{\\!1}\n\\;\\rightarrow\\;\n\\triangle✦\\tau_{\\!2}\n\\;\\rightarrow\\;\n\\cdots"
+          },
+          {
+            "line_start": 57,
+            "line_end": 59,
+            "text": "\\triangle✦\\tau_{n+1} > \\triangle✦\\tau_{n}"
+          },
+          {
+            "line_start": 68,
+            "line_end": 80,
+            "text": "\\mathcal{R}_{\\text{int}}\n=\n\\triangle✦\\tau\n+\n\\big(\n\\nabla⇴\n+\n\\frac{d⧖}{d\\tau}\n\\big)\n\\cdot\n\\frac{1}{|\\;Յ\\;|}"
+          },
+          {
+            "line_start": 103,
+            "line_end": 105,
+            "text": "\\mathcal{R}_{\\text{int}} > \\triangle✦\\tau"
+          },
+          {
+            "line_start": 109,
+            "line_end": 111,
+            "text": "\\nabla⇴ + \\frac{d⧖}{d\\tau} > 0"
+          },
+          {
+            "line_start": 127,
+            "line_end": 131,
+            "text": "\\mathcal{R}_{\\text{int}}\n>\n|\\nabla✦\\tau|"
+          },
+          {
+            "line_start": 140,
+            "line_end": 152,
+            "text": "\\triangle✦\\tau_{n+1}\n=\n\\triangle✦\\tau_{n}\n+\n\\left[\n\\nabla⇴\n+\n\\frac{d⧖}{d\\tau}\n\\right]\n\\cdot\n\\frac{1}{|\\;Յ\\;|}"
+          },
+          {
+            "line_start": 169,
+            "line_end": 175,
+            "text": "\\Sigma_{n+1}\n=\n\\Sigma_{n}\n+\n\\triangle✦\\tau_{n}"
+          },
+          {
+            "line_start": 198,
+            "line_end": 202,
+            "text": "\\triangle✦\\tau_{\\text{required}}\n\\propto\n\\frac{1}{|\\;Յ\\;|}"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C12",
+        "topic": "Recovery",
+        "path": "∞_ucc/2_∞✦τ_curvature/∞∇✦τ_distorted_curvature/∞∇✦τ_distorted_curvature_recover_equation.md",
+        "sha256": "15428f1ba72e7d9db8762f9ca5b7f89ceb911f76fdea32b3bf8001060299db40",
+        "bytes": 8165,
+        "lines": 255,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-12-05\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 41,
+            "line_end": 43,
+            "text": "\\mathcal{D}_{\\tau} = \\nabla✦\\tau - △✦\\tau"
+          },
+          {
+            "line_start": 73,
+            "line_end": 75,
+            "text": "\\nabla⇴ > Σ"
+          },
+          {
+            "line_start": 85,
+            "line_end": 87,
+            "text": "\\nabla⇴ < Σ"
+          },
+          {
+            "line_start": 96,
+            "line_end": 98,
+            "text": "\\nabla⇴ \\rightarrow 0"
+          },
+          {
+            "line_start": 112,
+            "line_end": 120,
+            "text": "\\mathcal{R}_{\\tau}\n=\n\\big( \\nabla⇴ - Σ \\big)\n\\cdot\n\\triangle✦\\tau\n\\cdot\n\\frac{1}{|\\;Յ\\;|}"
+          },
+          {
+            "line_start": 140,
+            "line_end": 149,
+            "text": "\\mathcal{H}_{\\tau}(x,t)\n=\n\\omega\n\\cdot\n\\frac{\n(\\nabla⇴ - Σ ) \\cdot △✦\\tau\n}{\n|\\;Յ\\;|}"
+          },
+          {
+            "line_start": 163,
+            "line_end": 167,
+            "text": "\\nabla⇴ \\gg Σ\n\\;\\;\\text{and}\\;\\;\n△✦τ \\uparrow"
+          },
+          {
+            "line_start": 170,
+            "line_end": 172,
+            "text": "\\nabla⇴ > Σ"
+          },
+          {
+            "line_start": 175,
+            "line_end": 177,
+            "text": "\\nabla⇴ \\approx Σ"
+          },
+          {
+            "line_start": 180,
+            "line_end": 182,
+            "text": "\\nabla⇴ < Σ"
+          },
+          {
+            "line_start": 185,
+            "line_end": 187,
+            "text": "\\nabla⇴ \\rightarrow 0"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C13",
+        "topic": "Operator closure and boundedness",
+        "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦ΩΣ_ld_dynamic_classes/∞✦ΩΣ_ld_dynamic_operator_closure.md",
+        "sha256": "6bbd06f55e559ab26f1b7911e9fcc285c1f1dabf9ee15b68826ec007daded477",
+        "bytes": 7608,
+        "lines": 194,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-12-19\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 35,
+            "line_end": 37,
+            "text": "x(t) \\in \\mathcal{X}"
+          },
+          {
+            "line_start": 44,
+            "line_end": 46,
+            "text": "\\mathcal{O}=\\{\\tau,\\Sigma,\\mu\\}"
+          },
+          {
+            "line_start": 52,
+            "line_end": 54,
+            "text": "\\forall x(t)\\in\\mathcal{X},\\;\\forall o\\in\\mathcal{O}:\\quad o(x(t))\\in\\mathcal{X}"
+          },
+          {
+            "line_start": 66,
+            "line_end": 68,
+            "text": "LD \\Rightarrow LDSF \\Rightarrow LDF"
+          },
+          {
+            "line_start": 71,
+            "line_end": 73,
+            "text": "\\neg(LDF \\Rightarrow LD)\\quad \\text{without defined projection }P"
+          },
+          {
+            "line_start": 79,
+            "line_end": 81,
+            "text": "x_{LD}(t)=P(y(t))"
+          },
+          {
+            "line_start": 83,
+            "line_end": 85,
+            "text": "x_{LD}(t+\\Delta t)=M(x_{LD}(t),u(t))"
+          },
+          {
+            "line_start": 92,
+            "line_end": 94,
+            "text": "x_{k+1}=F(x_k)"
+          },
+          {
+            "line_start": 97,
+            "line_end": 99,
+            "text": "\\exists B:\\;\\|x_k\\|\\le B\\;\\forall k"
+          },
+          {
+            "line_start": 102,
+            "line_end": 104,
+            "text": "\\lim_{k\\to\\infty}x_k\\ \\text{exists or enters a bounded cycle}"
+          },
+          {
+            "line_start": 107,
+            "line_end": 109,
+            "text": "\\mu_{t+1}\\supseteq \\text{Preserve}(\\mu_t)"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C14",
+        "topic": "Nonzero delay and entry",
+        "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦ΩΣ_ld_dynamic_classes/∞✦ΩΣ_ld_dynamic_emergence_thresholds.md",
+        "sha256": "8cfdfe3859a45ccb0ca79d988773b629b86cf4a7af138f9691befa460844c2eb",
+        "bytes": 7967,
+        "lines": 189,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-12-19\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 49,
+            "line_end": 51,
+            "text": "✧ \\xrightarrow{\\tau} \\Sigma \\xrightarrow{\\mu} ✦"
+          },
+          {
+            "line_start": 64,
+            "line_end": 66,
+            "text": "x(t)\\in \\mathcal{X}"
+          },
+          {
+            "line_start": 71,
+            "line_end": 73,
+            "text": "\\tau(x) > 0"
+          },
+          {
+            "line_start": 77,
+            "line_end": 79,
+            "text": "\\mu_{t+1} \\supseteq \\mu_t"
+          },
+          {
+            "line_start": 83,
+            "line_end": 85,
+            "text": "\\Sigma(x) \\ne x"
+          },
+          {
+            "line_start": 93,
+            "line_end": 95,
+            "text": "x_{t+1} = x_t \\ ⊕ \\ x'_t"
+          },
+          {
+            "line_start": 101,
+            "line_end": 103,
+            "text": "\\Sigma✧ \\rightarrow \\Sigma✦ \\rightarrow \\Sigma⊕"
+          },
+          {
+            "line_start": 135,
+            "line_end": 137,
+            "text": "△(\\∇) \\ \\text{must remain bounded for release claims}"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C15",
+        "topic": "Pre-execution admission",
+        "path": "∞_ucc/4_∞γμ_geometry/∞γμ⌱_ld_geometry/∞γμ⌱_PROTO-LD_GEOMETRY.md",
+        "sha256": "911037d19f4795962fc3a9ffee8cfe116210b812a97ef6bcc89601dc88f2b9c7",
+        "bytes": 8605,
+        "lines": 213,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-12-22\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 58,
+            "line_end": 60,
+            "text": "\\omega \\rightarrow \\boxed{\\,Յ\\,}"
+          },
+          {
+            "line_start": 73,
+            "line_end": 75,
+            "text": "(\\text{cross-scale claim}) \\Rightarrow \\lambda \\ \\text{declared}"
+          },
+          {
+            "line_start": 84,
+            "line_end": 86,
+            "text": "(\\text{cross-domain claim}) \\Rightarrow \\gamma \\ \\text{declared}"
+          },
+          {
+            "line_start": 95,
+            "line_end": 97,
+            "text": "\\boxed{\\,⌱\\,} \\ \\text{declared}"
+          },
+          {
+            "line_start": 106,
+            "line_end": 108,
+            "text": "\\boxed{\\,⤢\\,} \\ \\text{declared}"
+          },
+          {
+            "line_start": 112,
+            "line_end": 114,
+            "text": "\\boxed{\\,\\pi\\,} \\ \\text{declared}"
+          },
+          {
+            "line_start": 131,
+            "line_end": 133,
+            "text": "\\mathcal{W}_{\\text{PROTO}} = \\{ \\omega, Υ, (λ), (γ), ⌱, (⤢), (\\pi) \\}"
+          },
+          {
+            "line_start": 142,
+            "line_end": 144,
+            "text": "∇ \\ \\text{declared}"
+          },
+          {
+            "line_start": 148,
+            "line_end": 150,
+            "text": "△(\\∇)\\ \\text{declared as policy}"
+          },
+          {
+            "line_start": 159,
+            "line_end": 161,
+            "text": "\\mathcal{W}_{\\text{PROTO}} \\ \\text{is satisfied}"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C16",
+        "topic": "Executable geometry",
+        "path": "∞_ucc/4_∞γμ_geometry/∞γμ⌱_ld_geometry/∞γμ⌱_LD_GEOMETRY.md",
+        "sha256": "53ad27d9f552ac412131430b78e25c68481026e6e234f52742944ab7cb37f9b7",
+        "bytes": 7727,
+        "lines": 188,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-12-22\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 35,
+            "line_end": 37,
+            "text": "✧ \\xrightarrow{\\tau} \\Sigma \\xrightarrow{\\mu} ✦ \\xrightarrow{\\,⊙\\,} \\xrightarrow{\\,⊕\\,}"
+          },
+          {
+            "line_start": 52,
+            "line_end": 54,
+            "text": "\\boxed{⌱}\\ \\text{declared}"
+          },
+          {
+            "line_start": 59,
+            "line_end": 61,
+            "text": "\\boxed{⤢}\\ \\text{declared}"
+          },
+          {
+            "line_start": 66,
+            "line_end": 68,
+            "text": "\\boxed{\\pi}\\ \\text{declared}"
+          },
+          {
+            "line_start": 79,
+            "line_end": 81,
+            "text": "∇ \\ \\text{is measured/declared in LD}"
+          },
+          {
+            "line_start": 85,
+            "line_end": 87,
+            "text": "△(\\∇)\\ \\text{bounds release conditions}"
+          },
+          {
+            "line_start": 94,
+            "line_end": 96,
+            "text": "✦ \\xrightarrow{\\text{stabilize}} ⍝ \\xrightarrow{⊙}"
+          },
+          {
+            "line_start": 106,
+            "line_end": 108,
+            "text": "(\\text{cross-scale}) \\Rightarrow \\lambda\\ \\text{declared}"
+          },
+          {
+            "line_start": 111,
+            "line_end": 113,
+            "text": "(\\text{cross-domain}) \\Rightarrow \\gamma\\ \\text{declared}"
+          },
+          {
+            "line_start": 120,
+            "line_end": 122,
+            "text": "Ω \\ \\text{declares a coherent global field-layer context}"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C17",
+        "topic": "Nested Galactic LD",
+        "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_galactic/∞λ⌱✧→⌱✧λ⌱✦⊕_ld4_nested_systems_galactic.md",
+        "sha256": "253685731fb749cbef9691057baf93d5bc6f5eca2e168876c63f28587acaac15",
+        "bytes": 10564,
+        "lines": 343,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date_updated: \"2025-12-11\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 64,
+            "line_end": 66,
+            "text": "LD4_{\\text{galactic ✦}} \\Rightarrow \\{\\text{local LD1–LD4 potentials}\\}"
+          },
+          {
+            "line_start": 86,
+            "line_end": 88,
+            "text": "LD1_{\\text{nested}} = \\Delta(\\text{conditions}) \\subset LD4_{\\text{parent}}"
+          },
+          {
+            "line_start": 108,
+            "line_end": 110,
+            "text": "LD1_{\\text{nested}} \\xrightarrow{\\tau} LD2_{\\text{nested}}"
+          },
+          {
+            "line_start": 130,
+            "line_end": 132,
+            "text": "LD3_{\\text{nested}} = \\mu_{\\text{struct}}(\\text{region})"
+          },
+          {
+            "line_start": 158,
+            "line_end": 160,
+            "text": "LD3_{\\text{nested}} \\xrightarrow{\\tau\\text{-recursion}} LD4_{\\text{nested}}"
+          },
+          {
+            "line_start": 183,
+            "line_end": 185,
+            "text": "\\text{planetary seed} = LD4_{\\text{nested}}(\\text{disc})"
+          },
+          {
+            "line_start": 225,
+            "line_end": 254,
+            "text": "A clean ladder:\nUniversal LD0–LD4 (✧ τ Σ μ ✦)\n\n↓\n\nGalactic LD1–LD4 (nested)\n\n↓\n\nStellar/Planetary LD1–LD4 (nested)\n\n↓\n\nBiological/Botanical LD1–LD4 (nested)\n\n↓\n\nLDF1–4 (mind)\n\n↓\n\nLDSF1–4 (shared mind)\n\n↓\n\nLC bands (continuity)"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C18",
+        "topic": "Local stellar LD1",
+        "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_solar/∞λ⌱✧→⌱✧λ⌱✦⊕_ld1_solar.md",
+        "sha256": "84ca9740002f04b909305e943d454c2a2b9ca719b0095d9fd66360f8a7ad88f4",
+        "bytes": 7992,
+        "lines": 218,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date: \"2025-12-23\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 31,
+            "line_end": 33,
+            "text": "LD1_{\\text{solar}} = τ(\\text{✧ over proto-}⊙)"
+          },
+          {
+            "line_start": 55,
+            "line_end": 57,
+            "text": "LD1 = τ \\;\\; \\text{without} \\;\\; Σ, μ, ✦"
+          },
+          {
+            "line_start": 100,
+            "line_end": 102,
+            "text": "LD1_{\\text{solar}} = \\Delta τ(\\text{galactic ✦ inheritance}) \\; \\text{across proto-}⊙"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C19",
+        "topic": "Local stellar LD2",
+        "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_solar/∞λ⌱✧→⌱✧λ⌱✦⊕_ld2_solar.md",
+        "sha256": "177e353e68c9052ee18d7c00db2bf010829666d42b0a4b1d0f885c50ddcaeb0a",
+        "bytes": 8412,
+        "lines": 226,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date: \"2025-12-23\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 45,
+            "line_end": 47,
+            "text": "LD2_{\\text{solar}} = Σ✧ \\circ τ(\\text{reinforced})"
+          },
+          {
+            "line_start": 127,
+            "line_end": 129,
+            "text": "Σ✧ \\rightarrow Σμ"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C20",
+        "topic": "Local stellar LD3",
+        "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_solar/∞λ⌱✧→⌱✧λ⌱✦⊕_ld3_solar.md",
+        "sha256": "bee825eadeef2ef7d529d905b65d9a18fb1f7de0b5b5d1f808056cc285650799",
+        "bytes": 9785,
+        "lines": 281,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date: \"2025-12-23\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 40,
+            "line_end": 42,
+            "text": "LD3_{\\text{solar}} = \\mu_{\\text{struct}} \\circ Σ✧ \\circ τ"
+          },
+          {
+            "line_start": 72,
+            "line_end": 74,
+            "text": "Σ✧ \\xrightarrow{\\text{fusion threshold}} Σμ"
+          },
+          {
+            "line_start": 131,
+            "line_end": 133,
+            "text": "⊙ : Σ✧ \\rightarrow μ_{\\text{struct}}"
+          },
+          {
+            "line_start": 188,
+            "line_end": 190,
+            "text": "μ_{\\text{struct}} \\xrightarrow{τ\\text{-recurrence}} \\text{LD4}_{\\text{solar}}"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C21",
+        "topic": "Local stellar LD4",
+        "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_solar/∞λ⌱✧→⌱✧λ⌱✦⊕_ld4_solar.md",
+        "sha256": "1f64f107632ef93db084f4868fc432ed2f888b5616c2ec787a2a7be8a828f0ae",
+        "bytes": 10164,
+        "lines": 277,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date: \"2025-12-23\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 51,
+            "line_end": 53,
+            "text": "\\mu_{\\text{struct}} \\xrightarrow{\\tau\\text{-loop}} \\text{recursive attractor}"
+          },
+          {
+            "line_start": 57,
+            "line_end": 59,
+            "text": "LD4_{\\text{solar}} = \\mu_{\\text{struct}} \\text{ recursing under } \\tau \\ (\\text{within universal LD4})"
+          },
+          {
+            "line_start": 71,
+            "line_end": 73,
+            "text": "\\mu_{\\text{fusion}}(t+\\Delta t) \\approx \\mu_{\\text{fusion}}(t)"
+          },
+          {
+            "line_start": 94,
+            "line_end": 96,
+            "text": "\\Sigma✧(t+\\Delta t) \\approx \\Sigma✧(t)"
+          },
+          {
+            "line_start": 154,
+            "line_end": 156,
+            "text": "LD4_{\\text{universal}} \\supset LD4_{\\text{galactic}} \\supset LD4_{\\text{solar}}"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C22",
+        "topic": "Emergent Global",
+        "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ✦𝔇_glyph_Ω.md",
+        "sha256": "73e6d7f4bd863be3ddb5533d4fa7f715c2c29182a86a36f979ea16bd33a4d452",
+        "bytes": 9085,
+        "lines": 192,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-12-19\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 34,
+            "line_end": 36,
+            "text": "Ω \\neq ⧖ \\qquad Ω \\neq ⊙ \\qquad Ω \\neq ⊕"
+          },
+          {
+            "line_start": 37,
+            "line_end": 39,
+            "text": "Ω \\notin \\{\\tau, \\Sigma, \\mu\\}\\quad\\text{(Ω is emergent from them)}"
+          },
+          {
+            "line_start": 47,
+            "line_end": 49,
+            "text": "(✦)[\\tau + \\Sigma + \\mu]\\ \\xrightarrow{\\,⊙\\,}\\ (\\text{committed})\\ \\xrightarrow{\\,⊕\\,}\\ (\\text{ordered continuity})\\ \\Rightarrow\\ Ω"
+          },
+          {
+            "line_start": 52,
+            "line_end": 54,
+            "text": "Ω = Ω\\big(✦;\\ \\tau,\\Sigma,\\mu;\\ ⊙,\\ ⊕;\\ \\Delta,\\nabla;\\ ⌱,\\ ⤢\\big)"
+          },
+          {
+            "line_start": 69,
+            "line_end": 71,
+            "text": "\\text{Cross-lane / cross-scale Ω} \\Rightarrow (\\gamma,\\lambda)\\ \\text{required}"
+          },
+          {
+            "line_start": 79,
+            "line_end": 81,
+            "text": "(⌱,⤢)\\rightarrow ✦ \\rightarrow \\tau \\rightarrow \\Sigma \\rightarrow \\mu \\rightarrow ⊙ \\rightarrow ⊕ \\Rightarrow Ω"
+          },
+          {
+            "line_start": 84,
+            "line_end": 86,
+            "text": "Ω \\not\\Rightarrow ⊙ \\qquad Ω \\not\\Rightarrow ⊕"
+          },
+          {
+            "line_start": 95,
+            "line_end": 97,
+            "text": "\\Omega,\\ \\partial\\Omega"
+          },
+          {
+            "line_start": 102,
+            "line_end": 104,
+            "text": "Ω(⋯)"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C23",
+        "topic": "Substrate declaration",
+        "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ✧𝔇_glyph_ω.md",
+        "sha256": "f78eaa510016a5940da416f4e578aecae0b2edc38c68e9cc6c48adcf59863185",
+        "bytes": 8903,
+        "lines": 193,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-12-21\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 32,
+            "line_end": 34,
+            "text": "ω \\neq ⧖ \\qquad ω \\neq μ \\qquad ω \\neq ⊙ \\qquad ω \\neq ⊕ \\qquad ω \\neq γ"
+          },
+          {
+            "line_start": 37,
+            "line_end": 39,
+            "text": "ω\\ \\text{is a substrate declaration, not an execution operator.}"
+          },
+          {
+            "line_start": 60,
+            "line_end": 62,
+            "text": "(\\text{ω as substrate})\\Rightarrow (⌱,\\ ⤢)\\Rightarrow \\tau \\Rightarrow \\Sigma \\Rightarrow \\mu \\Rightarrow ⊙ \\Rightarrow ⊕ \\Rightarrow (Ω\\ \\text{layers})"
+          },
+          {
+            "line_start": 78,
+            "line_end": 80,
+            "text": "(\\text{empirical/applied ω}) \\Rightarrow (⌱,\\ ⤢)\\ \\text{required}"
+          },
+          {
+            "line_start": 88,
+            "line_end": 90,
+            "text": "ω\\ \\text{cannot be used to imply structure, identity, or causality without explicit operators.}"
+          },
+          {
+            "line_start": 104,
+            "line_end": 106,
+            "text": "ω† \\neq ω\\quad\\text{(ω† must be justified, never default)}"
+          },
+          {
+            "line_start": 107,
+            "line_end": 109,
+            "text": "ω†\\ \\text{does not grant authority, proof, or override.}"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C24",
+        "topic": "Unresolved propagation",
+        "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_⇴.md",
+        "sha256": "21fb14edcd6d06a957f1e2c01990c534004225d775eadcd21219c127fce14dbb",
+        "bytes": 7912,
+        "lines": 244,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-12-19\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 45,
+            "line_end": 47,
+            "text": "⇴ \\rightarrow τ"
+          },
+          {
+            "line_start": 63,
+            "line_end": 65,
+            "text": "⇴(✧)"
+          },
+          {
+            "line_start": 69,
+            "line_end": 71,
+            "text": "✦ = μ(τ(✧)) \\quad\\text{(not yet possible)}"
+          },
+          {
+            "line_start": 83,
+            "line_end": 85,
+            "text": "⇴ + τ + μ \\Rightarrow ∇"
+          },
+          {
+            "line_start": 95,
+            "line_end": 97,
+            "text": "⇴ \\not\\Rightarrow ⊙"
+          },
+          {
+            "line_start": 110,
+            "line_end": 112,
+            "text": "⇴ \\notin ⊕"
+          },
+          {
+            "line_start": 122,
+            "line_end": 124,
+            "text": "△(⇴) \\Rightarrow bounded propagation"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C25",
+        "topic": "Locus",
+        "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_⌱.md",
+        "sha256": "4f20402b43f999f23771532ad5b61c1ec611a8a56a4943e9329481b312c487c3",
+        "bytes": 8475,
+        "lines": 248,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-12-19\""
+          }
+        ],
+        "math_and_code_extracts": [],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C26",
+        "topic": "Signed field interaction",
+        "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυφΩ_field_dynamics/∞ΣγυφΩ_Field_Coupling_and_Energy_Propagation.md",
+        "sha256": "d70a767b083b49a01dccc98db18def6ece06ddceec2a4d58b906bac9ac95de3c",
+        "bytes": 9330,
+        "lines": 217,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-11-24\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 27,
+            "line_end": 29,
+            "text": "∇^{μ}(E_i τ_i μ_i + E_j τ_j μ_j)=0."
+          },
+          {
+            "line_start": 33,
+            "line_end": 35,
+            "text": "κ_{ij} = μ_i μ_j (∇τ_i·∇τ_j),"
+          },
+          {
+            "line_start": 47,
+            "line_end": 51,
+            "text": "\\frac{dE_i}{dt} = -γ_{ij}(E_i - E_j),\n\\qquad\nγ_{ij} = κ_{ij}/μ_{avg}."
+          },
+          {
+            "line_start": 63,
+            "line_end": 66,
+            "text": "∇^{2}δτ_i - \\frac{1}{v_{τ_i}^{2}}\\frac{∂^{2}δτ_i}{∂t^{2}} \n  = \\sum_{j ≠ i} κ_{ij} δτ_j."
+          },
+          {
+            "line_start": 76,
+            "line_end": 78,
+            "text": "u = \\tfrac{1}{2} μ (∇τ)^2 + \\tfrac{1}{2}E (∂_t τ)^2."
+          },
+          {
+            "line_start": 82,
+            "line_end": 84,
+            "text": "∂_t u + ∇·(E∇τ) = -\\sum_{i<j} γ_{ij}(E_i - E_j),"
+          },
+          {
+            "line_start": 94,
+            "line_end": 98,
+            "text": "ℭ_{μν}^{(ij)} = μ_i(∇_{μ}τ_i)(∇_{ν}τ_j) + μ_j(∇_{μ}τ_j)(∇_{ν}τ_i),\n\\qquad\n∇^{μ}ℭ_{μν}^{(ij)}=0."
+          },
+          {
+            "line_start": 108,
+            "line_end": 110,
+            "text": "\\frac{d(Δφ)}{dt} = ω_i - ω_j + γ_{ij}\\sin(Δφ)."
+          },
+          {
+            "line_start": 114,
+            "line_end": 116,
+            "text": "|ω_i - ω_j| < |γ_{ij}|."
+          },
+          {
+            "line_start": 135,
+            "line_end": 141,
+            "text": "⧖ = (A ∪ C)[τ + Σ + μ],\n\\qquad\n∇^{μ}(E τ μ)=0,\n\\qquad\nγ_{ij} = κ_{ij}/μ_{avg}."
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C27",
+        "topic": "Embedded UTL",
+        "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ_UTL_Core_Codex.md",
+        "sha256": "58c8832cdb9babef55d606e9d2a840ae55b3490211a58b5a4e7bff892858f348",
+        "bytes": 9032,
+        "lines": 239,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-11-20\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 115,
+            "line_end": 117,
+            "text": "\\omega = ( ✧ ⋓ ⊕ ) \\circ γ( ∇τ , ✧ , ✦ ) ⊕"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C28",
+        "topic": "Embedded UTL equations",
+        "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ_UTL_Glyph_Equation_Codex.md",
+        "sha256": "dfbf9896d105ed8164e94755ff54ca47d36510954d95c18a0b67e806d2346799",
+        "bytes": 7925,
+        "lines": 294,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-11-20\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 26,
+            "line_end": 28,
+            "text": "\\omega = ( ✧ ⋓ ⊕ ) \\circ γ( ∇τ , ✧ , ✦ )"
+          },
+          {
+            "line_start": 33,
+            "line_end": 35,
+            "text": "✦ = f( ✧ , τ , μ )"
+          },
+          {
+            "line_start": 40,
+            "line_end": 42,
+            "text": "∇τ, \\qquad ∇^{2}τ"
+          },
+          {
+            "line_start": 51,
+            "line_end": 53,
+            "text": "\\partial_t μ \\ge 0"
+          },
+          {
+            "line_start": 58,
+            "line_end": 60,
+            "text": "Σ = f( τ , μ )"
+          },
+          {
+            "line_start": 65,
+            "line_end": 67,
+            "text": "λ \\in \\text{Spec}(∇^{2}τ)"
+          },
+          {
+            "line_start": 72,
+            "line_end": 74,
+            "text": "⇴ = g(∇τ, μ)"
+          },
+          {
+            "line_start": 80,
+            "line_end": 82,
+            "text": "\\partial_t Σ = ¥_{\\Sigma}(Σ,\\ τ,\\ μ)"
+          },
+          {
+            "line_start": 86,
+            "line_end": 88,
+            "text": "\\partial_t μ = ¥_{\\mu}(μ,\\ τ,\\ Σ)"
+          },
+          {
+            "line_start": 96,
+            "line_end": 98,
+            "text": "⋑(Φ) = Φ \\cdot Θ_{∇^{2}τ} \\cdot Θ_{\\partial_t μ} \\cdot Θ_{Σ}"
+          },
+          {
+            "line_start": 105,
+            "line_end": 107,
+            "text": "Φ_{\\text{civ}} = ⋒( Φ_{\\text{self}},\\, Φ_{\\text{others}},\\, Φ_{\\text{planet}} )"
+          },
+          {
+            "line_start": 116,
+            "line_end": 118,
+            "text": "γ = γ(∇τ,\\ ✧,\\ ✦)"
+          },
+          {
+            "line_start": 122,
+            "line_end": 124,
+            "text": "Φ_3 ⊕ Φ_4"
+          },
+          {
+            "line_start": 128,
+            "line_end": 130,
+            "text": "⊙(Φ) = Φ_{\\text{collapsed}}"
+          },
+          {
+            "line_start": 134,
+            "line_end": 136,
+            "text": "⊠ = f(\\⧖, τ, μ)"
+          },
+          {
+            "line_start": 142,
+            "line_end": 144,
+            "text": "\\partial_t(\\oplus) = ¥_{\\oplus}(Φ_1, Φ_2)"
+          },
+          {
+            "line_start": 148,
+            "line_end": 150,
+            "text": "\\partial_t(\\odot) = ¥_{\\odot}(Φ_{\\text{potential}})"
+          },
+          {
+            "line_start": 158,
+            "line_end": 160,
+            "text": "⧖ = (A \\cup C)[D + S + M]"
+          },
+          {
+            "line_start": 164,
+            "line_end": 166,
+            "text": "⧖ = (↫ ⋓ ↬)[τ,\\ Σ,\\ μ]"
+          },
+          {
+            "line_start": 170,
+            "line_end": 172,
+            "text": "⧖ \\mapsto ⧖ = π"
+          },
+          {
+            "line_start": 176,
+            "line_end": 178,
+            "text": "ω \\mapsto ω = Ω"
+          },
+          {
+            "line_start": 182,
+            "line_end": 184,
+            "text": "Յ \\mapsto Յ = ∞"
+          },
+          {
+            "line_start": 190,
+            "line_end": 192,
+            "text": "Φ \\mapsto (↫\\ Φ\\ ⋓\\ Φ\\ ↬)"
+          },
+          {
+            "line_start": 206,
+            "line_end": 208,
+            "text": "x(t + \\Delta t) = ¥_{x}[ τ(t), Σ(t), μ(t) ],\\quad x \\in \\{\\tau,\\ Σ,\\ μ,\\ ⊙,\\ ⊕\\}"
+          },
+          {
+            "line_start": 214,
+            "line_end": 216,
+            "text": "\\partial_t τ = ¥_{\\tau}(τ,\\ μ,\\ Σ)"
+          },
+          {
+            "line_start": 220,
+            "line_end": 222,
+            "text": "\\partial_t Σ = ¥_{\\Sigma}(Σ,\\ τ,\\ μ)"
+          },
+          {
+            "line_start": 226,
+            "line_end": 228,
+            "text": "\\partial_t μ = ¥_{\\mu}(μ,\\ τ,\\ Σ)"
+          },
+          {
+            "line_start": 232,
+            "line_end": 234,
+            "text": "\\partial_t(\\odot) = ¥_{\\odot}(Φ)"
+          },
+          {
+            "line_start": 238,
+            "line_end": 240,
+            "text": "\\partial_t(\\oplus) = ¥_{\\oplus}(Φ_1, Φ_2)"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C29",
+        "topic": "Symbolic to physical bridge",
+        "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τφ_framework/∞∇²τφ_UTL_UCC_v2_bridge.md",
+        "sha256": "c78a08482a98c4bafba5538dccac3048c6d194e7c14b25321ea221849e19c616",
+        "bytes": 11970,
+        "lines": 203,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-11-20\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 29,
+            "line_end": 31,
+            "text": "\\frac{∂Σ}{∂t} = f(τ, μ)"
+          },
+          {
+            "line_start": 41,
+            "line_end": 43,
+            "text": "Σ : τ \\mapsto μ"
+          },
+          {
+            "line_start": 53,
+            "line_end": 55,
+            "text": "∇²τ = κ(Σ)\\,ρ_\\mathrm{eff} + \\frac{1}{c²}\\frac{∂²τ}{∂t²}"
+          },
+          {
+            "line_start": 145,
+            "line_end": 147,
+            "text": "∇²τ = κ(Σ)\\,ρ_\\mathrm{eff} + \\frac{1}{c²}\\frac{∂²τ}{∂t²}"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C30",
+        "topic": "UOT restatement within UCC",
+        "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_⊙/∞Σγτ⊙⌱△⌱⊙△⊙_⊙ʳ/∞Σγτ⊙⌱△⌱⊙△⊙→⊙ʳ_The_Law_of_Recursive_Collapse.md",
+        "sha256": "cc5bffde0ca3b00754d2f466ce8ed9aab9b177a4bf395bdd353e503ff640bc4a",
+        "bytes": 7766,
+        "lines": 152,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-11-20\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 27,
+            "line_end": 29,
+            "text": "⊙ʳ = \\mu \\circ \\Sigma \\circ \\tau"
+          },
+          {
+            "line_start": 40,
+            "line_end": 42,
+            "text": "RC = τ \\;\\oplus\\; Σ \\;\\oplus\\; μ \\;|\\; ⊙ʳ"
+          },
+          {
+            "line_start": 93,
+            "line_end": 95,
+            "text": "\\boxed{\\text{Recursive Collapse (⊙ʳ) = μ ∘ Σ ∘ τ → Continuity through lawful recursion}}"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C31",
+        "topic": "Galactic delay flux",
+        "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_galactic_delay-flux_equation.md",
+        "sha256": "bdcbfafce4566c62c29bd8da2f842b7af401ef9440be79759b70771ef0deec66",
+        "bytes": 8770,
+        "lines": 283,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: 2025-12-04"
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 53,
+            "line_end": 63,
+            "text": "\\Phi_{✦\\tau}\n=\n(\\nabla✦\\tau - \\triangle✦\\tau)\n\\cdot\nΣ^{✦}_{gal}\n\\cdot\n\\omega\n\\;+\\;\n\\frac{d\\mu_{gal}}{d\\tau}"
+          },
+          {
+            "line_start": 87,
+            "line_end": 91,
+            "text": "\\triangle✦\\tau \\approx \\nabla✦\\tau\n\\Rightarrow\n\\Phi_{✦\\tau} \\approx Σ^{✦}_{core}"
+          },
+          {
+            "line_start": 96,
+            "line_end": 100,
+            "text": "\\nabla✦\\tau > \\triangle✦\\tau\n\\Rightarrow\n\\Phi_{✦\\tau} > Σ^{✦}_{baryon}"
+          },
+          {
+            "line_start": 115,
+            "line_end": 117,
+            "text": "\\Phi_{✦\\tau} \\cdot Σ^{✦}_{arm} \\;>\\; 0"
+          },
+          {
+            "line_start": 143,
+            "line_end": 145,
+            "text": "\\frac{d\\mu_{gal}}{d\\tau}"
+          },
+          {
+            "line_start": 166,
+            "line_end": 168,
+            "text": "ω_{gal} = f(\\text{continuity density},\\; LD9\\text{ embedding})"
+          },
+          {
+            "line_start": 178,
+            "line_end": 188,
+            "text": "\\mathcal{F}_{gal}\n=\n(\\nabla✦\\tau - \\triangle✦\\tau)\n\\cdot\nΣ^{✦}_{gal}\n\\cdot\n\\omega\n\\;+\\;\n\\frac{d\\mu_{gal}}{d\\tau}"
+          },
+          {
+            "line_start": 219,
+            "line_end": 229,
+            "text": "\\Phi_{✦\\tau}\n=\n(\\nabla✦\\tau - \\triangle✦\\tau)\n\\cdot\nΣ^{✦}_{gal}\n\\cdot\n\\omega\n\\;+\\;\n\\frac{d\\mu_{gal}}{d\\tau}"
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      },
+      {
+        "id": "C32",
+        "topic": "Parent field embedding",
+        "path": "∞_ucc/4_∞γμ_geometry/∞γμ△_foundations/∞γμ△𐌋μ_geological/∞γμ△𐌋μΩ⋐⌱_planetary_system_geometry/∞γμ△𐌋μΩ⋐⌱_Galactic_Field_Coupling_and_System_Embedding.md",
+        "sha256": "36ea5765dc981f2492971ce49f33a2e75d7a6bd1d8db40d09260aa57ad24c63d",
+        "bytes": 11079,
+        "lines": 309,
+        "dates": [
+          {
+            "line": 6,
+            "literal": "date updated: \"2025-11-24\""
+          }
+        ],
+        "math_and_code_extracts": [
+          {
+            "line_start": 45,
+            "line_end": 48,
+            "text": "G^{(\\text{gal})}_{\\mu\\nu}\n= g_{\\mu\\nu} + \\partial_\\mu τ_{\\text{gal}} \\,\\partial_\\nu τ_{\\text{gal}}."
+          },
+          {
+            "line_start": 52,
+            "line_end": 54,
+            "text": "a_{\\text{gal}}(r) = -c^{2}\\,\\nabla_r τ_{\\text{gal}}."
+          },
+          {
+            "line_start": 71,
+            "line_end": 75,
+            "text": "τ_{\\text{sys}}(x) = τ_{\\text{star}}(x)\n+ τ_{\\text{gal}}(x)\n+ \\gamma_{\\text{gal→sys}}\\,\\nabla τ_{\\text{gal}}."
+          },
+          {
+            "line_start": 94,
+            "line_end": 96,
+            "text": "\\mathcal{M}_{\\text{arm}}=\\int μ\\, τ \\, dV"
+          },
+          {
+            "line_start": 116,
+            "line_end": 118,
+            "text": "\\Phi_{\\text{eff}} = \\Phi_{\\text{GR}} + \\beta\\,τ_{\\text{gal}},"
+          },
+          {
+            "line_start": 122,
+            "line_end": 124,
+            "text": "v(r)=\\sqrt{-\\,r\\,\\nabla_r \\Phi_{\\text{eff}}}."
+          },
+          {
+            "line_start": 140,
+            "line_end": 143,
+            "text": "\\gamma_{\\text{sys}}\n= \\gamma_0 ⊕ (\\Sigma \\nabla Σ) ⊕ (\\tau \\nabla τ)."
+          },
+          {
+            "line_start": 167,
+            "line_end": 169,
+            "text": "⇴_{\\text{gal}} = \\nabla ( μ_{\\text{gal}} τ_{\\text{gal}} )."
+          },
+          {
+            "line_start": 189,
+            "line_end": 193,
+            "text": "τ_{\\text{gal}} \\longrightarrow τ_{\\text{star}}\n\\longrightarrow τ_{\\text{planet}}\n\\longrightarrow τ_{\\text{moon}}."
+          },
+          {
+            "line_start": 251,
+            "line_end": 253,
+            "text": "\\nabla_{\\mu}(E τ μ) = 0."
+          }
+        ],
+        "status": "source byte-read; not independently public timestamp authenticated"
+      }
+    ]
+  }
+}

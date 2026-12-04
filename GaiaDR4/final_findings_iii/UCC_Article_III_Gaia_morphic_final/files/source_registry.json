@@ -1,0 +1,465 @@
+{
+  "scope": "Authenticated UCC, RCT, UOT source snapshots, including embedded UDC/Selfverse foundations; identity does not imply empirical validity or independent DOI byte equivalence. UTL 2.5.1 private alignment excluded.",
+  "archives": {
+    "∞_ucc(20261201-202621).zip": "d26f9de8c6b1724c64333eec2617dbe330c12ec775c5b7774e212ed30e8b0316",
+    "Recursive-Collapse-Theory-1.zip": "0386a65b4a2f148c068f702d2f356b737a9d75ee0c597f5c0d5f38238dd27f90",
+    "Universal_Order_of_Time-1.zip": "bc887da5f5b9abe60f4f548a4c9fff4deeca1cee45255a02b6ca42020c789757"
+  },
+  "sources": [
+    {
+      "archive": "Recursive-Collapse-Theory-1.zip",
+      "path": "Recursive-Collapse-Theory-1/equations/core_equation_models/core_equations.md",
+      "sha256": "8ed3b68fc0b9cdd72619ce3eee035207b842b92f467d0868808a8f649819607a"
+    },
+    {
+      "archive": "Recursive-Collapse-Theory-1.zip",
+      "path": "Recursive-Collapse-Theory-1/recursion_path/recursion_path_universal_recursion_model.md",
+      "sha256": "16cf48961126de65878eb6c52f52b1f477c0e7f1c7d353b731f5368a7011902a"
+    },
+    {
+      "archive": "Recursive-Collapse-Theory-1.zip",
+      "path": "Recursive-Collapse-Theory-1/recursion_path/recursive_parenthood.md",
+      "sha256": "45adab8ba99163fd983601cd31bc79b2a62115f36d0b58e7137646a2493ad2a6"
+    },
+    {
+      "archive": "Recursive-Collapse-Theory-1.zip",
+      "path": "Recursive-Collapse-Theory-1/series/1_udc/UDC Theory Sections/UDC_Section_1_Core_Tenets.md",
+      "sha256": "9c03f5ed670150084f1f9594ecaf4af5f5d7820f7ef0fc49c43fe8ada683ee40"
+    },
+    {
+      "archive": "Recursive-Collapse-Theory-1.zip",
+      "path": "Recursive-Collapse-Theory-1/series/1_udc/the_universal_delayed_consciousness_(UDC)_theory.md",
+      "sha256": "4a42fd0ffdfbe15b9505c4b89ffc486dfd1e34a2be8066bad8586b6582928f49"
+    },
+    {
+      "archive": "Recursive-Collapse-Theory-1.zip",
+      "path": "Recursive-Collapse-Theory-1/series/2_udc_sctp/sections/Section 003 The Selfverse Hypothesis.md",
+      "sha256": "26536c991fc13214769e46c2b9cc17b7ffa2d26caca8bd9375d8ff68b73d6411"
+    },
+    {
+      "archive": "Recursive-Collapse-Theory-1.zip",
+      "path": "Recursive-Collapse-Theory-1/series/2_udc_sctp/sections/Section 008 Theoretical Encapsulation and Equation of the Selfverse.md",
+      "sha256": "e18c3522e481719f85cfdca74656553d3a623faf54c32b470d66cea183b718a6"
+    },
+    {
+      "archive": "Recursive-Collapse-Theory-1.zip",
+      "path": "Recursive-Collapse-Theory-1/theories_by_comparison/udc_selfverse_rct_unification_map.md",
+      "sha256": "420970ac1ca2954a7ffef1bf31799fa987b810029ec4211193cf8bed35fb88d5"
+    },
+    {
+      "archive": "Universal_Order_of_Time-1.zip",
+      "path": "Universal_Order_of_Time-1/Bridge/Equations.md",
+      "sha256": "3e097661c09570eac685431ad16b3d24fe3d7305f16ce49973ac29ab24490ac5"
+    },
+    {
+      "archive": "Universal_Order_of_Time-1.zip",
+      "path": "Universal_Order_of_Time-1/Bridge/RC.md",
+      "sha256": "36735faff984ecd86df27ab97bed7a87014de1cf3adc174e746526c62c779820"
+    },
+    {
+      "archive": "Universal_Order_of_Time-1.zip",
+      "path": "Universal_Order_of_Time-1/Foundations/τ/equations.md",
+      "sha256": "f1587d50d655bd3f378be06fb3092297f5cd242b54da11f2f351ad74c4eca00c"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/1_∞△_foundations/∞△→△_foundations/∞△→△~Στ_wave/∞△→△~Στ_Spectral_Memory_and_Wavelength_Delay_Equations.md",
+      "sha256": "cc4f047f25ddbc2e20a8b69635c4231309f541a5d0e07689c50dd91e0153e3a0"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/1_∞△_foundations/∞△→△_foundations/∞△→△Σμ∫_chemistry/∞△→△Σμ∫_Molecular_and_Elemental_Causality.md",
+      "sha256": "8d23bddf74efd09cec68b2bec3d6898a33f1d079063d641a66f439d6a59ce6ed"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/1_∞△_foundations/∞△→△_foundations/∞△→△≈Στ_thermodynamics/∞△→△≈Στ_Phase_Transitions_and_Temporal_Recoherence.md",
+      "sha256": "5837f309a0088720f0dc854b0067bcc7be460f8a83ce08d77c9fe7d2755a1174"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/1_∞△_foundations/∞△→△_foundations/∞△→△⊙γτ_physics/∞△→△⊙γτ_UCC_Phase_Transitions_and_Frictional_Memory.md",
+      "sha256": "12ee2c671056afc108fe9618d88280cdf481b37f641ba35e9e6deafe6f4f8d2f"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/1_∞△_foundations/∞△∫_equations/∞△∫_Chemistry_and_Atomic_Expressions.md",
+      "sha256": "8da499abca1cc27386ed12042337f41e3c45cc117dc90d2217c91f54c8a29a19"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/1_∞△_foundations/∞△∫_equations/∞△∫_Selfverse_Equations.md",
+      "sha256": "218823e3171b5ba420b398bd24c21015f2c6b6048e8aa2cb61b42221e7520c7b"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/1_∞△_foundations/∞△∫_equations/∞△∫_Subnested_Delay_Equations.md",
+      "sha256": "13ce11475edf66a7581f10129935c30a8f2a094e8cb28b4e164711be0e91b21f"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/1_∞△_foundations/∞△∫_equations/∞△∫_Toroidal_Collapse_and_Hypersphere_Subnested.md",
+      "sha256": "a6042bb6a20cd77ed5ba478ba0a436aba4e044cb232bdde0fe99294e3440b6b1"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ_delay_curvature_cosmic_feedback.md",
+      "sha256": "b8f73b1f01338f01c47c483ae8eea4aada940c1108d8515b72b546a7c2dff6b4"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τΔ_foundations/∞∇²τΔ⟁Յ_cosmology/∞∇²τΔ⟁Յ_cosmo_memory_and_delay_curvature_continuum.md",
+      "sha256": "10d878dccd48f2b2d699f4c69f2388afbe253759a6140433768c5ededf2e3b47"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_and_falsifiable_outcomes_of_the_universal_continuity_continuum.md",
+      "sha256": "e46ac2ff0db712edaa48d7fdf214f88a1785f98d1ec9ab063603ed2d1f59d2ca"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τπ̂_predictions/∞∇²τπ̂_empirical_forecast_of_delay-curvature_dynamics.md",
+      "sha256": "547dcef2f14e0bf2bbc6af834113243867cfe6fa87605eedc45bd9b810714be7"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τφ_framework/∞∇²τφ_UTL_UCC_v2_bridge.md",
+      "sha256": "c78a08482a98c4bafba5538dccac3048c6d194e7c14b25321ea221849e19c616"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞∇²τ_legacy_curvature/∞∇²τ∫_equations/∞∇²τ∫_recursive_entropy-memory_equation.md",
+      "sha256": "cb643b2760a83d64147d6744c9d743e5257b2745ce5c1163ea0fe4f9591eb4e3"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞∇✦τ_distorted_curvature/∞∇✦τ_distorted_curvature_collapse_threshold.md",
+      "sha256": "77081e10eb27dda607be2cf2dc063d47295c4201f6b3fe0aad910396253ab179"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞∇✦τ_distorted_curvature/∞∇✦τ_distorted_curvature_dissipation_equation.md",
+      "sha256": "88a3ad6122a74c4b26e1698ac97ba2944a4a04a3a7706eebbcdd31132d44fdc9"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞∇✦τ_distorted_curvature/∞∇✦τ_distorted_curvature_drift_equation.md",
+      "sha256": "6cbccb49972bcb44c66cb84b1876f53fb77fb6aa8081deba5cfa83da81543eb7"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞∇✦τ_distorted_curvature/∞∇✦τ_distorted_curvature_recover_equation.md",
+      "sha256": "15428f1ba72e7d9db8762f9ca5b7f89ceb911f76fdea32b3bf8001060299db40"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_curvature-entropy_stability_equation.md",
+      "sha256": "dbe680098f07bc51e8547d484cfc96a84acab6b57ccaccc3454074536f30797d"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_dark_delay_acceleration_equation.md",
+      "sha256": "144a3f7efcd1608d77f05dce1a977167130b1855fb01ff234906047e9f41e13d"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△_galactic_delay-flux_equation.md",
+      "sha256": "bdcbfafce4566c62c29bd8da2f842b7af401ef9440be79759b70771ef0deec66"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△_foundations/∞✦τ△Յ†_curvature-entropy_stability_equation.md",
+      "sha256": "b523f9128f8fdb902e9cf0c5e94f23aa004cd0679598962d5c277ceab8bcb9b3"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_collapse-prevention_limit_equation.md",
+      "sha256": "61d33e5c6e096b2be0684b4adc14cd6c531c340d6a17bdb1ae95a5e260b75e5a"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_definition_equation.md",
+      "sha256": "21d03a383943df7b6bdd47aee7f07b230362f4d330a94886a8461dfc1b5e3791"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_stabilization_equation.md",
+      "sha256": "221b62fa466947f2d73d8d36587c543a6502e388250a35203573aa4519b83519"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_curvature_threshold_equation.md",
+      "sha256": "e75473a9008fc06f1eb6bfac385536bdab1226f85f4efc46853fd826e9d8b6d1"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/2_∞✦τ_curvature/∞✦τ△✦_integrity_curvature/∞✦τ△✦_integrity_recursion_loop_equation.md",
+      "sha256": "e300a1e181d5ebb7302c743fb8875a24c4de0b361e66416aaa76a6396b890143"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ_Gravity_and_Pressure_Scaling_in_Delay_Curvature_Fields.md",
+      "sha256": "0dac39bb14356551a63d2d96f3be0f0a422eb739eb6dd6169a2646c913909589"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∫τλ_scaling_equations/∞Σγτ⧖△Σ∫τλ_Continuity_Invariants.md",
+      "sha256": "15240085c38a7d1e6e54cac9f894f91cd55b4a7d5981b24db5d1624979d56b10"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∫τλ_scaling_equations/∞Σγτ⧖△Σ∫τλ_Energy_Curvature_Exchange.md",
+      "sha256": "3bf79e685308a6c0a6616c28418a65170830a1c6d2ac1ba8bddfb5c0e8ea057c"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞ΣγτλΩ_uds/∞ΣγτλΩ△Σ_extensions/∞Σγτ⧖△Σ∫τλ_scaling_equations/∞Σγτ⧖△Σ∫τλ_Scaling_Equations.md",
+      "sha256": "ee72e8421945238ee5d33ff09d9af7919e40bbea71bd24a7bccd48c7724c4bc7"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞Σγτ⊙⌱_uot/∞Σγτ⊙⌱△_foundations/∞Σγτ⊙⌱△⌱⊙△_core_operators/∞Σγτ⊙⌱△⌱⊙△_⊙/∞Σγτ⊙⌱△⌱⊙△⊙_⊙ʳ/∞Σγτ⊙⌱△⌱⊙△⊙→⊙ʳ_The_Law_of_Recursive_Collapse.md",
+      "sha256": "cc5bffde0ca3b00754d2f466ce8ed9aab9b177a4bf395bdd353e503ff640bc4a"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞Σγυμ⊕_bio_coupling/∞Σγυμ⊕_Metamorphic_Continuity.md",
+      "sha256": "eb919b25c800c7e1d2f75ffcb793ecdd321445db9dd8466086ebff22a2c0af3c"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞Σγυ_bridges/∞ΣγυφΩ_field_dynamics/∞ΣγυφΩ_Field_Coupling_and_Energy_Propagation.md",
+      "sha256": "d70a767b083b49a01dccc98db18def6ece06ddceec2a4d58b906bac9ac95de3c"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⊙τ_physics/∞Σγ△⊙τ_Thermodynamic_Closure_and_Coherence_Entropy.md",
+      "sha256": "565ffeb2ffa272b28301639c22675a147179fe89929fa50f839567593e6eb92d"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Gravitational_Lensing_from_Tau.md",
+      "sha256": "975f6dd331c649c0a134b11b64158cf9001f90ec399c253223f5bab882d03cbb"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞Σγ△_foundations/∞Σγ△⤢✧_astronomy/∞Σγ△⤢✧_Rotation_Curves_and_RAR_from_Tau.md",
+      "sha256": "f91bdbb2e679100e758d03b4b1ab38c2de997aaf816d2cc7d74a9f6366f875df"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ_UTL_Core_Codex.md",
+      "sha256": "58c8832cdb9babef55d606e9d2a840ae55b3490211a58b5a4e7bff892858f348"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ_UTL_Glyph_Equation_Codex.md",
+      "sha256": "dfbf9896d105ed8164e94755ff54ca47d36510954d95c18a0b67e806d2346799"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧ΣμΣΩΣλ_equation_topology/∞Σγ✧ΣμΣΩΣλ_Σn_Atomic_Glyph_Mapping.md",
+      "sha256": "c710cf33b7d782ac844d86a2ed145c2e1668a86af269a50dcd1f4e99059d27d1"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ✦𝔇_glyph_Ω.md",
+      "sha256": "73e6d7f4bd863be3ddb5533d4fa7f715c2c29182a86a36f979ea16bd33a4d452"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ✧𝔇_glyph_ω.md",
+      "sha256": "f78eaa510016a5940da416f4e578aecae0b2edc38c68e9cc6c48adcf59863185"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_⇴.md",
+      "sha256": "21fb14edcd6d06a957f1e2c01990c534004225d775eadcd21219c127fce14dbb"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/3_∞Σγ_topology/∞Σγ✧Σμ_utl/∞Σγ✧Σμ𝔇_utl_codex_library/∞Σγ✧Σμ𝔇_glyph_⌱.md",
+      "sha256": "4f20402b43f999f23771532ad5b61c1ec611a8a56a4943e9329481b312c487c3"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμυ_bridges/∞γμυΩ⇴_uds_geometric_scaling/∞γμυΩ⇴_UDS_Scaling_Field_Equation.md",
+      "sha256": "e36d8690a41da1cabdd8ee23254759bedcbbfc34d1eae535c5f04ec3b27a1272"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμυ_bridges/∞γμυμ⋓_morphic_geometry/∞γμυμ⋓_Morphic_Resonance_and_Structural_Continuity.md",
+      "sha256": "1b03ba226b776621784b0ef9f0eb6337849d2c9207ae799501399063aa34773e"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ⌱_ld_geometry/∞γμ⌱_LD_GEOMETRY.md",
+      "sha256": "53ad27d9f552ac412131430b78e25c68481026e6e234f52742944ab7cb37f9b7"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ⌱_ld_geometry/∞γμ⌱_PROTO-LD_GEOMETRY.md",
+      "sha256": "911037d19f4795962fc3a9ffee8cfe116210b812a97ef6bcc89601dc88f2b9c7"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ△_foundations/∞γμ△⤢✧_astronomy/∞γμ△⤢✧_Rotation_Curves_and_RAR_Framework.md",
+      "sha256": "9b47c44b9f440cd4983595f281a3ab7ab24d178b8181d9061e03b94377006379"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ△_foundations/∞γμ△𐌋μ_geological/∞γμ△𐌋μΣₙμ_atomic_structures_geometry/∞γμ△𐌋μΣₙμ_Atomic_Geometry_and_UDS_Scales.md",
+      "sha256": "f80f11cdcdbc51618a7cd00b96d5c1f0a4149e01131e7f65d18d25989c526aca"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ△_foundations/∞γμ△𐌋μ_geological/∞γμ△𐌋μΩ⋐⌱_planetary_system_geometry/∞γμ△𐌋μΩ⋐⌱_Galactic_Field_Coupling_and_System_Embedding.md",
+      "sha256": "36ea5765dc981f2492971ce49f33a2e75d7a6bd1d8db40d09260aa57ad24c63d"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ△_foundations/∞γμ△𐌋μ_geological/∞γμ△𐌋μΩ⋐⌱_planetary_system_geometry/∞γμ△𐌋μΩ⋐⌱_Heliospheric_Continuity_and_Stellar_Field_Embedding.md",
+      "sha256": "d12c2ead2e55467702638e774b98792dcb7fc0cdbb5faf6ba2304065b4405927"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ△_foundations/∞γμ△𐌋μ_geological/∞γμ△𐌋μτΩμ_planetary_structure_geometry/∞γμ△𐌋μτΩμ_Orbital_Motion_and_Curvature_Anchoring.md",
+      "sha256": "860ce23543ca25c9416048ad2a8ae33af2abed473ab8d5e5bdec84c62d1d7b92"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ⧖γΩ_self_toroidal_halo/∞γμ⧖γΩ_Toroidal_Halo_Foundations.md",
+      "sha256": "fc49114a5b88b232940bbe9c1d831d6e926b15a12f45211ad915d89208f75908"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/4_∞γμ_geometry/∞γμ⧖γΩ_self_toroidal_halo/∞γμ⧖γΩ_Toroidal_Memory_Dynamics_and_Delay_Curvature.md",
+      "sha256": "62111573c47daca340004bd1524e0261ffe2fdf88724a83ae09f5afe4caec533"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦ΩΣ_ld_dynamic_classes/∞✦ΩΣ_ld_dynamic_emergence_thresholds.md",
+      "sha256": "8cfdfe3859a45ccb0ca79d988773b629b86cf4a7af138f9691befa460844c2eb"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦ΩΣ_ld_dynamic_classes/∞✦ΩΣ_ld_dynamic_operator_closure.md",
+      "sha256": "6bbd06f55e559ab26f1b7911e9fcc285c1f1dabf9ee15b68826ec007daded477"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦Ωυ_bridges/∞✦Ωυμ✦_morphic_dynamics/∞✦Ωυμ✦_Causal_Field_Stability.md",
+      "sha256": "b2e5d64752e12962f1a109ab47987ae3ecfd203168c1bf785d7559ca36ad18f8"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦Ωυ_bridges/∞✦ΩυτΣω_uds_dynamic_scaling/∞✦ΩυτΣω_Recursive_Energy_Transfer_in_Delay.md",
+      "sha256": "3a62c96132f6a3ff4fe1d78f24ad6e5e37a86e37d1bd83ba5b1031b41ec2ec72"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦Ωυ_bridges/∞✦ΩυτΣω_uds_dynamic_scaling/∞✦ΩυτΣω_Temporal_Continuum_Scaling.md",
+      "sha256": "e35cfa70ba1d457338549ebac83769e4f5630fbbfe66e2cbbac9d8d41bf87a88"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦Ωυ_bridges/∞✦Ωυτ⇴_causal_field_dynamics/∞✦Ωυτ⇴Յ†_Causal_Field_Stability.md",
+      "sha256": "4ec4c6337b1d01bfa37d4ce16b1082689b561f31d2deeac9b4b9b74df4f47b62"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦Ωυ_bridges/∞✦Ωυ⊕τ_physics_dynamics/∞✦Ωυ⊕τ_Dynamic_Gravity_and_Temporal_Delay.md",
+      "sha256": "c72be533d968160a084aad81f5ed1b39d8deea898dafd9c071ae170a580570ec"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦Ωυ_bridges/∞✦Ωυ⌱τ_dynamic_geometry/∞✦Ωυ⌱τ_Entropy_and_Memory_Exchange.md",
+      "sha256": "1e5d65d5db471ca5ab26100b5e4a3447809079769fc646857a655334ad12b314"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/5_∞✦Ω_dynamics/∞✦Ω⧖⍝⋑_selfverse/∞✦Ω⧖⍝⋑_Selfverse_Integration_with_UDC_and_RCT.md",
+      "sha256": "c3a5834ee53e14c829eb4f49d0fe3ece6646d23872059149f627a463b394d080"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_galactic/∞λ⌱✧→⌱✧λ⌱✦⊕_ld4_nested_systems_galactic.md",
+      "sha256": "253685731fb749cbef9691057baf93d5bc6f5eca2e168876c63f28587acaac15"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_galactic/∞λ⌱✧→⌱✧λ⌱✦⊕_ld4_union_galactic.md",
+      "sha256": "b44333d14cfd74a02f08aee25a3f3323d11350c2ea58d699e3fd86e275d31d96"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_planetary/∞λ⌱✧→⌱✧λ⌱✦⊕_ld3_to_ld4_planetary_metamorphics.md",
+      "sha256": "739794a3edbb320cbbc0bde8830e43ab2fc59387f007f88d259caa8197e0c4ac"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_planetary/∞λ⌱✧→⌱✧λ⌱✦⊕_ld4_planetary_spacetime_recursion.md",
+      "sha256": "7f92176391b5f918393d9f2204cc158772f57772350ab2a967f4521085bd23d8"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_planetary/∞λ⌱✧→⌱✧λ⌱✦⊕△_nested_planetary_systems/∞λ⌱✧→⌱✧λ⌱✦⊕△⌱τμΣ_hydrosphere/∞λ⌱✧→⌱✧λ⌱✦⊕△⌱τμΣ_atomic_water_mapping_across_ld_bands.md",
+      "sha256": "92598779182576c8cc3664b37e78091dba6957e94831d1b7f77091a109d70aa6"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_solar/∞λ⌱✧→⌱✧λ⌱✦⊕_ld1_solar.md",
+      "sha256": "84ca9740002f04b909305e943d454c2a2b9ca719b0095d9fd66360f8a7ad88f4"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_solar/∞λ⌱✧→⌱✧λ⌱✦⊕_ld2_solar.md",
+      "sha256": "177e353e68c9052ee18d7c00db2bf010829666d42b0a4b1d0f885c50ddcaeb0a"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_solar/∞λ⌱✧→⌱✧λ⌱✦⊕_ld3_solar.md",
+      "sha256": "bee825eadeef2ef7d529d905b65d9a18fb1f7de0b5b5d1f808056cc285650799"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_solar/∞λ⌱✧→⌱✧λ⌱✦⊕_ld4_solar.md",
+      "sha256": "1f64f107632ef93db084f4868fc432ed2f888b5616c2ec787a2a7be8a828f0ae"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_solar/∞λ⌱✧→⌱✧λ⌱✦⊕_ld4_solar_systems.md",
+      "sha256": "d374f38a0888bad9d735e905dbe48567e16ac2db8b384d48120ce0872e4f58ca"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/6_∞λ⌱_dimensional/∞λ⌱✧→⌱✧_nested_ld_bands/∞λ⌱✧→⌱✧λ⌱✦⊕_solar/∞λ⌱✧→⌱✧λ⌱✦⊕_ld4_union_solar.md",
+      "sha256": "075f493d4a35df750f6a38b082d9852a2a223f1dc57692a69a70188a0701086d"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/7_∞⌱Ω⋓_applied/∞⌱Ω⋓λ⌱✧→⌱_applied_ld/∞⌱Ω⋓λ⌱✧→⌱_atomics_ld.md",
+      "sha256": "58cc92d511ee1184c8f39c4bf1f502b608dd5fa939918754e5b9dbc575095537"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/7_∞⌱Ω⋓_applied/∞⌱Ω⋓λ⌱✧→⌱Σ✧_applied_ldsf/∞⌱Ω⋓λ⌱✧→⌱Σ✧_solar_system_dynamics_ldsf.md",
+      "sha256": "73ccb7a364eb68df56ee98aef5dc13b732734afd5b1d84fc0618aca0e6cd22d4"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/7_∞⌱Ω⋓_applied/∞⌱Ω⋓λ⌱✧→⌱Σ✧_applied_ldsf/∞⌱Ω⋓λ⌱✧→⌱Σ✧_stellar_systems_ldsf.md",
+      "sha256": "dde659bb0c8ea2ff8254c64bac52ea70eff5b0702bb5c2beb6ddf079117245d3"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/∞_LD-LDF-LDSF_pattern.md",
+      "sha256": "b89e02bc7a9d2598748da291e380abc79a4b2d276cad78cb67b07aec36b2b9b9"
+    },
+    {
+      "archive": "∞_ucc(20261201-202621).zip",
+      "path": "∞_ucc/𝔇_∞_proof_datasets/∞𝔇→𝔇⤢✧𝔇_GALACTIC_GEOMETRY_AND_ROTATION_CURVATURE.md",
+      "sha256": "7f373717e31c8f43f7e4044738a483333e6a8f57e79b8b1f65c5c4abcacd941c"
+    }
+  ]
+}
