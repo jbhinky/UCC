@@ -1,0 +1,100 @@
+column,physical_type,parquet_null_count,non_null_count,unit,description,finite_count
+solution_id,2,0,46123,,Solution Identifier,46123
+source_id,2,0,46123,,Unique source identifier,46123
+teff_gspspec_calib,4,84,46039,K,Calibrated effective temperature from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,46039
+teff_gspspec_lower_calib,4,84,46039,K,Calibrated 16th percentile of effective temperature from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,46039
+teff_gspspec_upper_calib,4,84,46039,K,Calibrated 84th percentile of effective temperature from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,46039
+logg_gspspec_calib,4,187,45936,log(cm.s**-2),Calibrated  logarithm of the stellar surface gravity from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45936
+logg_gspspec_lower_calib,4,187,45936,log(cm.s**-2),Calibrated 16th percentile of the logarithm of the stellar surface gravity from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45936
+logg_gspspec_upper_calib,4,187,45936,log(cm.s**-2),Calibrated 84th percentile of the logarithm of the stellar surface gravity from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45936
+mh_gspspec_calib,4,187,45936,'dex',Calibrated global metallicity [M/H] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45936
+mh_gspspec_lower_calib,4,187,45936,'dex',Calibrated 16th percentile of global metallicity [M/H] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45936
+mh_gspspec_upper_calib,4,187,45936,'dex',Calibrated 84th percentile of global metallicity [M/H] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45936
+alphafe_gspspec_calib,4,187,45936,'dex',Calibrated abundance of alpha-elements [alpha/Fe] with respect to iron from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45936
+alphafe_gspspec_lower_calib,4,187,45936,'dex',Calibrated 16th percentile of [alpha/Fe] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45936
+alphafe_gspspec_upper_calib,4,187,45936,'dex',Calibrated 84th percentile of [alpha/Fe] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45936
+teff_gspspec,4,84,46039,K,Effective temperature from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,46039
+teff_gspspec_lower,4,84,46039,K,16th percentile of effective temperature from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,46039
+teff_gspspec_upper,4,84,46039,K,84th percentile of effective temperature from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,46039
+logg_gspspec,4,187,45936,log(cm.s**-2),Logarithm of the stellar surface gravity from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45936
+logg_gspspec_lower,4,187,45936,log(cm.s**-2),16th percentile of the logarithm of the stellar surface gravity from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45936
+logg_gspspec_upper,4,187,45936,log(cm.s**-2),84th percentile of the logarithm of the stellar surface gravity from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45936
+mh_gspspec,4,187,45936,'dex',Global metallicity [M/H] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45936
+mh_gspspec_lower,4,187,45936,'dex',16th percentile of global metallicity [M/H] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45936
+mh_gspspec_upper,4,187,45936,'dex',84th percentile of global metallicity [M/H] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45936
+alphafe_gspspec,4,244,45879,'dex',Abundance of alpha-elements [alpha/Fe] with respect to iron from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45879
+alphafe_gspspec_lower,4,244,45879,'dex',16th percentile of [alpha/Fe] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45879
+alphafe_gspspec_upper,4,244,45879,'dex',84th percentile of [alpha/Fe] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,45879
+feh_gspspec,4,36237,9886,'dex',Global iron abundance [Fe/H] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,9886
+feh_gspspec_lower,4,36237,9886,'dex',16th percentile of global iron abundance [Fe/H] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,9886
+feh_gspspec_upper,4,36237,9886,'dex',84th percentile of global iron abundance [Fe/H] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations,9886
+flags_gspspec,6,0,46123,,Catalogue flags for GSP-Spec MatisseGauguin,46123
+logchisq_gspspec,4,5394,40729,,Logarithm of the goodness-of-fit for the GSP-Spec MatisseGauguin parameters,40729
+contpolyfit0_gspspec,4,0,46123,,Independent term of the continuum normalization polynomial used by GSP-Spec,46123
+contpolyfit1_gspspec,4,0,46123,,Coefficient of the first degree term in the continuum normalization polynomial used by GSP-Spec,46123
+contpolyfit2_gspspec,4,0,46123,,Coefficient of the second degree term in the continuum normalization polynomial used by GSP-Spec,46123
+contpolyfit3_gspspec,4,0,46123,,Coefficient of the third degree term in the continuum normalization polynomial used by GSP-Spec,46123
+contpolyfit4_gspspec,4,0,46123,,Coefficient of the fourth degree term in the continuum normalization polynomial used by GSP-Spec,46123
+radius_flame_spec,4,11656,34467,solRad,Radius of the star from FLAME using effective temperature from GSP-Spec and luminosity from FLAME,34467
+radius_flame_spec_lower,4,11656,34467,solRad,Lower confidence level (16%) of FLAME radius,34467
+radius_flame_spec_upper,4,11656,34467,solRad,Upper confidence level (84%) of FLAME radius,34467
+lum_flame_spec,4,11656,34467,solLum,"Luminosity of the star from FLAME using G band magnitude, extinction, parallax and a bolometric correction",34467
+lum_flame_spec_lower,4,11656,34467,solLum,Lower confidence level (16%) of FLAME luminosity,34467
+lum_flame_spec_upper,4,11656,34467,solLum,Upper confidence level (84%) of FLAME luminosity,34467
+mass_flame_spec,4,12375,33748,solMass,"Mass of the star from FLAME using stellar models, the FLAME luminosity and GSP-Spec parameters",33748
+mass_flame_spec_lower,4,12375,33748,solMass,Lower confidence level (16%) of FLAME mass,33748
+mass_flame_spec_upper,4,12375,33748,solMass,Upper confidence level (84%) of FLAME mass,33748
+age_flame_spec,4,12387,33736,Gyr,"Age of the star from FLAME using stellar models, see FLAME mass for details",33736
+age_flame_spec_lower,4,12387,33736,Gyr,Lower confidence level (16%) of FLAME age,33736
+age_flame_spec_upper,4,12387,33736,Gyr,Upper confidence level (84%) of FLAME age,33736
+flags_flame_spec,6,11656,34467,,Flag indicating quality of parameters from FLAME,34467
+evolstage_flame_spec,4,12387,33736,,"Evolutionary stage of the star from FLAME using stellar models, see FLAME mass for details",33736
+evolstage_flame_spec_lower,4,12387,33736,,Lower confidence level (16%) of the FLAME evolutionary stage,33736
+evolstage_flame_spec_upper,4,12387,33736,,Upper confidence level (84%) of the FLAME evolutionary stage,33736
+gravredshift_flame_spec,4,12361,33762,km.s**-1,Radial velocity correction due to the gravitational redshift from FLAME using GSP-Spec logg and FLAME radius,33762
+gravredshift_flame_spec_lower,4,12361,33762,km.s**-1,Lower confidence level (16%) of the FLAME parameter gravredshift,33762
+gravredshift_flame_spec_upper,4,12361,33762,km.s**-1,Upper confidence level (84%) of the FLAME parameter gravredshift,33762
+bc_flame_spec,4,11656,34467,mag,Bolometric correction applied to derive the FLAME luminosity using GSP-Spec parameters,34467
+bc_flame_spec_lower,4,11656,34467,mag,Lower confidence level (16%) of the FLAME bolometric correction,34467
+bc_flame_spec_upper,4,11656,34467,mag,Upper confidence level (84%) of the FLAME bolometric correction,34467
+mh_flame_model_spec,4,12375,33748,'dex',"Model metallicity from FLAME using stellar models, see FLAME mass for details",33748
+mh_flame_model_spec_lower,4,12375,33748,'dex',Lower confidence level (16%) of the model metallicity from FLAME,33748
+mh_flame_model_spec_upper,4,12375,33748,'dex',Upper confidence level (84%) of the model metallicity from FLAME,33748
+logg_flame_model_spec,4,12375,33748,log(cm.s**-2),Model surface gravity from FLAME,33748
+logg_flame_model_spec_lower,4,12375,33748,log(cm.s**-2),Lower confidence level (16%) of the model surface gravity from FLAME,33748
+logg_flame_model_spec_upper,4,12375,33748,log(cm.s**-2),Upper confidence level (84%) of the model surface gravity from FLAME,33748
+teff_flame_model_spec,4,12375,33748,K,Model effective temperature from FLAME,33748
+teff_flame_model_spec_lower,4,12375,33748,K,Lower confidence level (16%) of the model effective temperature from FLAME,33748
+teff_flame_model_spec_upper,4,12375,33748,K,Upper confidence level (84%) of the model effective temperature from FLAME,33748
+lum_flame_model_spec,4,12375,33748,solLum,Model luminosity from FLAME,33748
+lum_flame_model_spec_lower,4,12375,33748,solLum,Lower confidence level (16%) of the model luminosity from FLAME,33748
+lum_flame_model_spec_upper,4,12375,33748,solLum,Upper confidence level (84%) of the model luminosity from FLAME,33748
+logposterior_flame_spec,4,12375,33748,,Median log-posterior of the MCMC samples from FLAME inference on model parameters,33748
+teff_gspspec_ann,4,21,46102,K,Effective temperature from GSP-Spec ANN using RVS spectra and Monte Carlo realisations,46102
+teff_gspspec_ann_lower,4,21,46102,K,Lower confidence level (16%) of effective temperature from GSP-Spec ANN using RVS spectra and Monte Carlo realisations,46102
+teff_gspspec_ann_upper,4,21,46102,K,Upper confidence level (84%) of effective temperature from GSP-Spec ANN using RVS spectra and Monte Carlo realisations,46102
+logg_gspspec_ann,4,1502,44621,log(cm.s**-2),Surface gravity from GSP-Spec ANN using RVS spectra and Monte Carlo realisations,44621
+logg_gspspec_ann_lower,4,1502,44621,log(cm.s**-2),Lower confidence level (16%) of surface gravity from GSP-Spec ANN using RVS spectra and Monte Carlo realisations,44621
+logg_gspspec_ann_upper,4,1502,44621,log(cm.s**-2),Upper confidence level (84%) of surface gravity from GSP-Spec ANN using RVS spectra and Monte Carlo realisations,44621
+mh_gspspec_ann,4,1508,44615,'dex',Global metallicity from GSP-Spec ANN using RVS spectra and Monte Carlo realisations,44615
+mh_gspspec_ann_lower,4,1508,44615,'dex',Lower confidence level (16%) of global metallicity from GSP-Spec ANN using RVS spectra and Monte Carlo realisations,44615
+mh_gspspec_ann_upper,4,1508,44615,'dex',Upper confidence level (84%) of global metallicity  from GSP-Spec ANN using RVS spectra and Monte Carlo realisations,44615
+alphafe_gspspec_ann,4,1515,44608,'dex',Abundance of alpha-elements with respect to iron from GSP-Spec ANN using RVS spectra and Monte Carlo realisations,44608
+alphafe_gspspec_ann_lower,4,1515,44608,'dex',Lower confidence level (16%) of [alpha/Fe] from GSP-Spec ANN using RVS spectra and Monte Carlo realisations,44608
+alphafe_gspspec_ann_upper,4,1515,44608,'dex',Upper confidence level (84%) of [alpha/Fe] from GSP-Spec ANN using RVS spectra and Monte Carlo realisations,44608
+logchisq_gspspec_ann,4,4298,41825,,Logarithm of the goodness-of-fit for the GSP-Spec ANN parameters,41825
+flags_gspspec_ann,6,0,46123,,Catalogue flags for GSP-Spec ANN,46123
+teff_gspspec_epoch_mean,4,46118,5,K,Mean effective temperature from GSP-Spec MatisseGauguin using epoch RVS spectra and Monte Carlo realisations,5
+teff_gspspec_epoch_std,4,46118,5,K,Standard deviation of the effective temperature from GSP-Spec MatisseGauguin using epoch RVS spectra and Monte Carlo realisations,5
+logg_gspspec_epoch_mean,4,46118,5,log(cm.s**-2),Mean logarithm of the stellar surface gravity from GSP-Spec MatisseGauguin using epoch RVS spectra and Monte Carlo realisations,5
+logg_gspspec_epoch_std,4,46118,5,log(cm.s**-2),Standard deviation of the logarithm of the stellar surface gravity from GSP-Spec MatisseGauguin using epoch RVS spectra and Monte Carlo realisations,5
+mh_gspspec_epoch_mean,4,46118,5,'dex',Mean global metallicity [M/H] from GSP-Spec MatisseGauguin using epoch RVS spectra and Monte Carlo realisations,5
+mh_gspspec_epoch_std,4,46118,5,'dex',Standard deviation of the global metallicity from GSP-Spec MatisseGauguin using epoch RVS spectra and Monte Carlo realisations,5
+mh_gspspec_epoch_ntransits,1,46118,5,,Number of transits used in the computation of the mean metallicity,5
+alphafe_gspspec_epoch_mean,4,46118,5,'dex',Mean abundance of [alpha/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra and Monte Carlo realisations,5
+alphafe_gspspec_epoch_std,4,46118,5,'dex',Standard deviation of [alpha/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra and Monte Carlo realisations,5
+alphafe_gspspec_epoch_ntransits,1,46118,5,,Number of transits used in the computation of the mean [alpha/Fe],5
+rv_gspspec_epoch_mean,4,46118,5,km.s**-1,Mean radial velocity from GSP-Spec using epoch RVS spectra,5
+rv_gspspec_epoch_std,4,46118,5,km.s**-1,Standard deviation of the radial velocity of the epoch RVS spectra measured by GSP-Spec,5
+logchisq_gspspec_epoch_mean,4,46118,5,,Mean logarithm of the goodness-of-fit for the GSP-Spec MatisseGauguin parameters from epoch spectra,5
+logchisq_gspspec_epoch_std,4,46118,5,,Standard deviation of the logarithm of the goodness-of-fit for the GSP-Spec MatisseGauguin parameters from epoch spectra,5

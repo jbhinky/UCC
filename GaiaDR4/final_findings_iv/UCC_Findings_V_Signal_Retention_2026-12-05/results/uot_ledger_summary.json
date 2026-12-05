@@ -1,0 +1,8 @@
+{
+  "scope": "UOT-ordered audit of fresh signal-rule run; order is execution succession, not measured cosmic rotation",
+  "rows": 902,
+  "batches": 11,
+  "verified_non_genesis_transitions": 891,
+  "rotation": "not assessed",
+  "final_uot_head": "6ae74891b859b338064d1ff833d0a6c904f1f2695b7e60b8af163ef85db035b0"
+}

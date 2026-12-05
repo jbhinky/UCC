@@ -1,0 +1,13 @@
+{
+  "raw_rows": 46123,
+  "columns": 99,
+  "dynamics": 33748,
+  "spectral": 33698,
+  "dynamics_only": 50,
+  "withheld": 12375,
+  "temperature_only_or_other_partial": 12341,
+  "raw_sha256": "516737b1bd4d255af64388c03880a806a745d2c989c996aa87e715c6c328ff02",
+  "raw_md5": "a6f8a3f43a6c12cf24aaa2fc47eabe04",
+  "mapping_matches_III": true,
+  "additional_independent_sources": 0
+}
