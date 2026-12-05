@@ -1,0 +1,64 @@
+## Authenticated Computational Archives
+
+The Universal Continuity Continuum (UCC) v2.5.1 release provides the original computational binaries associated with Gaia DR4 Research Findings III and IV.
+
+### Research Findings III — Historical Computational Substrate
+
+**Filename:** `UCC_Article_III_Gaia_morphic_final.zip`
+
+**SHA-256:**
+
+`08899c420de952c89872a037c9a627e6ab8d38c9042f85469b1c77741ed5df13`
+
+**Download:** [Findings III — Original Computational Archive](https://github.com/jbhinky/UCC/releases/download/v2.5.1/UCC_Article_III_Gaia_morphic_final.zip)
+
+**Responsibility:** Historical computational provenance, resolved-state substrate, mathematical continuity, spatial metamorphics, and inherited numerical evidence.
+
+### Research Findings IV — Relational Signal Retention
+
+**Filename:** `UCC_Findings_IV_Signal_Retention_2026-12-05.zip`
+
+**SHA-256:**
+
+`f28d329a241b5b65286fc2ea576a1438f412c0adf1354f62f0620906e2b844a0`
+
+**Download:** [Findings IV — Original Computational Archive](https://github.com/jbhinky/UCC/releases/download/v2.5.1/UCC_Findings_IV_Signal_Retention_2026-12-05.zip)
+
+**Responsibility:** Relational signal retention, nested temporal anchoring, recursive state-as-substrate continuity, Shepherd-verified computational evolution, and UOT-ordered succession.
+
+### Archival Designation and Integrity
+
+The Findings IV computational archive was originally designated:
+
+`UCC_Findings_V_Signal_Retention_2026-12-05.zip`
+
+Its external filename was corrected to Findings IV to reflect the chronological research sequence. This bibliographic correction does not alter the archive contents or its original SHA-256 commitment.
+
+### Historical Dependency and Reproduction
+
+The historical Findings III computational archive is distributed independently through the UCC v2.5.1 release to avoid unnecessary binary duplication within the extracted repository.
+
+If reproducing Findings IV from the extracted repository rather than the complete computational binary, restore the authenticated Findings III archive to:
+
+`history/Findings_III_computational_archive.zip`
+
+Verify its SHA-256 identity before executing:
+
+```bash
+python verify.py
+python run.py --compare
+```
+
+The original computational manifests, historical records, executable implementations, and numerical evidence remain preserved within their respective authenticated release binaries.
+
+### Research Continuity
+
+The cumulative research progression preserves previously resolved computational states as the applicable substrate for subsequent investigations.
+
+Findings I → Findings II → Findings III → Findings IV
+
+Each research checkpoint retains its independent archival identity while contributing to the continuing mathematical and computational development of UCC.
+
+**License:** CC BY-NC-SA 4.0 with accompanying Shepherd Ethical Addendum.
+
+**Seal:** ⧖△✦ | Յ† | ❖Σ⊕
